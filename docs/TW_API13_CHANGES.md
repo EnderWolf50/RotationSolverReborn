@@ -14,11 +14,21 @@ None. The branch is the upstream base unchanged.
 
 ## Build and package
 
-Build command: Not recorded.
+Build command, run from the repository root:
 
-Last verified build: Not recorded.
+```bash
+dotnet restore RotationSolver/RotationSolver.csproj --locked-mode "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
+dotnet build RotationSolver/RotationSolver.csproj -c Release --no-restore "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
+```
 
-Deployed copy (manifest file dated 2026-08-06):
+Last verified build: 2026-11-27, commit `00fde513f`:
+
+- `DalamudApiLevel`: 13.
+- `AssemblyVersion`: 1.0.0.0.
+- Package: `RotationSolver/bin/Release/RotationSolver/latest.zip`.
+- `latest.zip` SHA-256: `7b95fdad0c0880233682da34b16134886fbc8bbf9d2f9e7efe38e2c4ef844f3f`.
+
+Earlier deployed copy (manifest file dated 2026-08-06; not redeployed on 2026-11-27):
 
 - `DalamudApiLevel`: 13.
 - `AssemblyVersion`: 1.0.0.0.

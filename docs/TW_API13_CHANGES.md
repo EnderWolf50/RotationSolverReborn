@@ -18,15 +18,15 @@ Build command, run from the repository root:
 
 ```bash
 dotnet restore RotationSolver/RotationSolver.csproj --locked-mode "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
-dotnet build RotationSolver/RotationSolver.csproj -c Release --no-restore "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
+dotnet build RotationSolver/RotationSolver.csproj -c Release --no-restore "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo -p:Version=7.3.8.29 -p:AssemblyVersion=7.3.8.29 -p:FileVersion=7.3.8.29
 ```
 
-Last verified build: 2026-11-27, commit `00fde513f`:
+Last verified build: 2026-11-29, commit `b48a14b4d`, through `scripts/build_plugins.py` in the home repo:
 
 - `DalamudApiLevel`: 13.
-- `AssemblyVersion`: 1.0.0.0.
-- Package: `RotationSolver/bin/Release/RotationSolver/latest.zip`.
-- `latest.zip` SHA-256: `7b95fdad0c0880233682da34b16134886fbc8bbf9d2f9e7efe38e2c4ef844f3f`.
+- `AssemblyVersion`: 7.3.8.29 in the DLL, upstream's release tag `7.3.8.29`, which points at the base; upstream's CI passes the tag as `AssemblyVersion`. The published manifest says 7.3.8.2901 (Taiwan patch 1; see the home repo's `AGENTS.md`, Registry).
+- Package: `.local/packages/RotationSolverReborn/latest.zip` in the home repo, the build's `RotationSolver/bin/Release/RotationSolver/latest.zip` with that manifest version.
+- `latest.zip` SHA-256: `4e5f8b0bb13a9fa0be1ae37ef10e665114c9054ae9c79075f9eae538878ad442`.
 
 Earlier deployed copy (manifest file dated 2026-08-06; not redeployed on 2026-11-27):
 

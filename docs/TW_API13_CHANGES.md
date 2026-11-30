@@ -2,11 +2,11 @@
 
 ## Lineage
 
-- Upstream: <https://github.com/FFXIV-CombatReborn/RotationSolverReborn> (remote `origin`, default branch `main`).
+- Upstream: <https://github.com/FFXIV-CombatReborn/RotationSolverReborn> (remote `upstream`, default branch `main`). The fork is remote `origin`.
 - Base: `f24bf4bc06d482ced10e9981392fb2d1fc596e85` ("Merge pull request #1098 from FFXIV-CombatReborn/SpeelingFix", tag `7.3.8.29`, committed 2025-12-15). At this commit `RotationSolver/RotationSolver.csproj` uses `Dalamud.NET.Sdk/13.0.0` with `DalamudPackager` 13.1.0, and `manifest.json` sets `DalamudApiLevel` and `TestingDalamudApiLevel` 13.
 - Evidence: the next upstream commit moving `DalamudApiLevel` is `d4f2395e80d11059af16f1cf1328b169b8f2d682` ("Full release for FFXIV patch 7.4 and dalamud beta.", 2025-12-19), whose first parent is the base. It moves `DalamudApiLevel` and `TestingDalamudApiLevel` in `manifest.json` from 13 to 14, and the target framework in `Directory.Build.props` from `net9.0-windows` to `net10.0-windows`.
 - Other remotes compared: none.
-- Local commits on `api13`: none.
+- Local commits on `api13`: this record and `AGENTS.md` only (`00fde51`, `b48a14b`, `56d8426`).
 
 ## Changes
 

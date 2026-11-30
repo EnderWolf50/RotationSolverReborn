@@ -2944,7 +2944,7 @@ a7c28be262	RotationSolver/UI/RotationConfigWindow.cs	77	translate	P1	List tab: m
 dceba1ef5f	RotationSolver/UI/RotationConfigWindow.cs	78	translate	P1	List tab: use 'Reset and Update' to restore curated lists quickly.		List 分頁：使用「Reset and Update」快速還原精選清單。	usage hint
 9b733c1bac	RotationSolver/UI/RotationConfigWindow.cs	79	translate	P1	Status lists: press '+' to search by name or ID; fuzzy search is supported.	!By Name=按名字排列#Addon:1173:0;ID=編號#Addon:1897:0	狀態清單：按「+」依名稱或編號搜尋；支援模糊搜尋。	usage hint
 adc313e596	RotationSolver/UI/RotationConfigWindow.cs	80	translate	P1	Status lists: right-click an icon to remove; Delete key works in the popup too.		狀態清單：在圖示上按右鍵即可移除；彈出視窗中也可使用 Delete 鍵。	usage hint
-c0fdd81305	RotationSolver/UI/RotationConfigWindow.cs	81	translate	P1	Target tab: tweak target selection, vision cone, engage behavior, and dummy/boss handling.	boss=頭目#glossary	Target 分頁：調整目標選取、視野錐、開戰行為以及木人／頭目的處理。	usage hint
+c0fdd81305	RotationSolver/UI/RotationConfigWindow.cs	81	translate	P1	Target tab: tweak target selection, vision cone, engage behavior, and dummy/boss handling.	boss=頭目#glossary;tweak=調整#glossary	Target 分頁：調整目標選取、視野錐、開戰行為以及木人／頭目的處理。	usage hint
 c52bcbc785	RotationSolver/UI/RotationConfigWindow.cs	82	translate	P1	Target tab: set /rotation Cycle behaviour and targeting delays.		Target 分頁：設定 /rotation Cycle 行為與目標選取延遲。	usage hint
 975e73c70d	RotationSolver/UI/RotationConfigWindow.cs	83	translate	P1	Manage TargetingTypes via chat: /rotation Settings TargetingTypes add|remove <Type>.		透過聊天管理 TargetingTypes：/rotation Settings TargetingTypes add|remove <Type>。	usage hint
 682cd16ead	RotationSolver/UI/RotationConfigWindow.cs	84	translate	P1	Auto > Action Usage: allow/deny oGCDs, set AoE style, tinctures, interrupts, and True North.	True North=真北#Action:7546:0	Auto > 技能使用：允許或禁止 oGCD、設定 AoE 方式、爆發藥、打斷與真北。	usage hint; glossary: tincture=爆發藥; interrupt=打斷
@@ -3124,7 +3124,7 @@ a4e71c6be1	RotationSolver/UI/RotationConfigWindow.cs	1668	translate	P1	Add Repo	
 dbc9957c18	RotationSolver/UI/RotationConfigWindow.cs	1670	log	-	Attempting to add repository: {0}			
 eb0d64eb89	RotationSolver/UI/RotationConfigWindow.cs	1673	log	-	Successfully added repository: {0}			
 3fd295c34e	RotationSolver/UI/RotationConfigWindow.cs	1682	parser	-	Boss Mod			
-709525e3bf	RotationSolver/UI/RotationConfigWindow.cs	1685	translate	P1	{0} is {1}. Both Boss Mods cannot be installed and enabled at the same time. Please disable Boss Mod.	!boss=頭目#glossary	{0} {1}。兩個 Boss Mod 不能同時安裝並啟用。請停用 Boss Mod。	
+709525e3bf	RotationSolver/UI/RotationConfigWindow.cs	1685	translate	P1	{0} is {1}. Both Boss Mods cannot be installed and enabled at the same time. Please disable Boss Mod.	!boss=頭目#glossary;!mod=模組#glossary	{0} {1}。兩個 Boss Mod 不能同時安裝並啟用。請停用 Boss Mod。	
 0cd87d4109	RotationSolver/UI/RotationConfigWindow.cs	1685	translate	P1	installed and enabled		已安裝並啟用	
 e00463faa4	RotationSolver/UI/RotationConfigWindow.cs	1685	translate	P1	not enabled		未啟用	
 a0e20d6dc0	RotationSolver/UI/RotationConfigWindow.cs	1687	parser	-	Boss Mod			

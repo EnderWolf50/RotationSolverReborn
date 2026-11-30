@@ -432,7 +432,7 @@ public static partial class RSCommands
             {
                 if (Service.Config.ShowToggledSettingInChat)
                 {
-                    Svc.Chat.Print(Loc.F("Changed setting {0} to {1}", config.DisplayName, config.Value));
+                    Svc.Chat.Print(Loc.F("Changed setting {0} to {1}", Loc.T(config.DisplayName), config.Value));
                 }
                 return;
             }
@@ -451,7 +451,7 @@ public static partial class RSCommands
             {
                 if (Service.Config.ShowToggledSettingInChat)
                 {
-                    Svc.Chat.Print(Loc.F("Changed setting {0} to {1}", config.DisplayName, config.Value));
+                    Svc.Chat.Print(Loc.F("Changed setting {0} to {1}", Loc.T(config.DisplayName), config.Value));
                 }
                 return;
             }

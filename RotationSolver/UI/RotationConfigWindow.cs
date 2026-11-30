@@ -1205,6 +1205,7 @@ public partial class RotationConfigWindow : Window
             {
                 if (c.PhantomJob != DutyRotation.PhantomJob.None && c.PhantomJob != phantomJob) continue;
                 string[] names = c.DisplayValues;
+                string[] shown = Array.ConvertAll(names, n => Loc.T(n));
                 string selectedValue = c.Value;
                 int index = -1;
                 for (int i = 0; i < names.Length; i++)
@@ -1219,10 +1220,10 @@ public partial class RotationConfigWindow : Window
                 string longest = "";
                 for (int i = 0; i < names.Length; i++)
                 {
-                    if (names[i].Length > longest.Length) longest = names[i];
+                    if (shown[i].Length > longest.Length) longest = shown[i];
                 }
                 ImGui.SetNextItemWidth(ImGui.CalcTextSize(longest).X + (50 * Scale));
-                if (ImGui.Combo(name, ref index, names, names.Length))
+                if (ImGui.Combo(name, ref index, shown, shown.Length))
                 {
                     c.Value = names[index];
                 }
@@ -1269,7 +1270,7 @@ public partial class RotationConfigWindow : Window
                 if (s.PhantomJob != DutyRotation.PhantomJob.None && s.PhantomJob != phantomJob) continue;
                 string val = config.Value;
                 ImGui.SetNextItemWidth(ImGui.GetWindowWidth());
-                if (ImGui.InputTextWithHint(name, config.DisplayName, ref val, 128))
+                if (ImGui.InputTextWithHint(name, Loc.T(config.DisplayName), ref val, 128))
                 {
                     config.Value = val;
                 }
@@ -1295,7 +1296,7 @@ public partial class RotationConfigWindow : Window
             }
 
             ImGui.SameLine();
-            ImGui.TextWrapped($"{config.DisplayName}");
+            ImGui.TextWrapped(Loc.T(config.DisplayName));
             ImGuiHelper.ReactPopup(key, command, Reset, false);
         }
     }
@@ -2012,6 +2013,7 @@ public partial class RotationConfigWindow : Window
             if (config is RotationConfigCombo c)
             {
                 string[] names = c.DisplayValues;
+                string[] shown = Array.ConvertAll(names, n => Loc.T(n));
                 string selectedValue = c.Value;
                 int index = -1;
                 for (int i = 0; i < names.Length; i++)
@@ -2027,10 +2029,10 @@ public partial class RotationConfigWindow : Window
                 string longest = "";
                 for (int i = 0; i < names.Length; i++)
                 {
-                    if (names[i].Length > longest.Length) longest = names[i];
+                    if (shown[i].Length > longest.Length) longest = shown[i];
                 }
                 ImGui.SetNextItemWidth(ImGui.CalcTextSize(longest).X + (50 * Scale));
-                if (ImGui.Combo(name, ref index, names, names.Length))
+                if (ImGui.Combo(name, ref index, shown, shown.Length))
                 {
                     c.Value = names[index];
                 }
@@ -2074,7 +2076,7 @@ public partial class RotationConfigWindow : Window
             {
                 string val = config.Value;
                 ImGui.SetNextItemWidth(ImGui.GetWindowWidth());
-                if (ImGui.InputTextWithHint(name, config.DisplayName, ref val, 128))
+                if (ImGui.InputTextWithHint(name, Loc.T(config.DisplayName), ref val, 128))
                 {
                     config.Value = val;
                 }
@@ -2099,7 +2101,7 @@ public partial class RotationConfigWindow : Window
             }
 
             ImGui.SameLine();
-            ImGui.TextWrapped($"{config.DisplayName}");
+            ImGui.TextWrapped(Loc.T(config.DisplayName));
             ImGuiHelper.ReactPopup(key, command, Reset, false);
         }
 

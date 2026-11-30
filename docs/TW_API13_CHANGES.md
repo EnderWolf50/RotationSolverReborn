@@ -6,11 +6,11 @@
 - Base: `f24bf4bc06d482ced10e9981392fb2d1fc596e85` ("Merge pull request #1098 from FFXIV-CombatReborn/SpeelingFix", tag `7.3.8.29`, committed 2025-12-15). At this commit `RotationSolver/RotationSolver.csproj` uses `Dalamud.NET.Sdk/13.0.0` with `DalamudPackager` 13.1.0, and `manifest.json` sets `DalamudApiLevel` and `TestingDalamudApiLevel` 13.
 - Evidence: the next upstream commit moving `DalamudApiLevel` is `d4f2395e80d11059af16f1cf1328b169b8f2d682` ("Full release for FFXIV patch 7.4 and dalamud beta.", 2025-12-19), whose first parent is the base. It moves `DalamudApiLevel` and `TestingDalamudApiLevel` in `manifest.json` from 13 to 14, and the target framework in `Directory.Build.props` from `net9.0-windows` to `net10.0-windows`.
 - Other remotes compared: none.
-- Local commits on `api13`: this record and `AGENTS.md` only (`00fde51`, `b48a14b`, `56d8426`).
+- Local commits on `api13`: this record and `AGENTS.md` (`00fde51`, `b48a14b`, `56d8426`), and the Traditional Chinese localization in `## Changes`.
 
 ## Changes
 
-None. The branch is the upstream base unchanged.
+- Traditional Chinese (Taiwan) interface localization, first pass (P0 and the main settings): added `RotationSolver.Basic/Loc.cs` (namespace `RotationSolver.Basic`, so both assemblies reach it through the existing `InternalsVisibleTo`), and `RotationSolver/Localization/zh-TW.json` (772 entries), which `RotationSolver.Basic.csproj` embeds as `RotationSolver.Basic.Localization.zh-TW.json`. `RotationSolverPlugin` calls `Loc.Init` after `ECommonsMain.Init` and `Loc.Dispose` after `ECommonsMain.Dispose`; Chinese shows only while Dalamud's language is `tw`. Attribute text stays English in source and is translated where it is read: `EnumExtensions.GetDescription` (`UiString`, command help, `RotationConfigWindowTab`, the `Data` and condition enums, unit descriptions) and `Searchable.Name`/`Description` (the `[UI]` settings in `Configs.cs`). Literals are wrapped with `Loc.T`/`Loc.F` in the commands, the config, control, welcome, easter-egg and timeline windows, `ImGuiHelper`, `ActionContextMenu`, system warnings and toasts. Hardcoded: the manifest description and punchline in `RotationSolver/RotationSolver.yaml`. Not translated in this pass: rotation config names and option descriptions in `RebornRotations/` and `ExtraRotations/` (read through `RotationConfigCombo`), condition-editor property descriptions in `CustomRotation_OtherInfo.cs`, `CustomRotation_BasicInfo.cs` and `DutyRotation.cs`, the `StateCommandType.Auto` help (its description is a concatenated constant), the welcome window's contributor count, and the Debug tab. The inventory `docs/zh-TW-inventory.tsv` omits the source generator's `RotationSolver.SourceGenerators/Properties/Resources.resx`, which is not interface text and holds a 1.8 MB value the home repo's `inventory.py` and `lint.py` cannot read.
 
 ## Build and package
 
@@ -38,6 +38,8 @@ Earlier deployed copy (manifest file dated 2026-08-06; not redeployed on 2026-11
 Confirmed in game: Not recorded.
 
 Pending: plugin load in the Taiwan client.
+
+Pending (localization): with Dalamud language `tw`, open `/rotation` settings and check the sidebar tab tooltips, the Basic, UI, Auto, Target, List, Extra and AutoDuty settings, the About tab, the control and next-action windows, the welcome window, `/rotation` command help in `/xlhelp`, and the chat output of `/rotation Settings` and `/rotation Auto|Manual|Off` (with "Show toggled setting and new value in chat" on) in Traditional Chinese; then switch Dalamud to English and check the same screens show English.
 
 ## Rebase policy
 

@@ -328,7 +328,7 @@ internal static class ActionUpdater
 
     private static void LogError(string message, Exception ex)
     {
-        BasicWarningHelper.AddSystemWarning($"{message} because: {ex.Message}");
+        BasicWarningHelper.AddSystemWarning(Loc.F("{0} because: {1}", message, ex.Message));
         PluginLog.Error($"{message} because: {ex.Message}");
     }
 }

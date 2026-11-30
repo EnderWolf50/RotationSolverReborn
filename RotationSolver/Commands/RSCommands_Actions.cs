@@ -175,7 +175,7 @@ namespace RotationSolver.Commands
             catch (Exception ex)
             {
                 PluginLog.Warning($"Pulse Failed!: {ex.Message}");
-                BasicWarningHelper.AddSystemWarning($"Action bar failed to pulse because: {ex.Message}");
+                BasicWarningHelper.AddSystemWarning(Loc.F("Action bar failed to pulse because: {0}", ex.Message));
             }
             finally
             {

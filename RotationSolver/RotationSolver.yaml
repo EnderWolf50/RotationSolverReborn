@@ -2,14 +2,14 @@
 name: Rotation Solver Reborn
 author: The Combat Reborn Team
 description: |-
-  Analyses combat information every frame and finds the best action.
+  每一幀分析戰鬥資訊並找出最佳技能。
 
-  This means almost all the information available in one frame in combat, including the status of all players in the party, the status of any hostile targets, skill cooldowns, the MP and HP of characters, the location of characters, casting status of the hostile target, combo, combat duration, player level, etc.
+  這代表戰鬥中單一幀幾乎所有可取得的資訊，包括小隊中所有玩家的狀態、所有敵對目標的狀態、技能冷卻時間、角色的 MP 與 HP、角色位置、敵對目標的詠唱狀態、連擊、戰鬥時長、玩家等級等。
 
-  Then, it will highlight the best action on the hot bar, or help you to click on it.
+  接著，它會在快速鍵上強調最佳技能，或幫你點擊它。
 
-  It is designed for `general combat`, not for savage or ultimate. Use it carefully.
-punchline: Analyses combat information every frame and finds the best action.
+  它是為`一般戰鬥`設計的，不適用零式或絕殲滅戰。請小心使用。
+punchline: 每一幀分析戰鬥資訊並找出最佳技能。
 repo_url: https://github.com/FFXIV-CombatReborn/RotationSolverReborn
 icon_url: https://raw.githubusercontent.com/FFXIV-CombatReborn/RotationSolverReborn/main/Images/Logo.png
 dalamud_api_level: 13

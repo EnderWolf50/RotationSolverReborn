@@ -292,7 +292,7 @@ public readonly struct ActionBasicInfo
         if (!IsQuestUnlocked())
         {
             PluginLog.Warning($"Do your class quests, action not unlocked: {Name}");
-            BasicWarningHelper.AddSystemWarning($"Do your class quests, action not unlocked: {Name}");
+            BasicWarningHelper.AddSystemWarning(Loc.F("Do your class quests, action not unlocked: {0}", Name));
             return false;
         }
 

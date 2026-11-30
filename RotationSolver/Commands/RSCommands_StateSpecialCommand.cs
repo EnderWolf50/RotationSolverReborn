@@ -307,7 +307,7 @@ namespace RotationSolver.Commands
                     DataCenter.ResetAllRecords();
                     ActionUpdater.NextAction = ActionUpdater.NextGCDAction = null;
                     DataCenter.TargetingTypeOverride = null;
-                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print($"Targeting : Off"); }
+                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print(Loc.F("Targeting : Off")); }
                     break;
 
                 case StateCommandType.Auto:
@@ -319,7 +319,7 @@ namespace RotationSolver.Commands
                     DataCenter.IsPvPStateEnabled = false;
                     ActionUpdater.AutoCancelTime = DateTime.MinValue;
                     DataCenter.TargetingTypeOverride = null;
-                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print($"Auto Targeting : {DataCenter.TargetingType}"); }
+                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print(Loc.F("Auto Targeting : {0}", DataCenter.TargetingType)); }
                     break;
 
                 case StateCommandType.TargetOnly:
@@ -331,7 +331,7 @@ namespace RotationSolver.Commands
                     DataCenter.IsPvPStateEnabled = false;
                     ActionUpdater.AutoCancelTime = DateTime.MinValue;
                     DataCenter.TargetingTypeOverride = null;
-                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print($"Auto Targeting Only : {DataCenter.TargetingType}"); }
+                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print(Loc.F("Auto Targeting Only : {0}", DataCenter.TargetingType)); }
                     break;
 
                 case StateCommandType.Manual:
@@ -343,7 +343,7 @@ namespace RotationSolver.Commands
                     DataCenter.IsPvPStateEnabled = false;
                     ActionUpdater.AutoCancelTime = DateTime.MinValue;
                     DataCenter.TargetingTypeOverride = null;
-                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print($"Targeting : Manual"); }
+                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print(Loc.F("Targeting : Manual")); }
                     break;
 
                 case StateCommandType.AutoDuty:
@@ -355,7 +355,7 @@ namespace RotationSolver.Commands
                     DataCenter.IsPvPStateEnabled = false;
                     ActionUpdater.AutoCancelTime = DateTime.MinValue;
                     DataCenter.TargetingTypeOverride = null;
-                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print($"Targeting : AutoDuty"); }
+                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print(Loc.F("Targeting : AutoDuty")); }
                     break;
 
                 case StateCommandType.Henched:
@@ -367,7 +367,7 @@ namespace RotationSolver.Commands
                     DataCenter.IsPvPStateEnabled = false;
                     ActionUpdater.AutoCancelTime = DateTime.MinValue;
                     DataCenter.TargetingTypeOverride = null;
-                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print($"Targeting : Henched"); }
+                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print(Loc.F("Targeting : Henched")); }
                     break;
 
                 case StateCommandType.PvP:
@@ -379,7 +379,7 @@ namespace RotationSolver.Commands
                     DataCenter.IsPvPStateEnabled = true;
                     ActionUpdater.AutoCancelTime = DateTime.MinValue;
                     DataCenter.TargetingTypeOverride = TargetingType.LowHP;
-                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print($"Targeting : PvP"); }
+                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print(Loc.F("Targeting : PvP")); }
                     break;
             }
 
@@ -401,7 +401,7 @@ namespace RotationSolver.Commands
                     DataCenter.ResetAllRecords();
                     ActionUpdater.NextAction = ActionUpdater.NextGCDAction = null;
                     DataCenter.TargetingTypeOverride = null;
-                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print($"Targeting : Off"); }
+                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print(Loc.F("Targeting : Off")); }
                     break;
 
                 case StateCommandType.Auto:
@@ -413,7 +413,7 @@ namespace RotationSolver.Commands
                     DataCenter.IsPvPStateEnabled = false;
                     ActionUpdater.AutoCancelTime = DateTime.MinValue;
                     DataCenter.TargetingTypeOverride = null;
-                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print($"Auto Targeting : {DataCenter.TargetingType}"); }
+                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print(Loc.F("Auto Targeting : {0}", DataCenter.TargetingType)); }
                     break;
 
                 case StateCommandType.TargetOnly:
@@ -425,7 +425,7 @@ namespace RotationSolver.Commands
                     DataCenter.IsPvPStateEnabled = false;
                     ActionUpdater.AutoCancelTime = DateTime.MinValue;
                     DataCenter.TargetingTypeOverride = targetingType;
-                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print($"Auto Targeting Only : {DataCenter.TargetingType}"); }
+                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print(Loc.F("Auto Targeting Only : {0}", DataCenter.TargetingType)); }
                     break;
 
                 case StateCommandType.Manual:
@@ -437,7 +437,7 @@ namespace RotationSolver.Commands
                     DataCenter.IsPvPStateEnabled = false;
                     ActionUpdater.AutoCancelTime = DateTime.MinValue;
                     DataCenter.TargetingTypeOverride = null;
-                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print($"Targeting : Manual"); }
+                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print(Loc.F("Targeting : Manual")); }
                     break;
 
                 case StateCommandType.AutoDuty:
@@ -449,7 +449,7 @@ namespace RotationSolver.Commands
                     DataCenter.IsPvPStateEnabled = false;
                     ActionUpdater.AutoCancelTime = DateTime.MinValue;
                     DataCenter.TargetingTypeOverride = targetingType;
-                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print($"Targeting : AutoDuty"); }
+                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print(Loc.F("Targeting : AutoDuty")); }
                     break;
 
                 case StateCommandType.Henched:
@@ -461,7 +461,7 @@ namespace RotationSolver.Commands
                     DataCenter.IsPvPStateEnabled = false;
                     ActionUpdater.AutoCancelTime = DateTime.MinValue;
                     DataCenter.TargetingTypeOverride = null;
-                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print($"Targeting : Henched"); }
+                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print(Loc.F("Targeting : Henched")); }
                     break;
 
                 case StateCommandType.PvP:
@@ -473,7 +473,7 @@ namespace RotationSolver.Commands
                     DataCenter.IsPvPStateEnabled = true;
                     ActionUpdater.AutoCancelTime = DateTime.MinValue;
                     DataCenter.TargetingTypeOverride = TargetingType.LowHP;
-                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print($"Targeting : PvP"); }
+                    if (Service.Config.ShowToggledSettingInChat) { Svc.Chat.Print(Loc.F("Targeting : PvP")); }
                     break;
             }
 

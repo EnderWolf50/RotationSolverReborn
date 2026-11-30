@@ -153,7 +153,7 @@ public partial class RotationConfigWindow
 
     private static void DrawTargetHostile()
     {
-        if (ImGuiEx.IconButton(FontAwesomeIcon.Plus, "Add Hostile"))
+        if (ImGuiEx.IconButton(FontAwesomeIcon.Plus, Loc.T("Add Hostile")))
         {
             Service.Config.TargetingTypes.Add(TargetingType.Big);
         }
@@ -226,14 +226,14 @@ public partial class RotationConfigWindow
 
     private static void DrawInternalTab()
     {
-        ImGui.Text($"Configs/Backups location: {Svc.PluginInterface.ConfigFile.Directory}");
+        ImGui.Text(Loc.F("Configs/Backups location: {0}", Svc.PluginInterface.ConfigFile.Directory));
         
-        if (ImGui.Button("Backup Configs"))
+        if (ImGui.Button(Loc.T("Backup Configs")))
         {
             Service.Config.Backup();
         }
         
-        if (ImGui.Button("Restore Configs"))
+        if (ImGui.Button(Loc.T("Restore Configs")))
         {
             Service.Config.Restore();
         }

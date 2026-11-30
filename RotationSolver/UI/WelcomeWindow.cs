@@ -10,7 +10,7 @@ namespace RotationSolver.UI
     {
         private static readonly HttpClient HttpClient = new();
 
-        public WelcomeWindow() : base($"Welcome to Rotation Solver Reborn!", BaseFlags)
+        public WelcomeWindow() : base(Loc.F("Welcome to Rotation Solver Reborn!"), BaseFlags)
         {
             Size = new Vector2(650, 500);
             SizeCondition = ImGuiCond.FirstUseEver;
@@ -130,7 +130,7 @@ namespace RotationSolver.UI
             }, windowWidth, textSize);
             ImGui.PopFont();
 
-            text = $"Version {_assemblyVersion}";
+            text = Loc.F("Version {0}", _assemblyVersion);
             ImGui.PushFont(FontManager.GetFont(fontSize + 3));
             textSize = ImGui.CalcTextSize(text).X;
             ImGuiHelper.DrawItemMiddle(() =>
@@ -153,8 +153,8 @@ namespace RotationSolver.UI
             DrawChangeLog();
 
             ImGui.Separator();
-            ImGui.Text("Older changelogs are available on GitHub");
-            if (ImGui.Button("Open GitHub"))
+            ImGui.Text(Loc.T("Older changelogs are available on GitHub"));
+            if (ImGui.Button(Loc.T("Open GitHub")))
             {
                 _ = System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo { FileName = $"https://github.com/{Service.USERNAME}/{Service.REPO}", UseShellExecute = true });
             }
@@ -171,7 +171,7 @@ namespace RotationSolver.UI
             GitHubCommitComparison changeLog = _changeLog;
             if (changeLog == null || changeLog.Commits == null || changeLog.Commits.Count == 0)
             {
-                ImGui.Text("No changelog available.");
+                ImGui.Text(Loc.T("No changelog available."));
                 return;
             }
 
@@ -210,12 +210,12 @@ namespace RotationSolver.UI
                 ImGui.Indent();
                 ImGui.TextWrapped($"- {commit.CommitData.Message}");
 
-                ImGui.TextWrapped($"By: @{commit.CommitData.CommitAuthor.Name}");
+                ImGui.TextWrapped(Loc.F("By: @{0}", commit.CommitData.CommitAuthor.Name));
                 ImGui.Unindent();
             }
 
             ImGui.NewLine();
-            ImGui.Text("Contributors:");
+            ImGui.Text(Loc.T("Contributors:"));
             foreach (string author in authors)
             {
                 if (ImGui.Button(author))
@@ -237,12 +237,12 @@ namespace RotationSolver.UI
                     deletions += f.Deletions;
                 }
             }
-            if (ImGui.CollapsingHeader("Fun stats for nerds"))
+            if (ImGui.CollapsingHeader(Loc.T("Fun stats for nerds")))
             {
-                ImGui.Text($"Total commits: {changeLog.TotalCommits}");
-                ImGui.Text($"Total files changed: {files}");
-                ImGui.Text($"Total additions: {additions}");
-                ImGui.Text($"Total deletions: {deletions}");
+                ImGui.Text(Loc.F("Total commits: {0}", changeLog.TotalCommits));
+                ImGui.Text(Loc.F("Total files changed: {0}", files));
+                ImGui.Text(Loc.F("Total additions: {0}", additions));
+                ImGui.Text(Loc.F("Total deletions: {0}", deletions));
             }
         }
 

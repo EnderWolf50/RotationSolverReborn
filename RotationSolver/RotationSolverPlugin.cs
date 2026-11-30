@@ -47,6 +47,7 @@ public sealed class RotationSolverPlugin : IDalamudPlugin, IDisposable
     public RotationSolverPlugin(IDalamudPluginInterface pluginInterface)
     {
         ECommonsMain.Init(pluginInterface, this, ECommons.Module.DalamudReflector, ECommons.Module.ObjectFunctions);
+        Loc.Init(pluginInterface);
         _ = Svc.Framework.RunOnTick(() =>
         {
             _ = ThreadLoadImageHandler.TryGetIconTextureWrap(0, true, out _);
@@ -219,7 +220,7 @@ public sealed class RotationSolverPlugin : IDalamudPlugin, IDisposable
             if (guid == 0)
             {
                 Service.Config.HideWarning.Value = true;
-                Svc.Chat.Print("Warning has been hidden.");
+                Svc.Chat.Print(Loc.T("Warning has been hidden."));
             }
         });
 
@@ -341,6 +342,7 @@ public sealed class RotationSolverPlugin : IDalamudPlugin, IDisposable
         await OtherConfiguration.Save();
 
         ECommonsMain.Dispose();
+        Loc.Dispose();
 
         Service.Config.Save();
     }

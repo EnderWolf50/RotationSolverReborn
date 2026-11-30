@@ -367,7 +367,7 @@ internal static class RotationUpdater
             }
             catch (Exception ex)
             {
-                BasicWarningHelper.AddSystemWarning($"Failed to create the rotation: {t.Name}");
+                BasicWarningHelper.AddSystemWarning(Loc.F("Failed to create the rotation: {0}", t.Name));
                 PluginLog.Error($"Failed to create the rotation: {t.Name}: {ex.Message}");
                 return null;
             }

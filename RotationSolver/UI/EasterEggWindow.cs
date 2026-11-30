@@ -15,14 +15,14 @@ internal class EasterEggWindow : Window
     private readonly Cell[] _board = new Cell[9];
     private bool _playerTurn = true; // Player is X
     private bool _gameOver = false;
-    private string _status = "You are X. Click to play.";
+    private string _status = Loc.T("You are X. Click to play.");
     private readonly float _cellSize = 64f;
 
     private static readonly Random _rng = new();
     private bool _aiBlunderThisGame = false; // 1/1000 chance per match to intentionally blunder once
     private bool _aiBlunderUsed = false;
 
-    public EasterEggWindow() : base("RSR Lab — Tic‑tac‑toe", BaseFlags)
+    public EasterEggWindow() : base(Loc.T("RSR Lab — Tic‑tac‑toe"), BaseFlags)
     {
         Size = new Vector2(300, 360);
         SizeCondition = ImGuiCond.FirstUseEver;
@@ -67,7 +67,7 @@ internal class EasterEggWindow : Window
                     if (CheckWin(_board, Cell.X))
                     {
                         _gameOver = true;
-                        _status = "You win!";
+                        _status = Loc.T("You win!");
                         try
                         {
                             OtherConfiguration.RotationSolverRecord.TicTacToeWinStar = true;
@@ -94,7 +94,7 @@ internal class EasterEggWindow : Window
 
         ImGui.Spacing();
         ImGui.Separator();
-        ImGui.Text("I made this because i was bored");
+        ImGui.Text(Loc.T("I made this because i was bored"));
         ImGui.Spacing();
 
         using (var __ = ImRaii.PushColor(ImGuiCol.Text, ImGuiColors.DalamudYellow))
@@ -103,12 +103,12 @@ internal class EasterEggWindow : Window
         }
         ImGui.Spacing();
 
-        if (ImGui.Button("Reset"))
+        if (ImGui.Button(Loc.T("Reset")))
         {
             Reset();
         }
         ImGui.SameLine();
-        if (ImGui.Button("Close"))
+        if (ImGui.Button(Loc.T("Close")))
         {
             IsOpen = false;
         }
@@ -129,7 +129,7 @@ internal class EasterEggWindow : Window
         Array.Fill(_board, Cell.Empty);
         _playerTurn = true;
         _gameOver = false;
-        _status = "You are X. Click to play.";
+        _status = Loc.T("You are X. Click to play.");
         // 1/1000 chance at the start of each match for the AI to intentionally make one bad move
         _aiBlunderThisGame = _rng.Next(0, 1000) == 0;
         _aiBlunderUsed = false;
@@ -170,7 +170,7 @@ internal class EasterEggWindow : Window
             if (CheckWin(_board, Cell.O))
             {
                 _gameOver = true;
-                _status = "RSR wins!";
+                _status = Loc.T("RSR wins!");
             }
             else if (IsDraw(_board))
             {
@@ -180,7 +180,7 @@ internal class EasterEggWindow : Window
             else
             {
                 _playerTurn = true;
-                _status = "Your turn.";
+                _status = Loc.T("Your turn.");
             }
         }
         catch (Exception ex)

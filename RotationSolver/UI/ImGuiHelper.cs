@@ -117,7 +117,7 @@ internal static class ImGuiHelper
 
         if (items == null || items.Length == 0)
         {
-            ImGui.TextColored(ImGuiColors.DalamudRed, "ConfigWindow_Condition_NoItemsWarning".Loc("There are no items!"));
+            ImGui.TextColored(ImGuiColors.DalamudRed, "ConfigWindow_Condition_NoItemsWarning".Loc(Loc.T("There are no items!")));
             return;
         }
 
@@ -511,8 +511,8 @@ internal static class ImGuiHelper
                 }
                 if (!string.IsNullOrEmpty(command))
                 {
-                    DrawHotKeys($"Execute \"{command}\"", () => ExecuteCommand(command), "Alt");
-                    DrawHotKeys($"Copy \"{command}\"", () => CopyCommand(command), "Ctrl");
+                    DrawHotKeys(Loc.F("Execute \"{0}\"", command), () => ExecuteCommand(command), "Alt");
+                    DrawHotKeys(Loc.F("Copy \"{0}\"", command), () => CopyCommand(command), "Ctrl");
                 }
                 ImGui.EndTable();
             }
@@ -523,7 +523,7 @@ internal static class ImGuiHelper
     {
         ArgumentNullException.ThrowIfNull(reset);
 
-        DrawHotKeysPopup(key, command, ("Reset to Default Value.", reset, stringArray));
+        DrawHotKeysPopup(key, command, (Loc.T("Reset to Default Value."), reset, stringArray));
     }
 
     public static void ReactPopup(string key, string command, Action reset, bool showHand = true)
@@ -585,7 +585,7 @@ internal static class ImGuiHelper
     private static void CopyCommand(string command)
     {
         ImGui.SetClipboardText(command);
-        Notify.Success($"\"{command}\" copied to clipboard.");
+        Notify.Success(Loc.F("\"{0}\" copied to clipboard.", command));
     }
 
     private static readonly SortedList<string, bool> _lastChecked = [];
@@ -696,7 +696,7 @@ internal static class ImGuiHelper
                 ImGui.SameLine();
             }
 
-            ImGui.TextColored(ImGuiColors.DalamudRed, " None of PvE or PvP!");
+            ImGui.TextColored(ImGuiColors.DalamudRed, Loc.T(" None of PvE or PvP!"));
         }
     }
 }

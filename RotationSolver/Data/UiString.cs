@@ -652,7 +652,7 @@ namespace RotationSolver.Data
         {
             if (_enumDescriptions.TryGetValue(value, out string? description))
             {
-                return description;
+                return Loc.T(description);
             }
 
             FieldInfo? field = value.GetType().GetField(value.ToString());
@@ -666,7 +666,7 @@ namespace RotationSolver.Data
 
             string descString = attribute == null ? value.ToString() : attribute.Description;
             _enumDescriptions.Add(value, descString);
-            return descString;
+            return Loc.T(descString);
         }
     }
 }

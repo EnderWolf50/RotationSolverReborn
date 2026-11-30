@@ -99,4 +99,8 @@
             <PackagePath>\</PackagePath>
         </None>
     </ItemGroup>
+
+    <ItemGroup>
+        <EmbeddedResource Include="..\RotationSolver\Localization\zh-TW.json" LogicalName="RotationSolver.Basic.Localization.zh-TW.json" />
+    </ItemGroup>
 </Project>

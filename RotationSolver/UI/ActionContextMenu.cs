@@ -132,7 +132,7 @@ internal static class ActionContextMenu
         {
             var enabledEntry = new MenuItem
             {
-                Name = $"Disable {contextAction.Name}",
+                Name = Loc.F("Disable {0}", contextAction.Name),
                 PrefixChar = 'R',
                 PrefixColor = 545
             };
@@ -144,7 +144,7 @@ internal static class ActionContextMenu
         {
             var enabledEntry = new MenuItem
             {
-                Name = $"Enable {contextAction.Name}",
+                Name = Loc.F("Enable {0}", contextAction.Name),
                 PrefixChar = 'R',
                 PrefixColor = 545
             };
@@ -156,7 +156,7 @@ internal static class ActionContextMenu
 
         var subMenuEntry = new MenuItem
         {
-            Name = "Extra Functions",
+            Name = Loc.T("Extra Functions"),
             IsSubmenu = true,
             PrefixChar = 'R',
             PrefixColor = 545

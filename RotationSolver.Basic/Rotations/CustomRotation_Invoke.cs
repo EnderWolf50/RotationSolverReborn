@@ -45,7 +45,7 @@ public partial class CustomRotation
         }
         catch (Exception? ex)
         {
-            WhyNotValid = "Failed to invoke the next action, please contact support.";
+            WhyNotValid = Loc.T("Failed to invoke the next action, please contact support.");
 
             while (ex != null)
             {
@@ -125,7 +125,7 @@ public partial class CustomRotation
         catch (MissingMethodException ex)
         {
             // Log the exception or handle it as needed
-            _ = BasicWarningHelper.AddSystemWarning($"Exception in UpdateDefenseActions method: {ex.Message}");
+            _ = BasicWarningHelper.AddSystemWarning(Loc.F("Exception in UpdateDefenseActions method: {0}", ex.Message));
             // Optionally, set actions to null in case of an exception
             ActionDefenseAreaAbility = ActionDefenseSingleAbility = null;
         }

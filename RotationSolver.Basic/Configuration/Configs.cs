@@ -1066,7 +1066,7 @@ internal partial class Configs : IPluginConfiguration
     {
         Save();
         File.Copy(Svc.PluginInterface.ConfigFile.FullName, Svc.PluginInterface.ConfigFile.Directory + "\\RotationSolver_Backup.json", true);
-        Svc.Toasts.ShowNormal("Configs backed up.");
+        Svc.Toasts.ShowNormal(Loc.T("Configs backed up."));
     }
 
     public void Restore()
@@ -1080,13 +1080,13 @@ internal partial class Configs : IPluginConfiguration
 
         if (restoredConfigs.Version != CurrentVersion)
         {
-            Svc.Toasts.ShowNormal("Backed up configs are not compatible with the current version.");
+            Svc.Toasts.ShowNormal(Loc.T("Backed up configs are not compatible with the current version."));
             return;
         }
 
         Service.Config = restoredConfigs;
         Save();
-        Svc.Toasts.ShowNormal("Configs restored. Closing to set.");
+        Svc.Toasts.ShowNormal(Loc.T("Configs restored. Closing to set."));
         DataCenter.HoldingRestore = true;
     }
 }

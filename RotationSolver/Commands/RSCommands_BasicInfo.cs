@@ -76,12 +76,12 @@ namespace RotationSolver.Commands
                         if (idx >= 0)
                         {
                             Service.Config.TargetingIndex = idx;
-                            Svc.Chat.Print($"Set current TargetingType to {targetingTypeSet}.");
+                            Svc.Chat.Print(Loc.F("Set current TargetingType to {0}.", targetingTypeSet));
                             index = idx;
                         }
                         else
                         {
-                            Svc.Chat.PrintError($"{targetingTypeSet} is not in TargetingTypes list.");
+                            Svc.Chat.PrintError(Loc.F("{0} is not in TargetingTypes list.", targetingTypeSet));
                             return;
                         }
                     }

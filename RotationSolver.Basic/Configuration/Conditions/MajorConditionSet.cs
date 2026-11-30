@@ -141,7 +141,7 @@ internal class MajorConditionValue(string name = MajorConditionValue.conditionNa
             catch (Exception ex)
             {
                 PluginLog.Warning($"Failed to load the types from {p}: {ex.Message}");
-                Svc.Chat.Print($"Failed to load the ConditionSet from {p}");
+                Svc.Chat.Print(Loc.F("Failed to load the ConditionSet from {0}", p));
             }
         }
 

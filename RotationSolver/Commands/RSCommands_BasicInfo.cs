@@ -6,8 +6,11 @@ namespace RotationSolver.Commands
 {
     public static partial class RSCommands
     {
+        private static bool _commandsRegistered;
+
         internal static void Enable()
         {
+            _commandsRegistered = true;
             _ = Svc.Commands.AddHandler(Service.COMMAND, new CommandInfo(OnCommand)
             {
                 HelpMessage = UiString.Commands_Rotation.GetDescription(),
@@ -32,6 +35,12 @@ namespace RotationSolver.Commands
 
         internal static void Disable()
         {
+            if (!_commandsRegistered)
+            {
+                return;
+            }
+
+            _commandsRegistered = false;
             _ = Svc.Commands.RemoveHandler(Service.COMMAND);
             _ = Svc.Commands.RemoveHandler(Service.ALTCOMMAND);
             _ = Svc.Commands.RemoveHandler(Service.AUTOCOMMAND);

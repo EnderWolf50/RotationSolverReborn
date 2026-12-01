@@ -82,7 +82,7 @@ internal class ControlWindow : CtrlWindow
         columnWidth = Math.Max(columnWidth, ImGui.GetCursorPosX());
 
         TargetingType autoMode = DataCenter.TargetingType;
-        ImGui.Text(Loc.T(" Targeting: ") + autoMode.ToString());
+        ImGui.Text(Loc.T(" Targeting: ") + (Loc.IsTraditionalChinese ? autoMode.GetDescription() : autoMode.ToString()));
 
         ConfigTypes.AoEType aoeType = Service.Config.AoEType;
         if (ImGuiHelper.SelectableButton(Loc.T("AoE: ") + aoeType.ToString()))

@@ -187,7 +187,9 @@ public partial class RotationConfigWindow
                 (UiString.ConfigWindow_Actions_MoveUp.GetDescription(), Up, pairsArray0),
                 (UiString.ConfigWindow_Actions_MoveDown.GetDescription(), Down, pairsArray1));
 
-            string[] names = Array.ConvertAll(Enum.GetValues<TargetingType>(), t => t.GetDescription());
+            string[] names = Loc.IsTraditionalChinese
+                ? Array.ConvertAll(Enum.GetValues<TargetingType>(), t => t.GetDescription())
+                : Enum.GetNames<TargetingType>();
             int targetingType = (int)Service.Config.TargetingTypes[i];
             string text = UiString.ConfigWindow_Param_HostileCondition.GetDescription();
             ImGui.SetNextItemWidth(ImGui.CalcTextSize(text).X + (30 * Scale));

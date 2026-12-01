@@ -3543,14 +3543,14 @@ ce4f2d6162	RotationSolver/UI/RotationConfigWindowTab.cs	61	translate	P1	Debug op
 7e12f73651	RotationSolver/UI/RotationConfigWindow_Config.cs	24	internal-id	-				
 91f2438afc	RotationSolver/UI/RotationConfigWindow_Config.cs	156	translate	P1	Add Hostile		新增敵對類型	
 c82ffc66f6	RotationSolver/UI/RotationConfigWindow_Config.cs	166	internal-id	-	TargetingTypePopup_{0}			ImGui ID or popup key
-e4b0cc9b1e	RotationSolver/UI/RotationConfigWindow_Config.cs	194	internal-id	-				
-deee5c67ab	RotationSolver/UI/RotationConfigWindow_Config.cs	223	preserve	-	↑			
-457957fd5e	RotationSolver/UI/RotationConfigWindow_Config.cs	224	preserve	-	↓			
-492ef7d414	RotationSolver/UI/RotationConfigWindow_Config.cs	225	preserve	-	Delete			keyboard key name
-f2b89971f2	RotationSolver/UI/RotationConfigWindow_Config.cs	229	translate	P1	Configs/Backups location: {0}		設定／備份位置：{0}	
-4731dcffea	RotationSolver/UI/RotationConfigWindow_Config.cs	231	translate	P1	Backup Configs		備份設定	
-e539023c33	RotationSolver/UI/RotationConfigWindow_Config.cs	236	translate	P1	Restore Configs	!Restore=恢復預設#Addon:4117:0;!Restore=開始復原#Addon:4768:0	還原設定	
-07e398f674	RotationSolver/UI/RotationConfigWindow_Config.cs	269	preserve	-	{0}			
+e4b0cc9b1e	RotationSolver/UI/RotationConfigWindow_Config.cs	196	internal-id	-				
+deee5c67ab	RotationSolver/UI/RotationConfigWindow_Config.cs	225	preserve	-	↑			
+457957fd5e	RotationSolver/UI/RotationConfigWindow_Config.cs	226	preserve	-	↓			
+492ef7d414	RotationSolver/UI/RotationConfigWindow_Config.cs	227	preserve	-	Delete			keyboard key name
+f2b89971f2	RotationSolver/UI/RotationConfigWindow_Config.cs	231	translate	P1	Configs/Backups location: {0}		設定／備份位置：{0}	
+4731dcffea	RotationSolver/UI/RotationConfigWindow_Config.cs	233	translate	P1	Backup Configs		備份設定	
+e539023c33	RotationSolver/UI/RotationConfigWindow_Config.cs	238	translate	P1	Restore Configs	!Restore=恢復預設#Addon:4117:0;!Restore=開始復原#Addon:4768:0	還原設定	
+07e398f674	RotationSolver/UI/RotationConfigWindow_Config.cs	271	preserve	-	{0}			
 c5164981f9	RotationSolver/UI/SearchableConfigs/AutoHealCheckBox.cs	48	log	-	Property '{0}' not found in Configs.			
 0045812134	RotationSolver/UI/SearchableConfigs/AutoHealCheckBox.cs	61	internal-id	-	Healing things			
 86e4598f91	RotationSolver/UI/SearchableConfigs/AutoHealCheckBox.cs	69	preserve	-				

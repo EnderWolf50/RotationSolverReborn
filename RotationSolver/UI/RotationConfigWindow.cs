@@ -523,7 +523,7 @@ public partial class RotationConfigWindow : Window
                     ImGuiHelper.DrawItemMiddle(() =>
                     {
                         Vector2 cursor = ImGui.GetCursorPos();
-                        if (ImGuiHelper.NoPaddingNoColorImageButton(icon, Vector2.One * iconSize, tabId))
+                        if (ImGuiHelper.NoPaddingNoColorImageButton(icon, Vector2.One * iconSize, Loc.IsTraditionalChinese ? tabId : displayName))
                         {
                             _activeTab = item;
                             _searchResults = [];
@@ -542,7 +542,8 @@ public partial class RotationConfigWindow : Window
                 }
                 else
                 {
-                    if (ImGui.Selectable($"{displayName}###{tabId}", _activeTab == item, ImGuiSelectableFlags.None, new Vector2(0, 20)))
+                    string label = Loc.IsTraditionalChinese ? $"{displayName}###{tabId}" : displayName;
+                    if (ImGui.Selectable(label, _activeTab == item, ImGuiSelectableFlags.None, new Vector2(0, 20)))
                     {
                         _activeTab = item;
                         _searchResults = [];

@@ -245,7 +245,7 @@ eed71d1c54	RotationSolver.Basic/Configuration/Configs.cs	574	translate	P1	HP sta
 bf96db1a45	RotationSolver.Basic/Configuration/Configs.cs	574	translate	P1	Controls how much party members' HP must differ before using AoE healing instead of single-target heals. Lower values require party members to have more similar HP for AoE healing to trigger (more selective). Higher values allow AoE healing even when HP differences are larger (less selective). Adjust only if you want to fine-tune AoE heal behavior.	Party Members=小隊隊員#Addon:960:0;Party Members=小隊#Addon:3992:0;Party Members=隊員介紹#Addon:14946:0;Party Members=允許小隊成員入場#Addon:15345:0;Single-target=單體#Addon:9610:0	控制小隊隊員的 HP 必須相差多少，才會使用 AoE 治療而非單體治療。數值越低，小隊隊員的 HP 必須越接近才會觸發 AoE 治療（較挑剔）。數值越高，即使 HP 差距較大也允許 AoE 治療（較不挑剔）。只在你想微調 AoE 治療行為時才調整。	wrapped at use: RotationSolver/UI/SearchableConfigs/Searchable.cs:201 (Searchable.Description)
 3d6a57fd91	RotationSolver.Basic/Configuration/Configs.cs	579	translate	P1	Heal party members when not in combat.	Party Members=小隊隊員#Addon:960:0;Party Members=小隊#Addon:3992:0;Party Members=隊員介紹#Addon:14946:0;Party Members=允許小隊成員入場#Addon:15345:0	非戰鬥時治療小隊隊員。	wrapped at use: RotationSolver/UI/SearchableConfigs/Searchable.cs:192 (Searchable.Name)
 bfb479ff62	RotationSolver.Basic/Configuration/Configs.cs	583	translate	P1	Heal solo instance NPCs (Only enable as needed)	!instance=分線#glossary;NPCs=NPC#glossary	治療單人副本中的 NPC（僅在需要時啟用）	wrapped at use: RotationSolver/UI/SearchableConfigs/Searchable.cs:192 (Searchable.Name)
-3fe3c08d07	RotationSolver.Basic/Configuration/Configs.cs	583	preserve	-	Experimental.			
+3fe3c08d07	RotationSolver.Basic/Configuration/Configs.cs	583	translate	P1	Experimental.		實驗功能。	wrapped at use: RotationSolver/UI/SearchableConfigs/Searchable.cs:201 (Searchable.Description)
 7e3c7a8b73	RotationSolver.Basic/Configuration/Configs.cs	587	translate	P1	Heal and raise Party NPCs.	Party=組隊#Addon:176:0;Party=小隊#Addon:310:0;NPCs=NPC#glossary	治療與復活小隊中的 NPC。	wrapped at use: RotationSolver/UI/SearchableConfigs/Searchable.cs:192 (Searchable.Name)
 7f7a611675	RotationSolver.Basic/Configuration/Configs.cs	591	translate	P1	Treat your chocobo as a party member	Party Member=小隊#Addon:1228:0;Party Member=小隊隊員#OnlineStatus:37:6;chocobo=陸行鳥#Addon:9081:0	將你的陸行鳥視為小隊隊員	wrapped at use: RotationSolver/UI/SearchableConfigs/Searchable.cs:192 (Searchable.Name)
 f159230929	RotationSolver.Basic/Configuration/Configs.cs	595	translate	P1	Treat focus targeted player as party member in alliance raids	Party Member=小隊#Addon:1228:0;Party Member=小隊隊員#OnlineStatus:37:6;Alliance Raids=團隊任務#ContentRoulette:15:1	在團隊任務中將焦點目標的玩家視為小隊隊員	wrapped at use: RotationSolver/UI/SearchableConfigs/Searchable.cs:192 (Searchable.Name)
@@ -441,7 +441,7 @@ fec0ab9a3e	RotationSolver.Basic/Data/RSCommandType.cs	167	translate	P0	Open the 
 3c58185f40	RotationSolver.Basic/Data/RSCommandType.cs	173	translate	P0	Perform the actions.		執行技能。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:1418 (About > Macros via GetDescription); RotationSolver/UI/ControlWindow.cs:244
 c91a10313e	RotationSolver.Basic/Data/RSCommandType.cs	179	translate	P0	Toggle the actions.		切換技能。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:1418 (About > Macros via GetDescription); RotationSolver/UI/ControlWindow.cs:244
 10c73fa6eb	RotationSolver.Basic/Data/RSCommandType.cs	185	translate	P0	Do the next action.		執行下一個技能。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:1418 (About > Macros via GetDescription); RotationSolver/UI/ControlWindow.cs:244
-a16e1895da	RotationSolver.Basic/Data/RSCommandType.cs	191	translate	P0	Cycles between states following settings in Target > Configuration.		依照 Target > Configuration 中的設定在各狀態之間循環。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:1418 (About > Macros via GetDescription); RotationSolver/UI/ControlWindow.cs:244
+a16e1895da	RotationSolver.Basic/Data/RSCommandType.cs	191	translate	P0	Cycles between states following settings in Target > Configuration.		依照 目標 > 設定 中的設定在各狀態之間循環。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:1418 (About > Macros via GetDescription); RotationSolver/UI/ControlWindow.cs:244
 30026c2b41	RotationSolver.Basic/Data/RaiseType.cs	11	translate	P1	Raise only party members.	Party Members=小隊隊員#Addon:960:0;Party Members=小隊#Addon:3992:0;Party Members=隊員介紹#Addon:14946:0;Party Members=允許小隊成員入場#Addon:15345:0	只復活小隊隊員。	wrapped at use: RotationSolver/UI/SearchableConfigs/EnumSearch.cs:21 (GetDescription)
 6c57b05c4f	RotationSolver.Basic/Data/RaiseType.cs	17	translate	P1	Raise party members and alliance supports.	Party Members=小隊隊員#Addon:960:0;Party Members=小隊#Addon:3992:0;Party Members=隊員介紹#Addon:14946:0;Party Members=允許小隊成員入場#Addon:15345:0	復活小隊隊員與團隊中的支援者。	wrapped at use: RotationSolver/UI/SearchableConfigs/EnumSearch.cs:21 (GetDescription)
 6411b73fac	RotationSolver.Basic/Data/RaiseType.cs	23	translate	P1	Raise party members and alliance healers.	Party Members=小隊隊員#Addon:960:0;Party Members=小隊#Addon:3992:0;Party Members=隊員介紹#Addon:14946:0;Party Members=允許小隊成員入場#Addon:15345:0	復活小隊隊員與團隊中的治療職業。	wrapped at use: RotationSolver/UI/SearchableConfigs/EnumSearch.cs:21 (GetDescription)
@@ -1543,13 +1543,13 @@ abfbf9197f	RotationSolver/Commands/RSCommands_Actions.cs	349	log	-	StartOnPartyI
 7269c6fa24	RotationSolver/Commands/RSCommands_Actions.cs	436	log	-	StartOnFieldOpInCombat: {0} InCombat: {1}.			
 bb0927a6d9	RotationSolver/Commands/RSCommands_Actions.cs	453	log	-	StartOnFieldOpInCombat: {0} Is Targeted By Hostile.			
 306381b643	RotationSolver/Commands/RSCommands_Actions.cs	513	log	-	Exception in UpdateRotationState: {0}			
-396eb24c6e	RotationSolver/Commands/RSCommands_BasicInfo.cs	57	preserve	-	cancel			
-f24f188523	RotationSolver/Commands/RSCommands_BasicInfo.cs	59	internal-id	-	off			command or state token
-6bba6a48d9	RotationSolver/Commands/RSCommands_BasicInfo.cs	79	translate	P0	Set current TargetingType to {0}.		已將目前的 TargetingType 設為 {0}。	
-30f32db5d0	RotationSolver/Commands/RSCommands_BasicInfo.cs	84	translate	P0	{0} is not in TargetingTypes list.		{0} 不在 TargetingTypes 清單中。	
-e857615f23	RotationSolver/Commands/RSCommands_BasicInfo.cs	127	preserve	-				
-2d76c53738	RotationSolver/Commands/RSCommands_BasicInfo.cs	129	preserve	-	{0} {1}			
-90550d71ba	RotationSolver/Commands/RSCommands_BasicInfo.cs	132	preserve	-	 {0}			
+396eb24c6e	RotationSolver/Commands/RSCommands_BasicInfo.cs	66	preserve	-	cancel			
+f24f188523	RotationSolver/Commands/RSCommands_BasicInfo.cs	68	internal-id	-	off			command or state token
+6bba6a48d9	RotationSolver/Commands/RSCommands_BasicInfo.cs	88	translate	P0	Set current TargetingType to {0}.		已將目前的 TargetingType 設為 {0}。	
+30f32db5d0	RotationSolver/Commands/RSCommands_BasicInfo.cs	93	translate	P0	{0} is not in TargetingTypes list.		{0} 不在 TargetingTypes 清單中。	
+e857615f23	RotationSolver/Commands/RSCommands_BasicInfo.cs	136	preserve	-				
+2d76c53738	RotationSolver/Commands/RSCommands_BasicInfo.cs	138	preserve	-	{0} {1}			
+90550d71ba	RotationSolver/Commands/RSCommands_BasicInfo.cs	141	preserve	-	 {0}			
 0381c198b8	RotationSolver/Commands/RSCommands_OtherCommand.cs	97	translate	P0	Invalid setting command format.		設定指令格式無效。	
 02c7df9c89	RotationSolver/Commands/RSCommands_OtherCommand.cs	113	translate	P0	Invalid setting command format.		設定指令格式無效。	
 9e24ced18c	RotationSolver/Commands/RSCommands_OtherCommand.cs	117	preserve	-	TargetingTypes			
@@ -1917,9 +1917,9 @@ b8913b4516	RotationSolver/Data/UiString.cs	583	translate	P1	Move Back		後退	wr
 83a898d3ab	RotationSolver/Data/UiString.cs	604	translate	P1	Auto Target		自動目標	wrapped at use: RotationSolver/Data/UiString.cs:655,669 (EnumExtensions.GetDescription)
 5d2bc534d7	RotationSolver/Data/UiString.cs	607	translate	P1	Manual Target		手動目標	wrapped at use: RotationSolver/Data/UiString.cs:655,669 (EnumExtensions.GetDescription)
 e99ed4f57b	RotationSolver/Data/UiString.cs	610	translate	P1	Off		關閉	wrapped at use: RotationSolver/Data/UiString.cs:655,669 (EnumExtensions.GetDescription)
-dec867d677	RotationSolver/Data/UiString.cs	613	translate	P1	Open config window		開啟設定視窗	wrapped at use: RotationSolver/Data/UiString.cs:655,669 (EnumExtensions.GetDescription)
-fce47c5c25	RotationSolver/Data/UiString.cs	616	translate	P1	Start RSR combat rotation state	combat rotation=技能循環#glossary	啟動 RSR 技能循環狀態	wrapped at use: RotationSolver/Data/UiString.cs:655,669 (EnumExtensions.GetDescription)
-1cd8471306	RotationSolver/Data/UiString.cs	619	translate	P1	Disable RSR combat rotation state	combat rotation=技能循環#glossary	停用 RSR 技能循環狀態	wrapped at use: RotationSolver/Data/UiString.cs:655,669 (EnumExtensions.GetDescription)
+dec867d677	RotationSolver/Data/UiString.cs	613	translate	P0	Open config window		開啟設定視窗	wrapped at use: RotationSolver/Data/UiString.cs:655,669 (EnumExtensions.GetDescription)
+fce47c5c25	RotationSolver/Data/UiString.cs	616	translate	P0	Start RSR combat rotation state	combat rotation=技能循環#glossary	啟動 RSR 技能循環狀態	wrapped at use: RotationSolver/Data/UiString.cs:655,669 (EnumExtensions.GetDescription)
+1cd8471306	RotationSolver/Data/UiString.cs	619	translate	P0	Disable RSR combat rotation state	combat rotation=技能循環#glossary	停用 RSR 技能循環狀態	wrapped at use: RotationSolver/Data/UiString.cs:655,669 (EnumExtensions.GetDescription)
 84f9197730	RotationSolver/Data/UiString.cs	622	translate	P1	Rotation Solver Reborn Settings v	!Rotation=切換顯示的幣種#Addon:5769:0;!Rotation=旋轉#Addon:14712:0;!solver=求解器#glossary	Rotation Solver Reborn 設定 v	wrapped at use: RotationSolver/Data/UiString.cs:655,669 (EnumExtensions.GetDescription)
 42a86dabf0	RotationSolver/Data/UiString.cs	625	translate	P1	This config is job-specific		此設定為特職專用	wrapped at use: RotationSolver/Data/UiString.cs:655,669 (EnumExtensions.GetDescription)
 cd6304d658	RotationSolver/Data/UiString.cs	628	translate	P1	This option is unavailable with your current job\n \nRoles or jobs needed:\n{0}	!Roles=招募職能#Addon:2228:0;!Roles=指定職能#Addon:2244:0	此選項無法在你目前的特職使用\n \n需要的職能或特職：\n{0}	wrapped at use: RotationSolver/Data/UiString.cs:655,669 (EnumExtensions.GetDescription)
@@ -2932,34 +2932,34 @@ f5274d798c	RotationSolver/UI/OverlayWindow.cs	103	log	-	{0} failed to draw on Sc
 d6bd3cf869	RotationSolver/UI/RotationConfigWindow.cs	67	translate	P1	Use the search box (top-left) to jump directly to settings.		使用搜尋框（左上角）直接跳到設定。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
 a00ac63b5c	RotationSolver/UI/RotationConfigWindow.cs	68	translate	P1	Click the external-link icon in search results to jump to that menu.	!Search Results=結果一覽#Addon:1950:0	點擊搜尋結果中的外部連結圖示，即可跳到該選單。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
 992ee3687a	RotationSolver/UI/RotationConfigWindow.cs	69	translate	P1	Right-click a setting label to copy a ready-to-use /rotation Settings command.		在設定標籤上按右鍵，可複製可直接使用的 /rotation Settings 指令。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
-d5e8cbd9bc	RotationSolver/UI/RotationConfigWindow.cs	70	translate	P1	Actions tab: click an action icon to configure, enable/disable, or set hotkeys.	Actions=職業技能#Addon:683:0;Actions=技能資訊#Addon:1925:0;Actions=特效#Addon:2566:0;Actions=技能#Addon:4997:0;Actions=一般技能#Addon:5540:0;Actions=ACTIONS#Addon:12260:0;Actions=可放入快速鍵#Addon:14492:0	Actions 分頁：點擊技能圖示以調整設定、啟用或停用技能，或設定快捷鍵。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
-bbae86c328	RotationSolver/UI/RotationConfigWindow.cs	71	translate	P1	Actions: toggle 'Show on CD Window' to include an action in the cooldown overlay.	Actions=職業技能#Addon:683:0;Actions=技能資訊#Addon:1925:0;Actions=特效#Addon:2566:0;Actions=技能#Addon:4997:0;Actions=一般技能#Addon:5540:0;Actions=ACTIONS#Addon:12260:0;Actions=可放入快速鍵#Addon:14492:0;overlay=覆蓋層#glossary	Actions：切換「顯示在冷卻視窗」，將技能加入冷卻覆蓋層。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
-1e49578a4a	RotationSolver/UI/RotationConfigWindow.cs	72	translate	P1	Actions: enable 'Intercepted' to let RSR fire an action you queue (PvE only).	Actions=職業技能#Addon:683:0;Actions=技能資訊#Addon:1925:0;Actions=特效#Addon:2566:0;Actions=技能#Addon:4997:0;Actions=一般技能#Addon:5540:0;Actions=ACTIONS#Addon:12260:0;Actions=可放入快速鍵#Addon:14492:0	Actions：啟用「Intercepted」，讓 RSR 發動你排入佇列的技能（僅限 PvE）。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
-02b390c538	RotationSolver/UI/RotationConfigWindow.cs	73	translate	P1	UI > Information: enable DTR status, toasts, original cooldowns, and these hints.		UI > 資訊：啟用基本情報列狀態、快顯通知、原始冷卻時間與這些提示。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
-36873ad7ad	RotationSolver/UI/RotationConfigWindow.cs	74	translate	P1	UI > Windows: enable Next Action, Control, Cooldown, and Timeline windows.	!Control=加工精度#Addon:275:0	UI > 視窗：啟用下一個技能、控制、冷卻與時間軸視窗。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
+d5e8cbd9bc	RotationSolver/UI/RotationConfigWindow.cs	70	translate	P1	Actions tab: click an action icon to configure, enable/disable, or set hotkeys.	Actions=職業技能#Addon:683:0;Actions=技能資訊#Addon:1925:0;Actions=特效#Addon:2566:0;Actions=技能#Addon:4997:0;Actions=一般技能#Addon:5540:0;Actions=ACTIONS#Addon:12260:0;Actions=可放入快速鍵#Addon:14492:0	技能 分頁：點擊技能圖示以調整設定、啟用或停用技能，或設定快捷鍵。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
+bbae86c328	RotationSolver/UI/RotationConfigWindow.cs	71	translate	P1	Actions: toggle 'Show on CD Window' to include an action in the cooldown overlay.	Actions=職業技能#Addon:683:0;Actions=技能資訊#Addon:1925:0;Actions=特效#Addon:2566:0;Actions=技能#Addon:4997:0;Actions=一般技能#Addon:5540:0;Actions=ACTIONS#Addon:12260:0;Actions=可放入快速鍵#Addon:14492:0;overlay=覆蓋層#glossary	技能：切換「顯示在冷卻視窗」，將技能加入冷卻覆蓋層。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
+1e49578a4a	RotationSolver/UI/RotationConfigWindow.cs	72	translate	P1	Actions: enable 'Intercepted' to let RSR fire an action you queue (PvE only).	Actions=職業技能#Addon:683:0;Actions=技能資訊#Addon:1925:0;Actions=特效#Addon:2566:0;Actions=技能#Addon:4997:0;Actions=一般技能#Addon:5540:0;Actions=ACTIONS#Addon:12260:0;Actions=可放入快速鍵#Addon:14492:0	技能：啟用「允許技能被攔截系統攔截」，讓 RSR 發動你排入佇列的技能（僅限 PvE）。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
+02b390c538	RotationSolver/UI/RotationConfigWindow.cs	73	translate	P1	UI > Information: enable DTR status, toasts, original cooldowns, and these hints.		介面 > 資訊：啟用基本情報列狀態、快顯通知、原始冷卻時間與這些提示。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
+36873ad7ad	RotationSolver/UI/RotationConfigWindow.cs	74	translate	P1	UI > Windows: enable Next Action, Control, Cooldown, and Timeline windows.	!Control=加工精度#Addon:275:0	介面 > 視窗：啟用下一個技能、控制、冷卻與時間軸視窗。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
 429adacbf8	RotationSolver/UI/RotationConfigWindow.cs	75	translate	P1	Next Action: 'No Inputs' and 'No Move' options change overlay behavior.	overlay=覆蓋層#glossary	下一個技能：「無輸入」與「不可移動」選項會改變覆蓋層的行為。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
-4adb1a2fc6	RotationSolver/UI/RotationConfigWindow.cs	76	translate	P1	Only show windows in duty or with enemies: UI > Windows > Only show with hostile or in duty.	In Duty=任務中#OnlineStatus:43:6	只在任務中或有敵人時顯示視窗：UI > 視窗 > 只在有敵對目標或任務中顯示。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
-a7c28be262	RotationSolver/UI/RotationConfigWindow.cs	77	translate	P1	List tab: manage dispels, priority statuses, knockbacks, invincibility, and no-casting lists.		List 分頁：管理驅散、優先狀態、擊退、無敵與禁止詠唱清單。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
-dceba1ef5f	RotationSolver/UI/RotationConfigWindow.cs	78	translate	P1	List tab: use 'Reset and Update' to restore curated lists quickly.		List 分頁：使用「Reset and Update」快速還原精選清單。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
+4adb1a2fc6	RotationSolver/UI/RotationConfigWindow.cs	76	translate	P1	Only show windows in duty or with enemies: UI > Windows > Only show with hostile or in duty.	In Duty=任務中#OnlineStatus:43:6	只在任務中或有敵人時顯示視窗：介面 > 視窗 > 只在有敵對目標或任務中顯示。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
+a7c28be262	RotationSolver/UI/RotationConfigWindow.cs	77	translate	P1	List tab: manage dispels, priority statuses, knockbacks, invincibility, and no-casting lists.		清單 分頁：管理驅散、優先狀態、擊退、無敵與禁止詠唱清單。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
+dceba1ef5f	RotationSolver/UI/RotationConfigWindow.cs	78	translate	P1	List tab: use 'Reset and Update' to restore curated lists quickly.		清單 分頁：使用「重設並更新」快速還原精選清單。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
 9b733c1bac	RotationSolver/UI/RotationConfigWindow.cs	79	translate	P1	Status lists: press '+' to search by name or ID; fuzzy search is supported.	!By Name=按名字排列#Addon:1173:0;ID=編號#Addon:1897:0	狀態清單：按「+」依名稱或編號搜尋；支援模糊搜尋。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
 adc313e596	RotationSolver/UI/RotationConfigWindow.cs	80	translate	P1	Status lists: right-click an icon to remove; Delete key works in the popup too.		狀態清單：在圖示上按右鍵即可移除；彈出視窗中也可使用 Delete 鍵。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
-c0fdd81305	RotationSolver/UI/RotationConfigWindow.cs	81	translate	P1	Target tab: tweak target selection, vision cone, engage behavior, and dummy/boss handling.	boss=頭目#glossary;tweak=調整#glossary	Target 分頁：調整目標選取、視野錐、開戰行為以及木人／頭目的處理。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
-c52bcbc785	RotationSolver/UI/RotationConfigWindow.cs	82	translate	P1	Target tab: set /rotation Cycle behaviour and targeting delays.		Target 分頁：設定 /rotation Cycle 行為與目標選取延遲。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
+c0fdd81305	RotationSolver/UI/RotationConfigWindow.cs	81	translate	P1	Target tab: tweak target selection, vision cone, engage behavior, and dummy/boss handling.	boss=頭目#glossary;tweak=調整#glossary	目標 分頁：調整目標選取、視野錐、開戰行為以及木人／頭目的處理。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
+c52bcbc785	RotationSolver/UI/RotationConfigWindow.cs	82	translate	P1	Target tab: set /rotation Cycle behaviour and targeting delays.		目標 分頁：設定 /rotation Cycle 行為與目標選取延遲。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
 975e73c70d	RotationSolver/UI/RotationConfigWindow.cs	83	translate	P1	Manage TargetingTypes via chat: /rotation Settings TargetingTypes add|remove <Type>.		透過聊天管理 TargetingTypes：/rotation Settings TargetingTypes add|remove <Type>。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
-682cd16ead	RotationSolver/UI/RotationConfigWindow.cs	84	translate	P1	Auto > Action Usage: allow/deny oGCDs, set AoE style, tinctures, interrupts, and True North.	True North=真北#Action:7546:0	Auto > 技能使用：允許或禁止 oGCD、設定 AoE 方式、爆發藥、打斷與真北。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint; glossary: tincture=爆發藥; interrupt=打斷
-bceab00414	RotationSolver/UI/RotationConfigWindow.cs	85	translate	P1	Auto > Healing: adjust thresholds and non-healer healing behavior.	!Healing=恢復資訊#Addon:1927:0	Auto > 治療：調整門檻與非治療職業的治療行為。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
-a4f5273592	RotationSolver/UI/RotationConfigWindow.cs	86	translate	P1	Healer: customize Raise/Swiftcast and prioritization in Auto > Healing.	Healer=治療職業#Addon:1083:0;Healer=治療#Addon:4913:0;!Healing=恢復資訊#Addon:1927:0	治療職業：在 Auto > 治療中自訂復活／即刻詠唱與優先順序。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
-7f9822b4fc	RotationSolver/UI/RotationConfigWindow.cs	87	translate	P1	Ground AoEs: Auto > Healing has options to place beneficial ground actions smartly.	!Healing=恢復資訊#Addon:1927:0	地面 AoE：Auto > 治療中有選項可聰明地放置有益的地面技能。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
-6eaa6a21bb	RotationSolver/UI/RotationConfigWindow.cs	88	translate	P1	Basic > Timer: tune Action Ahead and Min Updating Time to balance performance vs weaving.	weaving=穿插能力技#glossary	Basic > 計時：調整技能提前量與最短更新時間，在效能與穿插能力技之間取得平衡。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
-813cdb7476	RotationSolver/UI/RotationConfigWindow.cs	89	translate	P1	Basic > Auto Switch: auto on/off for countdowns, deaths, area transitions, and more.		Basic > 自動切換：倒數、死亡、區域轉換等情況的自動開關。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
-6e9e8ba3bf	RotationSolver/UI/RotationConfigWindow.cs	90	translate	P1	Teaching Mode highlights targets; color is in UI > Information.		教學模式會標示目標；顏色在 UI > 資訊中。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
-72f633046f	RotationSolver/UI/RotationConfigWindow.cs	91	translate	P1	Job tab: edit DNC partner, SGE Kardia tank, and AST card priorities when on those jobs.	Job=特職技能#Addon:684:0;Job=特職#Addon:804:0;Dancer=舞者#ClassJob:38:0;Sage=賢者#ClassJob:40:0;Astrologian=占星術師#ClassJob:33:0;Kardia=心關#Action:24285:0	Job 分頁：在這些特職時，可編輯舞者舞伴、賢者心關防護職業與占星術師卡牌的優先順序。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
-ecd7307b1b	RotationSolver/UI/RotationConfigWindow.cs	92	translate	P1	About > Macros lists available chat/macro commands and helpful syntax.	macro=巨集#glossary	About > Macros 列出可用的聊天／巨集指令與實用語法。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
-8e1fe4e77f	RotationSolver/UI/RotationConfigWindow.cs	93	translate	P1	About > Links: open config folder, GitHub, Ko-fi, and Discord.	folder=資料夾#glossary	About > Links：開啟設定資料夾、GitHub、Ko-fi 與 Discord。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
-91bab9b4f7	RotationSolver/UI/RotationConfigWindow.cs	94	translate	P1	Extra > Internal: Backup/Restore configs safely.	!Restore=恢復預設#Addon:4117:0;!Restore=開始復原#Addon:4768:0	Extra > Internal：安全地備份／還原設定。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
-b70666cd32	RotationSolver/UI/RotationConfigWindow.cs	95	translate	P1	Extra: optional tweaks like removing animation/cooldown delay.		Extra：選用的調整，例如移除動作／冷卻延遲。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
+682cd16ead	RotationSolver/UI/RotationConfigWindow.cs	84	translate	P1	Auto > Action Usage: allow/deny oGCDs, set AoE style, tinctures, interrupts, and True North.	True North=真北#Action:7546:0	自動 > 技能使用：允許或禁止 oGCD、設定 AoE 方式、爆發藥、打斷與真北。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint; glossary: tincture=爆發藥; interrupt=打斷
+bceab00414	RotationSolver/UI/RotationConfigWindow.cs	85	translate	P1	Auto > Healing: adjust thresholds and non-healer healing behavior.	!Healing=恢復資訊#Addon:1927:0	自動 > 治療：調整門檻與非治療職業的治療行為。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
+a4f5273592	RotationSolver/UI/RotationConfigWindow.cs	86	translate	P1	Healer: customize Raise/Swiftcast and prioritization in Auto > Healing.	Healer=治療職業#Addon:1083:0;Healer=治療#Addon:4913:0;!Healing=恢復資訊#Addon:1927:0	治療職業：在 自動 > 治療中自訂復活／即刻詠唱與優先順序。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
+7f9822b4fc	RotationSolver/UI/RotationConfigWindow.cs	87	translate	P1	Ground AoEs: Auto > Healing has options to place beneficial ground actions smartly.	!Healing=恢復資訊#Addon:1927:0	地面 AoE：自動 > 治療中有選項可聰明地放置有益的地面技能。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
+6eaa6a21bb	RotationSolver/UI/RotationConfigWindow.cs	88	translate	P1	Basic > Timer: tune Action Ahead and Min Updating Time to balance performance vs weaving.	weaving=穿插能力技#glossary	基本 > 計時：調整技能提前量與最短更新時間，在效能與穿插能力技之間取得平衡。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
+813cdb7476	RotationSolver/UI/RotationConfigWindow.cs	89	translate	P1	Basic > Auto Switch: auto on/off for countdowns, deaths, area transitions, and more.		基本 > 自動切換：倒數、死亡、區域轉換等情況的自動開關。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
+6e9e8ba3bf	RotationSolver/UI/RotationConfigWindow.cs	90	translate	P1	Teaching Mode highlights targets; color is in UI > Information.		教學模式會標示目標；顏色在 介面 > 資訊中。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
+72f633046f	RotationSolver/UI/RotationConfigWindow.cs	91	translate	P1	Job tab: edit DNC partner, SGE Kardia tank, and AST card priorities when on those jobs.	Job=特職技能#Addon:684:0;Job=特職#Addon:804:0;Dancer=舞者#ClassJob:38:0;Sage=賢者#ClassJob:40:0;Astrologian=占星術師#ClassJob:33:0;Kardia=心關#Action:24285:0	特職 分頁：在這些特職時，可編輯舞者舞伴、賢者心關防護職業與占星術師卡牌的優先順序。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
+ecd7307b1b	RotationSolver/UI/RotationConfigWindow.cs	92	translate	P1	About > Macros lists available chat/macro commands and helpful syntax.	macro=巨集#glossary	關於 > 巨集 列出可用的聊天／巨集指令與實用語法。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
+8e1fe4e77f	RotationSolver/UI/RotationConfigWindow.cs	93	translate	P1	About > Links: open config folder, GitHub, Ko-fi, and Discord.	folder=資料夾#glossary	關於 > 連結：開啟設定資料夾、GitHub、Ko-fi 與 Discord。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
+91bab9b4f7	RotationSolver/UI/RotationConfigWindow.cs	94	translate	P1	Extra > Internal: Backup/Restore configs safely.	!Restore=恢復預設#Addon:4117:0;!Restore=開始復原#Addon:4768:0	額外 > 內部：安全地備份／還原設定。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
+b70666cd32	RotationSolver/UI/RotationConfigWindow.cs	95	translate	P1	Extra: optional tweaks like removing animation/cooldown delay.		額外：選用的調整，例如移除動作／冷卻延遲。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
 62b3a62e5d	RotationSolver/UI/RotationConfigWindow.cs	96	translate	P1	Click the cube icon at the bottom-left of the sidebar to copy diagnostic info to clipboard.		點擊側邊欄左下角的方塊圖示，即可將診斷資訊複製到剪貼簿。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
-ac19217308	RotationSolver/UI/RotationConfigWindow.cs	97	translate	P1	Timeline window can visualize recent actions (UI > Windows).		時間軸視窗可將最近的技能視覺化（UI > 視窗）。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
+ac19217308	RotationSolver/UI/RotationConfigWindow.cs	97	translate	P1	Timeline window can visualize recent actions (UI > Windows).		時間軸視窗可將最近的技能視覺化（介面 > 視窗）。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
 dc495eb287	RotationSolver/UI/RotationConfigWindow.cs	98	translate	P1	Do damage, don't die		打出傷害，別死	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
 8896ce72b6	RotationSolver/UI/RotationConfigWindow.cs	99	translate	P1	Healing: the only HP that matters is the last one	!Healing=恢復資訊#Addon:1927:0	治療：唯一重要的 HP 是最後那一點	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
 f3274e493d	RotationSolver/UI/RotationConfigWindow.cs	100	translate	P1	Be kind		友善待人	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:914 (usage hints); usage hint
@@ -3010,514 +3010,524 @@ cdc469f813	RotationSolver/UI/RotationConfigWindow.cs	409	preserve	-	{0}
 5222256804	RotationSolver/UI/RotationConfigWindow.cs	435	internal-id	-				
 ad848f666a	RotationSolver/UI/RotationConfigWindow.cs	450	translate	P1	Tic-tac-toe winner!		井字遊戲贏家！	
 ab0ddeb51b	RotationSolver/UI/RotationConfigWindow.cs	461	internal-id	-	Rotation Solver Side bar			
-8a25edf302	RotationSolver/UI/RotationConfigWindow.cs	498	translate	P1	Duty - {0}	Duty=任務#Addon:2225:0;Duty=副本任務專用#Addon:3770:0;Duty=項目#Addon:15903:0;Duty=任務輔助#MainCommand:43:5;Duty=任務情報#MainCommandCategory:2:1	任務 - {0}	
-7eee0f2690	RotationSolver/UI/RotationConfigWindow.cs	499	translate	P1	Duty - Variant	Duty=任務#Addon:2225:0;Duty=副本任務專用#Addon:3770:0;Duty=項目#Addon:15903:0;Duty=任務輔助#MainCommand:43:5;Duty=任務情報#MainCommandCategory:2:1;Variant=多變迷宮#Addon:15402:0	任務 - 多變迷宮	
-d65bcfa7b5	RotationSolver/UI/RotationConfigWindow.cs	500	translate	P1	Duty - Bozja	Duty=任務#Addon:2225:0;Duty=副本任務專用#Addon:3770:0;Duty=項目#Addon:15903:0;Duty=任務輔助#MainCommand:43:5;Duty=任務情報#MainCommandCategory:2:1	任務 - 博茲雅	Bozja=博茲雅, prefix of PlaceName:3534 南方博茲雅戰線
-a6383be73d	RotationSolver/UI/RotationConfigWindow.cs	501	translate	P1	Duty - Monster Hunter	Duty=任務#Addon:2225:0;Duty=副本任務專用#Addon:3770:0;Duty=項目#Addon:15903:0;Duty=任務輔助#MainCommand:43:5;Duty=任務情報#MainCommandCategory:2:1;!Monster=魔物#Addon:9632:0	任務 - Monster Hunter	
-fee6136dd1	RotationSolver/UI/RotationConfigWindow.cs	502	translate	P1	Duty	Duty=任務#Addon:2225:0;Duty=副本任務專用#Addon:3770:0;Duty=項目#Addon:15903:0;Duty=任務輔助#MainCommand:43:5;Duty=任務情報#MainCommandCategory:2:1	任務	
-efd29f367a	RotationSolver/UI/RotationConfigWindow.cs	524	preserve	-	\n \n			
-2b5e43e7b4	RotationSolver/UI/RotationConfigWindow.cs	579	internal-id	-	About Icon			ImGui ID or popup key
-01eb55001b	RotationSolver/UI/RotationConfigWindow.cs	617	preserve	-	https://raw.githubusercontent.com/{0}/{1}/main/Images/Logo.png			
-471179edfd	RotationSolver/UI/RotationConfigWindow.cs	642	log	-	UiString.ConfigWindow_NoRotation.GetDescription() returned null or empty.			
-c7af2647dc	RotationSolver/UI/RotationConfigWindow.cs	653	translate	P1	Please update your rotations!		請更新你的技能循環！	
-2796e25cbb	RotationSolver/UI/RotationConfigWindow.cs	659	preserve	-	:(			
-ef66b6a681	RotationSolver/UI/RotationConfigWindow.cs	681	preserve	-	Unknown			placeholder rotation name
-60eba9577c	RotationSolver/UI/RotationConfigWindow.cs	696	preserve	-	Delete			keyboard key name
-33b39ea79c	RotationSolver/UI/RotationConfigWindow.cs	697	preserve	-	Delete			keyboard key name
-c46fd07ba6	RotationSolver/UI/RotationConfigWindow.cs	719	preserve	-	{0} ({1})			
-4df86b927a	RotationSolver/UI/RotationConfigWindow.cs	750	internal-id	-	Rotation Solver Select Rotation	Rotation=切換顯示的幣種#Addon:5769:0;Rotation=旋轉#Addon:14712:0;solver=求解器#glossary		ImGui ID or popup key
-77731d33d0	RotationSolver/UI/RotationConfigWindow.cs	754	internal-id	-				
-de7ec3cff5	RotationSolver/UI/RotationConfigWindow.cs	810	translate	P1	Game version: 		遊戲版本：	
-abe65bb5db	RotationSolver/UI/RotationConfigWindow.cs	811	preserve	-	\n \n			
-0bfc956f43	RotationSolver/UI/RotationConfigWindow.cs	823	parser	-	release			
-9f07906c4f	RotationSolver/UI/RotationConfigWindow.cs	827	translate	P1	Warning: You are running the '{0}' branch of Dalamud. For best compatibility, use /xlbranch and switch back to 'release' branch if available for your current version of FFXIV.	Dalamud=Dalamud#glossary	警告：你正在使用 Dalamud 的「{0}」分支。為了最佳相容性，請使用 /xlbranch，若你目前的 FFXIV 版本有提供，請切回「release」分支。	
-2d925a2891	RotationSolver/UI/RotationConfigWindow.cs	835	translate	P1	Disable {0}, can cause conflicts/crashes.		請停用 {0}，可能造成衝突或當機。	
-934c7a2de4	RotationSolver/UI/RotationConfigWindow.cs	841	translate	P1	You are on an unsupported class: {0}		你目前是不支援的職業：{0}	
-ff4591e3c0	RotationSolver/UI/RotationConfigWindow.cs	914	translate	P1	Tip: {0}		提示：{0}	
-e68b87fb58	RotationSolver/UI/RotationConfigWindow.cs	928	internal-id	-	Rotation Solver Body			
-056d2d50f0	RotationSolver/UI/RotationConfigWindow.cs	966	internal-id	-	##JumpToMenu_{0}_{1}			
-e88a53fe52	RotationSolver/UI/RotationConfigWindow.cs	976	translate	P1	Open: {0}		開啟：{0}	
-d638af7fee	RotationSolver/UI/RotationConfigWindow.cs	1046	translate	P1	Unknown tab selected.		選取了未知的分頁。	
-332f91352d	RotationSolver/UI/RotationConfigWindow.cs	1058	preserve	-	Basic > {0}			tab names are enum names drawn in English
-7498ad633d	RotationSolver/UI/RotationConfigWindow.cs	1059	preserve	-	Basic > {0}			tab names are enum names drawn in English
-3e65b2f216	RotationSolver/UI/RotationConfigWindow.cs	1061	preserve	-	UI > {0}			tab names are enum names drawn in English
-52e7ed179f	RotationSolver/UI/RotationConfigWindow.cs	1062	preserve	-	UI > {0}			tab names are enum names drawn in English
-f2620a5e5b	RotationSolver/UI/RotationConfigWindow.cs	1064	preserve	-	Auto > {0}			tab names are enum names drawn in English
-e0bf52ad5e	RotationSolver/UI/RotationConfigWindow.cs	1065	preserve	-	Auto > {0}			tab names are enum names drawn in English
-193c2ac2d7	RotationSolver/UI/RotationConfigWindow.cs	1066	preserve	-	Auto > {0}			tab names are enum names drawn in English
-a98be701a9	RotationSolver/UI/RotationConfigWindow.cs	1067	preserve	-	Auto > {0}			tab names are enum names drawn in English
-848f772c4c	RotationSolver/UI/RotationConfigWindow.cs	1069	preserve	-	Target > {0}			tab names are enum names drawn in English
-364aebc520	RotationSolver/UI/RotationConfigWindow.cs	1071	preserve	-	Extra > {0}			tab names are enum names drawn in English
-689c1b1205	RotationSolver/UI/RotationConfigWindow.cs	1073	preserve	-	List > {0}			tab names are enum names drawn in English
-65f438ccd5	RotationSolver/UI/RotationConfigWindow.cs	1074	preserve	-	List > {0}			tab names are enum names drawn in English
-72072b2d14	RotationSolver/UI/RotationConfigWindow.cs	1075	preserve	-	List > {0}			tab names are enum names drawn in English
-9a53594b7a	RotationSolver/UI/RotationConfigWindow.cs	1077	preserve	-	Debug			tab names are enum names drawn in English
-3325efdc72	RotationSolver/UI/RotationConfigWindow.cs	1195	preserve	-	.			
-02a802dea2	RotationSolver/UI/RotationConfigWindow.cs	1196	internal-id	-	##{0}_{1}.Name			
-027a17c739	RotationSolver/UI/RotationConfigWindow.cs	1220	preserve	-				
-83b110978b	RotationSolver/UI/RotationConfigWindow.cs	1252	preserve	-	{0:F1}{1}			
-7efaa670d3	RotationSolver/UI/RotationConfigWindow.cs	1259	preserve	-	{0:F2}{1}			
-6c06a0fa13	RotationSolver/UI/RotationConfigWindow.cs	1330	preserve	-	https://storage.ko-fi.com/cdn/brandasset/kofi_button_red.png			
-1546942556	RotationSolver/UI/RotationConfigWindow.cs	1330	internal-id	-	Ko-fi link			ImGui ID or header value
-dc5f268d8f	RotationSolver/UI/RotationConfigWindow.cs	1332	preserve	-	https://ko-fi.com/ltscombatreborn			
-360c69c33e	RotationSolver/UI/RotationConfigWindow.cs	1338	preserve	-	https://discordapp.com/api/guilds/1064448004498653245/embed.png?style=banner2			
-bc8470250b	RotationSolver/UI/RotationConfigWindow.cs	1338	internal-id	-	Discord link			ImGui ID or header value
-53f5fd3a54	RotationSolver/UI/RotationConfigWindow.cs	1340	preserve	-	https://discord.gg/p54TZMPnC9			
-629614b756	RotationSolver/UI/RotationConfigWindow.cs	1410	translate	P1	These commands can be used to open or change plugin settings directly from chat or macros.	plugin=插件#glossary	這些指令可直接從聊天或巨集開啟或變更插件設定。	
-054f8c2436	RotationSolver/UI/RotationConfigWindow.cs	1412	translate	P1	Simply right clicking any action, setting, or toggle will pop up the macro associated with it.	macro=巨集#glossary	只要在任何技能、設定或切換上按右鍵，就會彈出對應的巨集。	
-139d1e956e	RotationSolver/UI/RotationConfigWindow.cs	1431	internal-id	-	Incompatible plugin			
-831fc8170e	RotationSolver/UI/RotationConfigWindow.cs	1441	translate	P1	Name		名稱	
-3710b65bc4	RotationSolver/UI/RotationConfigWindow.cs	1444	translate	P1	Icon/Link		圖示／連結	
-7ac3c80c5f	RotationSolver/UI/RotationConfigWindow.cs	1447	translate	P1	Features		功能	
-fe58c119be	RotationSolver/UI/RotationConfigWindow.cs	1450	translate	P1	Type		類型	
-3b10094e62	RotationSolver/UI/RotationConfigWindow.cs	1453	translate	P1	Enabled		已啟用	
-d264f56924	RotationSolver/UI/RotationConfigWindow.cs	1469	preserve	-	https://raw.githubusercontent.com/goatcorp/DalamudAssets/master/UIRes/defaultIcon.png			
-fae00a26df	RotationSolver/UI/RotationConfigWindow.cs	1487	translate	P1	Yes		是	
-3cae1bda75	RotationSolver/UI/RotationConfigWindow.cs	1487	translate	P1	No		否	
-9e7facad1c	RotationSolver/UI/RotationConfigWindow.cs	1532	preserve	-	explorer.exe			
-aa15345d01	RotationSolver/UI/RotationConfigWindow.cs	1537	translate	P1	Failed to open config folder: {0}	folder=資料夾#glossary	無法開啟設定資料夾：{0}	
-149894a780	RotationSolver/UI/RotationConfigWindow.cs	1544	preserve	-	https://GitHub-readme-stats.vercel.app/api/pin/?username=FFXIV-CombatReborn&repo=RotationSolverReborn&show_icons=true&theme=dark			
-61a2340ee9	RotationSolver/UI/RotationConfigWindow.cs	1548	preserve	-	https://GitHub.com/{0}/{1}			
-b726875e6d	RotationSolver/UI/RotationConfigWindow.cs	1554	translate	P1	Failed to load GitHub icon.		無法載入 GitHub 圖示。	
-c3bf61dd28	RotationSolver/UI/RotationConfigWindow.cs	1563	translate	P1	While the RSR Team has made effort to make RSR compatible with Autoduty, please keep in mind that RSR is not designed with botting in mind.	!Team=小隊#Addon:4759:0;!Team=陣營#Addon:11341:0	雖然 RSR 團隊已努力讓 RSR 與 Autoduty 相容，但請記得 RSR 並非為掛機而設計。	
-5f9ff38c41	RotationSolver/UI/RotationConfigWindow.cs	1565	translate	P1	This menu is for troubleshooting and initial setup purposes and is a good first step to share to get assistance.		此選單用於疑難排解與初始設定，也是求助時適合先分享的內容。	
-beafd78740	RotationSolver/UI/RotationConfigWindow.cs	1567	translate	P1	Below are relevant settings and their current states for RSR to work well with AutoDuty mode.		以下是讓 RSR 在 AutoDuty 模式下正常運作的相關設定與其目前狀態。	
-8a62f8c529	RotationSolver/UI/RotationConfigWindow.cs	1572	translate	P1	Current Targeting Mode: {0}	Targeting=目標#Addon:1303:0	目前的目標選取模式：{0}	
-1272a4c96d	RotationSolver/UI/RotationConfigWindow.cs	1575	translate	P1	Change Targeting to Autoduty Mode	Targeting=目標#Addon:1303:0	將目標選取改為 Autoduty 模式	
-9cd5d56956	RotationSolver/UI/RotationConfigWindow.cs	1581	translate	P1	NPC Heal/Raise Support Enabled: {0}	NPC=NPC#glossary;!Support=服務#Addon:1133:0	NPC 治療／復活支援已啟用：{0}	
-c8c857e871	RotationSolver/UI/RotationConfigWindow.cs	1582	translate	P1	Enable NPC Heal/Raise Support	NPC=NPC#glossary;!Support=服務#Addon:1133:0	啟用 NPC 治療／復活支援	
-5f45826a15	RotationSolver/UI/RotationConfigWindow.cs	1588	translate	P1	Auto Off Between Areas: {0}		區域間自動關閉：{0}	
-3ed49843a4	RotationSolver/UI/RotationConfigWindow.cs	1589	translate	P1	Disable Auto Off Between Areas		停用區域間自動關閉	
-c84ca6af7d	RotationSolver/UI/RotationConfigWindow.cs	1595	translate	P1	Auto Off During Cutscenes: {0}		過場動畫期間自動關閉：{0}	
-e272eec6da	RotationSolver/UI/RotationConfigWindow.cs	1596	translate	P1	Disable Auto Off During Cutscenes		停用過場動畫期間自動關閉	
-9b8f8a2963	RotationSolver/UI/RotationConfigWindow.cs	1602	translate	P1	Auto Off After Combat: {0}		戰鬥後自動關閉：{0}	
-9f374883b5	RotationSolver/UI/RotationConfigWindow.cs	1603	translate	P1	Disable Auto Off After Combat		停用戰鬥後自動關閉	
-41473de4a1	RotationSolver/UI/RotationConfigWindow.cs	1610	translate	P1	Below are plugins used by Autoduty and their current states		以下是 Autoduty 使用的插件與其目前狀態	
-cd61db5a31	RotationSolver/UI/RotationConfigWindow.cs	1616	preserve	-	AutoDuty			
-431b42a792	RotationSolver/UI/RotationConfigWindow.cs	1616	preserve	-	https://puni.sh/api/repository/erdelf			
-2f4d068a28	RotationSolver/UI/RotationConfigWindow.cs	1617	preserve	-	vnavmesh			plugin name
-c2840eb2bd	RotationSolver/UI/RotationConfigWindow.cs	1617	preserve	-	https://puni.sh/api/repository/veyn			
-2a1ba5c601	RotationSolver/UI/RotationConfigWindow.cs	1618	preserve	-	BossModReborn			
-839643da3e	RotationSolver/UI/RotationConfigWindow.cs	1618	preserve	-	https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json			
-0a18f7fb9e	RotationSolver/UI/RotationConfigWindow.cs	1619	preserve	-	Boss Mod	boss=頭目#glossary		plugin name
-867feec871	RotationSolver/UI/RotationConfigWindow.cs	1619	preserve	-	https://puni.sh/api/repository/veyn			
-54ffbf9c34	RotationSolver/UI/RotationConfigWindow.cs	1620	preserve	-	Avarice			plugin name
-019fc00b77	RotationSolver/UI/RotationConfigWindow.cs	1620	preserve	-	https://love.puni.sh/ment.json			
-c8a4f4b9dc	RotationSolver/UI/RotationConfigWindow.cs	1621	preserve	-	AutoRetainer			
-9ac0f46634	RotationSolver/UI/RotationConfigWindow.cs	1621	preserve	-	https://love.puni.sh/ment.json			
-6f4c09ea08	RotationSolver/UI/RotationConfigWindow.cs	1622	preserve	-	SkipCutscene			
-dfad82c7b5	RotationSolver/UI/RotationConfigWindow.cs	1622	preserve	-	https://raw.githubusercontent.com/KangasZ/DalamudPluginRepository/main/plugin_repository.json			
-40ed708af7	RotationSolver/UI/RotationConfigWindow.cs	1623	preserve	-	AntiAfkKick			
-d4a0808f7b	RotationSolver/UI/RotationConfigWindow.cs	1623	preserve	-	https://raw.githubusercontent.com/NightmareXIV/MyDalamudPlugins/main/pluginmaster.json			
-b082cfd5d4	RotationSolver/UI/RotationConfigWindow.cs	1624	preserve	-	Gearsetter			plugin name
-513dd901b2	RotationSolver/UI/RotationConfigWindow.cs	1624	preserve	-	https://puni.sh/api/repository/vera			
-abd9321347	RotationSolver/UI/RotationConfigWindow.cs	1628	parser	-	Boss Mod			
-9b65fba0bc	RotationSolver/UI/RotationConfigWindow.cs	1629	parser	-	BossModReborn			
-321aa9ffd8	RotationSolver/UI/RotationConfigWindow.cs	1635	parser	-	Boss Mod			
-a65eb21680	RotationSolver/UI/RotationConfigWindow.cs	1648	translate	P1	Add Plugin	plugin=插件#glossary	新增插件	
-f7172eca6b	RotationSolver/UI/RotationConfigWindow.cs	1650	log	-	Attempting to add plugin: {0} from URL: {1}			
-3d515211f5	RotationSolver/UI/RotationConfigWindow.cs	1655	log	-	Successfully added plugin: {0} from URL: {1}			
-043f6fcb16	RotationSolver/UI/RotationConfigWindow.cs	1659	log	-	Failed to add plugin: {0} from URL: {1}			
-a4e71c6be1	RotationSolver/UI/RotationConfigWindow.cs	1669	translate	P1	Add Repo		新增儲存庫	
-dbc9957c18	RotationSolver/UI/RotationConfigWindow.cs	1671	log	-	Attempting to add repository: {0}			
-eb0d64eb89	RotationSolver/UI/RotationConfigWindow.cs	1674	log	-	Successfully added repository: {0}			
-3fd295c34e	RotationSolver/UI/RotationConfigWindow.cs	1683	parser	-	Boss Mod			
-709525e3bf	RotationSolver/UI/RotationConfigWindow.cs	1686	translate	P1	{0} is {1}. Both Boss Mods cannot be installed and enabled at the same time. Please disable Boss Mod.	!boss=頭目#glossary;!mod=模組#glossary	{0} {1}。兩個 Boss Mod 不能同時安裝並啟用。請停用 Boss Mod。	
-0cd87d4109	RotationSolver/UI/RotationConfigWindow.cs	1686	translate	P1	installed and enabled		已安裝並啟用	
-e00463faa4	RotationSolver/UI/RotationConfigWindow.cs	1686	translate	P1	not enabled		未啟用	
-a0e20d6dc0	RotationSolver/UI/RotationConfigWindow.cs	1688	parser	-	Boss Mod			
-24ee6cda50	RotationSolver/UI/RotationConfigWindow.cs	1691	translate	P1	{0} is {1}. Please use BossModReborn instead, BMR has specific integration with RSR that improves RSRs ability to react to combat i.e. Gaze effects.		{0} {1}。請改用 BossModReborn，BMR 與 RSR 有專門的整合，可提升 RSR 對戰鬥的反應能力，例如凝視效果。	
-76635c5dd7	RotationSolver/UI/RotationConfigWindow.cs	1691	translate	P1	installed and enabled		已安裝並啟用	
-804a73bc85	RotationSolver/UI/RotationConfigWindow.cs	1691	translate	P1	not enabled		未啟用	
-905af96854	RotationSolver/UI/RotationConfigWindow.cs	1693	parser	-	BossModReborn			
-4f1d125b88	RotationSolver/UI/RotationConfigWindow.cs	1696	translate	P1	{0} is {1}.		{0} {1}。	
-b1b0b99582	RotationSolver/UI/RotationConfigWindow.cs	1696	translate	P1	installed and enabled		已安裝並啟用	
-d578e6eb64	RotationSolver/UI/RotationConfigWindow.cs	1696	translate	P1	not enabled		未啟用	
-a488fd01d0	RotationSolver/UI/RotationConfigWindow.cs	1701	translate	P1	{0} is {1}		{0} {1}	
-d1ce5d7a7d	RotationSolver/UI/RotationConfigWindow.cs	1701	translate	P1	installed and enabled		已安裝並啟用	
-070ef2fbd0	RotationSolver/UI/RotationConfigWindow.cs	1701	translate	P1	not enabled		未啟用	
-937ff93e99	RotationSolver/UI/RotationConfigWindow.cs	1716	translate	P1	All Targets Can Attack aka Tank/Autoduty Mode	Targets=目標#Addon:7658:0;Attack=攻擊#Addon:57:0;Tank=防護職業#Addon:1082:0;Tank=防護系#Addon:10669:0	所有可攻擊的目標，即防護職業／Autoduty 模式	
-7f17205d90	RotationSolver/UI/RotationConfigWindow.cs	1717	translate	P1	Targets Have A Target	Targets=目標#Addon:7658:0	本身有目標的目標	
-2f903a1ac6	RotationSolver/UI/RotationConfigWindow.cs	1718	translate	P1	All Targets When Solo In Duty	Targets=目標#Addon:7658:0;Solo=單人#Addon:175:0;Solo=1人用#Addon:10806:0;Solo=單人專用#Addon:102255:0;In Duty=任務中#OnlineStatus:43:6	單人任務中的所有目標	
-a3ed3a8d69	RotationSolver/UI/RotationConfigWindow.cs	1719	translate	P1	All Targets When Solo	Targets=目標#Addon:7658:0;Solo=單人#Addon:175:0;Solo=1人用#Addon:10806:0;Solo=單人專用#Addon:102255:0	單人時的所有目標	
-d9df74b023	RotationSolver/UI/RotationConfigWindow.cs	1720	translate	P1	Unknown Target Type		未知的目標類型	
-5d294f3841	RotationSolver/UI/RotationConfigWindow.cs	1729	log	-	Targeting type changed to: {0}			
-d190b06c5d	RotationSolver/UI/RotationConfigWindow.cs	1791	internal-id	-	Rotation Description			
-348d9eefd8	RotationSolver/UI/RotationConfigWindow.cs	1844	preserve	-	 			
-7d9ba5ff2d	RotationSolver/UI/RotationConfigWindow.cs	1898	preserve	-				
-d78749df94	RotationSolver/UI/RotationConfigWindow.cs	1900	preserve	-	 			
-ab10db39c5	RotationSolver/UI/RotationConfigWindow.cs	1900	preserve	-	 			
-0c6f0757b2	RotationSolver/UI/RotationConfigWindow.cs	1903	preserve	-	 			
-a3e1bb83bd	RotationSolver/UI/RotationConfigWindow.cs	1946	preserve	-	ParentValue			
-3b4494b2d8	RotationSolver/UI/RotationConfigWindow.cs	2006	preserve	-	.			
-b1a6e9934b	RotationSolver/UI/RotationConfigWindow.cs	2007	internal-id	-	##{0}_{1}.Name			
-9ccf98eee1	RotationSolver/UI/RotationConfigWindow.cs	2029	preserve	-				
-8cac1de86c	RotationSolver/UI/RotationConfigWindow.cs	2059	preserve	-	{0:F1}{1}			
-f832e068cb	RotationSolver/UI/RotationConfigWindow.cs	2066	preserve	-	{0:F2}{1}			
-515b53e153	RotationSolver/UI/RotationConfigWindow.cs	2111	translate	P1	Dance Partner Priority	Dance Partner=舞伴#Status:1824:0	舞伴優先順序	
-f0e9106416	RotationSolver/UI/RotationConfigWindow.cs	2117	translate	P1	Reset to Default		重設為預設	
-14c3fd64e2	RotationSolver/UI/RotationConfigWindow.cs	2126	internal-id	-	DancePartnerPriorityList			
-4064a9b477	RotationSolver/UI/RotationConfigWindow.cs	2133	internal-id	-				
-527aa4dbc7	RotationSolver/UI/RotationConfigWindow.cs	2141	internal-id	-				
-f3bcc846c0	RotationSolver/UI/RotationConfigWindow.cs	2163	translate	P1	Kardia Tank Priority	Tank=防護職業#Addon:1082:0;Tank=防護系#Addon:10669:0;Kardia=心關#Action:24285:0	心關防護職業優先順序	
-2a5b426288	RotationSolver/UI/RotationConfigWindow.cs	2169	translate	P1	Reset to Default		重設為預設	
-ff99fbcdb8	RotationSolver/UI/RotationConfigWindow.cs	2178	internal-id	-	KardiaTankPriorityList			
-3c2a3dc500	RotationSolver/UI/RotationConfigWindow.cs	2185	internal-id	-				
-fa61b425ae	RotationSolver/UI/RotationConfigWindow.cs	2193	internal-id	-				
-84a2c1c183	RotationSolver/UI/RotationConfigWindow.cs	2214	internal-id	-	AstCardPriorityTable			
-7fcb1a873c	RotationSolver/UI/RotationConfigWindow.cs	2221	translate	P1	Spear Card Priority	!Card=幻卡名稱#Addon:9512:0;the Spear=戰爭神之槍#Action:4403:0	戰爭神之槍卡牌優先順序	
-3d769776d8	RotationSolver/UI/RotationConfigWindow.cs	2227	translate	P1	Reset to Default		重設為預設	
-e5b7792068	RotationSolver/UI/RotationConfigWindow.cs	2236	internal-id	-	TheSpearPriorityList			
-cef529b047	RotationSolver/UI/RotationConfigWindow.cs	2243	internal-id	-				
-5e6753a83b	RotationSolver/UI/RotationConfigWindow.cs	2251	internal-id	-				
-a7bbdfa7bf	RotationSolver/UI/RotationConfigWindow.cs	2272	translate	P1	Balance Card Priority	!Card=幻卡名稱#Addon:9512:0;the Balance=太陽神之衡#Action:4401:0	太陽神之衡卡牌優先順序	
-99874094c0	RotationSolver/UI/RotationConfigWindow.cs	2278	translate	P1	Reset to Default		重設為預設	
-275e07a856	RotationSolver/UI/RotationConfigWindow.cs	2287	internal-id	-	TheBalancePriorityList			
-6c1f5991e9	RotationSolver/UI/RotationConfigWindow.cs	2294	internal-id	-				
-70dc312957	RotationSolver/UI/RotationConfigWindow.cs	2302	internal-id	-				
-442af31c02	RotationSolver/UI/RotationConfigWindow.cs	2328	internal-id	-	Rotation Solver Actions			
-89b759400c	RotationSolver/UI/RotationConfigWindow.cs	2332	internal-id	-	Action Column			table column ID; the table shows no headers
-a20eb49498	RotationSolver/UI/RotationConfigWindow.cs	2412	internal-id	-	ui/uld/readycheck_hr1.tex			
-42181346e9	RotationSolver/UI/RotationConfigWindow.cs	2422	internal-id	-	Action Macro Usage {0} {1}	macro=巨集#glossary		ImGui ID or popup key
-ddf5ff42b2	RotationSolver/UI/RotationConfigWindow.cs	2423	preserve	-	{0}-{1}			
-ad4cb1ac7d	RotationSolver/UI/RotationConfigWindow.cs	2448	preserve	-	{0}			
-d5d9edac58	RotationSolver/UI/RotationConfigWindow.cs	2453	internal-id	-	Action Enable Popup			ImGui ID or popup key
-af8a702928	RotationSolver/UI/RotationConfigWindow.cs	2459	preserve	-	{0}			
-03b6c93952	RotationSolver/UI/RotationConfigWindow.cs	2465	preserve	-	{0}			
-6e3e97ca10	RotationSolver/UI/RotationConfigWindow.cs	2471	preserve	-	{0}			
-41026b68ac	RotationSolver/UI/RotationConfigWindow.cs	2481	preserve	-	{0}			
-c5e5e5d823	RotationSolver/UI/RotationConfigWindow.cs	2482	preserve	-	{0:F1}{1}			
-eec9a7250c	RotationSolver/UI/RotationConfigWindow.cs	2489	preserve	-	{0}			
-75b7451eac	RotationSolver/UI/RotationConfigWindow.cs	2509	preserve	-	{0}			
-6abab27ba8	RotationSolver/UI/RotationConfigWindow.cs	2510	preserve	-	{0:F2}{1}			
-ad0e0b7ac8	RotationSolver/UI/RotationConfigWindow.cs	2519	preserve	-	{0}			
-68062f6676	RotationSolver/UI/RotationConfigWindow.cs	2528	preserve	-	{0}			
-40c2498b0f	RotationSolver/UI/RotationConfigWindow.cs	2540	preserve	-	{0}			
-1a8e23931c	RotationSolver/UI/RotationConfigWindow.cs	2549	preserve	-	{0}			
-249696960f	RotationSolver/UI/RotationConfigWindow.cs	2550	preserve	-	{0:F1}{1}			
-55f6df837f	RotationSolver/UI/RotationConfigWindow.cs	2573	translate	P2	Target is not a valid BattleChara.			Debug tab
-84cafa9e7c	RotationSolver/UI/RotationConfigWindow.cs	2576	translate	P2	Can Use: 			Debug tab
-3b4594b019	RotationSolver/UI/RotationConfigWindow.cs	2578	translate	P2	ID: 	ID=編號#Addon:1897:0		Debug tab
-3b765718ff	RotationSolver/UI/RotationConfigWindow.cs	2579	translate	P2	GCDSingleHeal: 			Debug tab
-d083a506a8	RotationSolver/UI/RotationConfigWindow.cs	2580	translate	P2	MinHPPercent: 			Debug tab
-2ae266ea1c	RotationSolver/UI/RotationConfigWindow.cs	2581	translate	P2	AdjustedID: 			Debug tab
-574d4b2451	RotationSolver/UI/RotationConfigWindow.cs	2582	translate	P2	IsQuestUnlocked: {0} ({1})			Debug tab
-a552bac08f	RotationSolver/UI/RotationConfigWindow.cs	2583	translate	P2	EnoughLevel: 			Debug tab
-8dbd3ea223	RotationSolver/UI/RotationConfigWindow.cs	2586	translate	P2	AoeCount: 			Debug tab
-ba5a6ed12e	RotationSolver/UI/RotationConfigWindow.cs	2588	translate	P2	ShouldCheckStatus: 			Debug tab
-75c9cb1827	RotationSolver/UI/RotationConfigWindow.cs	2589	translate	P2	ShouldCheckTargetStatus: 			Debug tab
-e30ef1783c	RotationSolver/UI/RotationConfigWindow.cs	2590	translate	P2	Is Real GCD: 	GCD=GCD#glossary		Debug tab
-a768b6cfb1	RotationSolver/UI/RotationConfigWindow.cs	2591	translate	P2	Is PvP Action: 	PvP Action=PvP技能#Addon:102479:0		Debug tab
-5591de617f	RotationSolver/UI/RotationConfigWindow.cs	2592	translate	P2	Cast Type: 	Cast=詠唱時間#Addon:701:0;Cast=投影#Addon:3718:0		Debug tab
-58fd139d73	RotationSolver/UI/RotationConfigWindow.cs	2597	translate	P2	Resources: 	Resources=開拓素材#Addon:14334:0		Debug tab
-4ecfb29c42	RotationSolver/UI/RotationConfigWindow.cs	2598	translate	P2	Status: 			Debug tab
-59484e8659	RotationSolver/UI/RotationConfigWindow.cs	2600	translate	P2	Cast Time: 	Cast=詠唱時間#Addon:701:0;Cast=投影#Addon:3718:0		Debug tab
-cf8aa1af6a	RotationSolver/UI/RotationConfigWindow.cs	2601	translate	P2	MP: 			Debug tab
-7df28b86e7	RotationSolver/UI/RotationConfigWindow.cs	2602	translate	P2	HasEnoughMP: 			Debug tab
-0c6447c8d9	RotationSolver/UI/RotationConfigWindow.cs	2603	translate	P2	AttackType: 			Debug tab
-950ebeb03e	RotationSolver/UI/RotationConfigWindow.cs	2604	translate	P2	Level: 			Debug tab
-ca5b87277c	RotationSolver/UI/RotationConfigWindow.cs	2605	translate	P2	Range: 			Debug tab
-baf2e96c96	RotationSolver/UI/RotationConfigWindow.cs	2606	translate	P2	EffectRange: 			Debug tab
-0060c8b1ce	RotationSolver/UI/RotationConfigWindow.cs	2607	translate	P2	Aspect: 	Aspect=攻擊屬性#Addon:13105:0		Debug tab
-00810897ce	RotationSolver/UI/RotationConfigWindow.cs	2608	translate	P2	Has One:			Debug tab
-0b2f4b8d1f	RotationSolver/UI/RotationConfigWindow.cs	2609	translate	P2	Recast One: 	Recast=冷卻時間#Addon:702:0;Recast=冷卻工次#Addon:703:0		Debug tab
-d58fd1b40e	RotationSolver/UI/RotationConfigWindow.cs	2610	translate	P2	Recast Elapsed: 	Recast=冷卻時間#Addon:702:0;Recast=冷卻工次#Addon:703:0		Debug tab
-c0f3baa8e0	RotationSolver/UI/RotationConfigWindow.cs	2611	translate	P2	Recast Time Elapsed One Charge: 	Recast=冷卻時間#Addon:702:0;Recast=冷卻工次#Addon:703:0;Charge=寓意物#Addon:4823:0;Charge=充能率#Addon:8633:0;Charge=設置#Addon:8638:0		Debug tab
-9fa1fdfd6c	RotationSolver/UI/RotationConfigWindow.cs	2612	translate	P2	Recast Time Remain One Charge: 	Recast=冷卻時間#Addon:702:0;Recast=冷卻工次#Addon:703:0;Charge=寓意物#Addon:4823:0;Charge=充能率#Addon:8633:0;Charge=設置#Addon:8638:0		Debug tab
-0f8244bff2	RotationSolver/UI/RotationConfigWindow.cs	2613	translate	P2	Charges: {0} / {1}			Debug tab
-59a4538d79	RotationSolver/UI/RotationConfigWindow.cs	2615	translate	P2	IgnoreCastCheck:			Debug tab
-2085ec00e9	RotationSolver/UI/RotationConfigWindow.cs	2616	translate	P2	Target Name: 	target name=目標名#Addon:3621:0		Debug tab
-daafa8016a	RotationSolver/UI/RotationConfigWindow.cs	2620	translate	P2	Error: 			Debug tab
-711504152c	RotationSolver/UI/RotationConfigWindow.cs	2630	translate	P2	Status: 			Debug tab
-151180f912	RotationSolver/UI/RotationConfigWindow.cs	2631	translate	P2	Status HQ: 	HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0		Debug tab
-257bd270c8	RotationSolver/UI/RotationConfigWindow.cs	2633	translate	P2	remain: 			Debug tab
-9d874905f3	RotationSolver/UI/RotationConfigWindow.cs	2634	translate	P2	ID: 	ID=編號#Addon:1897:0		Debug tab
-0a083bf264	RotationSolver/UI/RotationConfigWindow.cs	2635	preserve	-	A4: 			
-be20b0611b	RotationSolver/UI/RotationConfigWindow.cs	2636	translate	P2	AdjustedID: 			Debug tab
-6adf539223	RotationSolver/UI/RotationConfigWindow.cs	2639	translate	P2	CanUse: 			Debug tab
-18daadcd5e	RotationSolver/UI/RotationConfigWindow.cs	2643	translate	P2	MaxHP:			Debug tab
-02980200b4	RotationSolver/UI/RotationConfigWindow.cs	2648	translate	P2	Error: 			Debug tab
-06caba6d9e	RotationSolver/UI/RotationConfigWindow.cs	2752	internal-id	-				
-49fd18118d	RotationSolver/UI/RotationConfigWindow.cs	2754	internal-id	-	Rotation Solver List Statuses			
-1a92c02522	RotationSolver/UI/RotationConfigWindow.cs	2761	translate	P1	Reset and Update Invuln Status List		重設並更新無敵狀態清單	
-291aa1f7f5	RotationSolver/UI/RotationConfigWindow.cs	2768	translate	P1	Reset and Update Priority Status List		重設並更新優先狀態清單	
-043aed6c7a	RotationSolver/UI/RotationConfigWindow.cs	2775	translate	P1	Reset and Update Dispell Debuff List	Debuff=弱化效果#Addon:1929:0	重設並更新可驅散弱化效果清單	
-9f4b698872	RotationSolver/UI/RotationConfigWindow.cs	2782	translate	P1	Reset and Update No Casting Status List	Casting=發動中#Addon:1050:0;Casting=詠唱#Addon:16482:0	重設並更新禁止詠唱狀態清單	
-d04fccd90b	RotationSolver/UI/RotationConfigWindow.cs	2810	log	-	Failed to copy the values to the clipboard.		無法將值複製到剪貼簿。	used only in PluginLog.Warning
-4648428134	RotationSolver/UI/RotationConfigWindow.cs	2811	log	-	Failed to copy the values from the clipboard.		無法從剪貼簿複製值。	used only in PluginLog.Warning
-677d389355	RotationSolver/UI/RotationConfigWindow.cs	2821	log	-	{0}: {1}			
-63ae5938c5	RotationSolver/UI/RotationConfigWindow.cs	2842	log	-	{0}: {1}			
-4082fc4dbc	RotationSolver/UI/RotationConfigWindow.cs	2865	internal-id	-	Rotation Solver Popup{0}	Rotation=切換顯示的幣種#Addon:5769:0;Rotation=旋轉#Addon:14712:0;solver=求解器#glossary		ImGui ID or popup key
-1367820aac	RotationSolver/UI/RotationConfigWindow.cs	2880	preserve	-	+			
-ae049c71d7	RotationSolver/UI/RotationConfigWindow.cs	2902	internal-id	-	Status{0}			ImGui ID or popup key
-57db453830	RotationSolver/UI/RotationConfigWindow.cs	2912	internal-id	-	Status{0}			ImGui ID or popup key
-4429fa9836	RotationSolver/UI/RotationConfigWindow.cs	2914	preserve	-	{0} ({1})			
-af8aa7cb8c	RotationSolver/UI/RotationConfigWindow.cs	2937	internal-id	-				
-a891c39cb1	RotationSolver/UI/RotationConfigWindow.cs	2937	translate	P1	Enter status name/number	status name=狀態名#Addon:3639:0	輸入狀態名或編號	
-206082b6f3	RotationSolver/UI/RotationConfigWindow.cs	2941	internal-id	-	Rotation Solver Reborn Add Status			
-91dee6182d	RotationSolver/UI/RotationConfigWindow.cs	2959	preserve	-	{0} {1}			
-9ca7e9dd4e	RotationSolver/UI/RotationConfigWindow.cs	2980	translate	P1	No matching statuses found.		找不到符合的狀態。	
-210d194c8a	RotationSolver/UI/RotationConfigWindow.cs	2993	internal-id	-	Adding{0}			ImGui ID or popup key
-80b0cbece0	RotationSolver/UI/RotationConfigWindow.cs	2998	preserve	-	{0} ({1})			
-6bda437a91	RotationSolver/UI/RotationConfigWindow.cs	3008	internal-id	-				
-a6e00147a3	RotationSolver/UI/RotationConfigWindow.cs	3010	internal-id	-	Rotation Solver List Actions			
-06453b7c99	RotationSolver/UI/RotationConfigWindow.cs	3017	translate	P1	Reset and Update Tankbuster List		重設並更新死刑清單	glossary: tank buster=死刑
-b235656684	RotationSolver/UI/RotationConfigWindow.cs	3024	translate	P1	Reset and Update AOE List		重設並更新 AOE 清單	
-07dbe06f9f	RotationSolver/UI/RotationConfigWindow.cs	3031	translate	P1	Reset and Update Knockback List		重設並更新擊退清單	glossary: knockback=擊退
-a738c956f3	RotationSolver/UI/RotationConfigWindow.cs	3038	translate	P1	Reset and Stop Casting List	Casting=發動中#Addon:1050:0;Casting=詠唱#Addon:16482:0	重設停止詠唱清單	
-4e2114b053	RotationSolver/UI/RotationConfigWindow.cs	3079	internal-id	-	Rotation Solver Reborn Action Popup{0}	Rotation=切換顯示的幣種#Addon:5769:0;Rotation=旋轉#Addon:14712:0;solver=求解器#glossary		ImGui ID or popup key
-c8ddc4147b	RotationSolver/UI/RotationConfigWindow.cs	3081	preserve	-	{0}			
-da8cdc2314	RotationSolver/UI/RotationConfigWindow.cs	3112	preserve	-	{0} {1}			
-4e25b256b9	RotationSolver/UI/RotationConfigWindow.cs	3129	internal-id	-	Action{0}			ImGui ID or popup key
-292932f15c	RotationSolver/UI/RotationConfigWindow.cs	3133	preserve	-	{0} ({1})			
-21f84b51ed	RotationSolver/UI/RotationConfigWindow.cs	3159	internal-id	-				
-19369f7181	RotationSolver/UI/RotationConfigWindow.cs	3163	internal-id	-	Rotation Solver Add action			
-2f65570498	RotationSolver/UI/RotationConfigWindow.cs	3168	translate	P1	Enter a search term to filter actions.		輸入搜尋字詞以篩選技能。	
-55b189ad10	RotationSolver/UI/RotationConfigWindow.cs	3203	preserve	-	{0} {1}			
-2f0880553f	RotationSolver/UI/RotationConfigWindow.cs	3226	preserve	-	{0} ({1})			
-225ad61ada	RotationSolver/UI/RotationConfigWindow.cs	3229	preserve	-	{0} ({1})			
-30c9c78bd3	RotationSolver/UI/RotationConfigWindow.cs	3242	translate	P1	No matching actions found.		找不到符合的技能。	
-340a1248b1	RotationSolver/UI/RotationConfigWindow.cs	3255	internal-id	-	Rotation Solver List Territories			
-5fc6d27fd5	RotationSolver/UI/RotationConfigWindow.cs	3302	internal-id	-				
-48b67e3c65	RotationSolver/UI/RotationConfigWindow.cs	3309	internal-id	-				
-a67f808887	RotationSolver/UI/RotationConfigWindow.cs	3355	internal-id	-				
-d412e81939	RotationSolver/UI/RotationConfigWindow.cs	3362	internal-id	-				
-5cf9e88c75	RotationSolver/UI/RotationConfigWindow.cs	3418	internal-id	-	Beneficial Positions			ImGui ID or popup key
-b8b21c987f	RotationSolver/UI/RotationConfigWindow.cs	3420	preserve	-	Delete			keyboard key name
-f6d9c658d8	RotationSolver/UI/RotationConfigWindow.cs	3471	translate	P2	Reset Action Configs			Debug tab
-80749e49e3	RotationSolver/UI/RotationConfigWindow.cs	3475	translate	P2	Reset Action Configs: {0}			Debug tab
-66fdd31410	RotationSolver/UI/RotationConfigWindow.cs	3476	translate	P2	Add Test Warning			Debug tab
-89987a309c	RotationSolver/UI/RotationConfigWindow.cs	3478	translate	P2	This is a test warning.			Debug tab
-9151485bd9	RotationSolver/UI/RotationConfigWindow.cs	3484	translate	P2	Loaded Rotation Info	Rotation=切換顯示的幣種#Addon:5769:0;Rotation=旋轉#Addon:14712:0		Debug tab
-43087ad1ce	RotationSolver/UI/RotationConfigWindow.cs	3485	translate	P2	Base Rotation Info	Base=基礎物品#Addon:3703:0;Base=基本酬勞#Addon:5443:0;Base=基礎#Addon:7022:0;Rotation=切換顯示的幣種#Addon:5769:0;Rotation=旋轉#Addon:14712:0		Debug tab
-b60a80b0c6	RotationSolver/UI/RotationConfigWindow.cs	3486	translate	P2	Player Status	Player=玩家#Addon:973:0		Debug tab
-b1d1774c21	RotationSolver/UI/RotationConfigWindow.cs	3487	translate	P2	Raise Info			Debug tab
-f098b63ed7	RotationSolver/UI/RotationConfigWindow.cs	3488	translate	P2	Duty Info	Duty=任務#Addon:2225:0;Duty=副本任務專用#Addon:3770:0;Duty=項目#Addon:15903:0;Duty=任務輔助#MainCommand:43:5;Duty=任務情報#MainCommandCategory:2:1		Debug tab
-fdf4c11b58	RotationSolver/UI/RotationConfigWindow.cs	3489	translate	P2	Party	Party=組隊#Addon:176:0;Party=小隊#Addon:310:0		Debug tab
-e2ba34e503	RotationSolver/UI/RotationConfigWindow.cs	3490	translate	P2	Target Data			Debug tab
-0d59953d04	RotationSolver/UI/RotationConfigWindow.cs	3491	translate	P2	Next Action			Debug tab
-7ac8ebcfcd	RotationSolver/UI/RotationConfigWindow.cs	3492	translate	P2	Last Action			Debug tab
-6ebf12328d	RotationSolver/UI/RotationConfigWindow.cs	3493	translate	P2	IPC Testing			Debug tab
-56013492a0	RotationSolver/UI/RotationConfigWindow.cs	3494	translate	P2	Effect			Debug tab
-59813d5b18	RotationSolver/UI/RotationConfigWindow.cs	3514	translate	P2	PlayerSyncedLevel: {0}			Debug tab
-30b4562a8a	RotationSolver/UI/RotationConfigWindow.cs	3515	translate	P2	PlayerUnsyncedLevel: {0}			Debug tab
-1faf834621	RotationSolver/UI/RotationConfigWindow.cs	3516	translate	P2	Merged Status: {0}			Debug tab
-b435608117	RotationSolver/UI/RotationConfigWindow.cs	3517	translate	P2	PlayerHasLockActions: {0}			Debug tab
-9813ec198c	RotationSolver/UI/RotationConfigWindow.cs	3518	translate	P2	Height: {0}			Debug tab
-115f3be12d	RotationSolver/UI/RotationConfigWindow.cs	3519	translate	P2	AutoFaceTargetOnActionSetting: {0}			Debug tab
-43a674efc4	RotationSolver/UI/RotationConfigWindow.cs	3520	translate	P2	MoveModeSetting: {0}			Debug tab
-86c104e637	RotationSolver/UI/RotationConfigWindow.cs	3522	translate	P2	InternalCondition:			Debug tab
-2045b5fcb8	RotationSolver/UI/RotationConfigWindow.cs	3525	preserve	-	    {0}			
-b17dfb546c	RotationSolver/UI/RotationConfigWindow.cs	3527	translate	P2	OnlineStatus: {0}			Debug tab
-e681bf370a	RotationSolver/UI/RotationConfigWindow.cs	3528	translate	P2	CanBeRaised: {0}			Debug tab
-514301d0a3	RotationSolver/UI/RotationConfigWindow.cs	3529	translate	P2	Current Hp: {0}			Debug tab
-8994e8daa8	RotationSolver/UI/RotationConfigWindow.cs	3530	translate	P2	Effective Hp: {0}			Debug tab
-b25ecf9284	RotationSolver/UI/RotationConfigWindow.cs	3531	translate	P2	Effective Hp Percent: {0}			Debug tab
-b0aae96d6a	RotationSolver/UI/RotationConfigWindow.cs	3532	translate	P2	IsDead: {0}			Debug tab
-d00fddb35f	RotationSolver/UI/RotationConfigWindow.cs	3533	translate	P2	DoomNeedHealing: {0}			Debug tab
-5a23c07421	RotationSolver/UI/RotationConfigWindow.cs	3534	translate	P2	Dead Time: {0}			Debug tab
-f2905adb19	RotationSolver/UI/RotationConfigWindow.cs	3535	translate	P2	Alive Time: {0}			Debug tab
-3207718b3c	RotationSolver/UI/RotationConfigWindow.cs	3536	translate	P2	Moving: {0}			Debug tab
-2bd2f6d662	RotationSolver/UI/RotationConfigWindow.cs	3537	translate	P2	Moving Time: {0}			Debug tab
-1b35562b75	RotationSolver/UI/RotationConfigWindow.cs	3538	translate	P2	Stop Moving: {0}			Debug tab
-9afc850918	RotationSolver/UI/RotationConfigWindow.cs	3539	translate	P2	CountDownTime: {0}			Debug tab
-9fec8f4673	RotationSolver/UI/RotationConfigWindow.cs	3540	translate	P2	Combo Time: {0}	Combo=連擊#Addon:1041:0		Debug tab
-7062125484	RotationSolver/UI/RotationConfigWindow.cs	3541	translate	P2	TargetingType: {0}			Debug tab
-fb611e2036	RotationSolver/UI/RotationConfigWindow.cs	3543	translate	P2	IsHostileCastingToTank: {0}			Debug tab
-9c30936818	RotationSolver/UI/RotationConfigWindow.cs	3544	translate	P2	AttackedTargets: {0}			Debug tab
-238f409d7f	RotationSolver/UI/RotationConfigWindow.cs	3549	translate	P2	Unknown ID	ID=編號#Addon:1897:0		Debug tab
-d673cab908	RotationSolver/UI/RotationConfigWindow.cs	3567	translate	P2	Casting Vfx:	Casting=發動中#Addon:1050:0;Casting=詠唱#Addon:16482:0		Debug tab
-b0f2ba4d75	RotationSolver/UI/RotationConfigWindow.cs	3571	parser	-	vfx/lockon/eff/			
-631e99a9c6	RotationSolver/UI/RotationConfigWindow.cs	3578	translate	P2	Path: {0}			Debug tab
-6e3bd8b382	RotationSolver/UI/RotationConfigWindow.cs	3585	translate	P2	Party Members:	Party Members=小隊隊員#Addon:960:0;Party Members=小隊#Addon:3992:0;Party Members=隊員介紹#Addon:14946:0;Party Members=允許小隊成員入場#Addon:15345:0		Debug tab
-130d1173da	RotationSolver/UI/RotationConfigWindow.cs	3588	preserve	-	- {0}			
-84921a5b4c	RotationSolver/UI/RotationConfigWindow.cs	3593	translate	P2	Party Members: None	Party Members=小隊隊員#Addon:960:0;Party Members=小隊#Addon:3992:0;Party Members=隊員介紹#Addon:14946:0;Party Members=允許小隊成員入場#Addon:15345:0		Debug tab
-9a608ddae2	RotationSolver/UI/RotationConfigWindow.cs	3604	translate	P2	Tank Party Members:	Tank=防護職業#Addon:1082:0;Tank=防護系#Addon:10669:0;Party Members=小隊隊員#Addon:960:0;Party Members=小隊#Addon:3992:0;Party Members=隊員介紹#Addon:14946:0;Party Members=允許小隊成員入場#Addon:15345:0		Debug tab
-0adc6c3682	RotationSolver/UI/RotationConfigWindow.cs	3607	preserve	-	- {0}			
-efd206b8cd	RotationSolver/UI/RotationConfigWindow.cs	3612	translate	P2	Tank Party Members: None	Tank=防護職業#Addon:1082:0;Tank=防護系#Addon:10669:0;Party Members=小隊隊員#Addon:960:0;Party Members=小隊#Addon:3992:0;Party Members=隊員介紹#Addon:14946:0;Party Members=允許小隊成員入場#Addon:15345:0		Debug tab
-24909d97d1	RotationSolver/UI/RotationConfigWindow.cs	3619	translate	P2	Dispel Target:	Dispel=解除#Addon:3725:0;Dispel=解除投影#Addon:11450:0		Debug tab
-8cf0b1374a	RotationSolver/UI/RotationConfigWindow.cs	3620	preserve	-	- {0}			
-3d6501166c	RotationSolver/UI/RotationConfigWindow.cs	3624	translate	P2	Dispel Target: None	Dispel=解除#Addon:3725:0;Dispel=解除投影#Addon:11450:0		Debug tab
-5ea34ff479	RotationSolver/UI/RotationConfigWindow.cs	3627	translate	P2	DPSTaken: {0}			Debug tab
-26620954d5	RotationSolver/UI/RotationConfigWindow.cs	3628	translate	P2	CurrentRotation: {0}			Debug tab
-1891d731e2	RotationSolver/UI/RotationConfigWindow.cs	3629	translate	P2	Job: {0}	Job=特職技能#Addon:684:0;Job=特職#Addon:804:0		Debug tab
-b038be10a9	RotationSolver/UI/RotationConfigWindow.cs	3630	translate	P2	JobRange: {0}			Debug tab
-aacc3fbc1e	RotationSolver/UI/RotationConfigWindow.cs	3631	translate	P2	Job Role: {0}	Job=特職技能#Addon:684:0;Job=特職#Addon:804:0;Role=職能#Addon:2206:0;Role=職能特性#Addon:3288:0;Role=額外技能#Addon:5536:0;Role=職能技能#Addon:8575:0		Debug tab
-54abd32afb	RotationSolver/UI/RotationConfigWindow.cs	3632	translate	P2	Have pet: {0}			Debug tab
-203fda55de	RotationSolver/UI/RotationConfigWindow.cs	3633	translate	P2	Hostile Near Count: {0}			Debug tab
-71c11b5fdd	RotationSolver/UI/RotationConfigWindow.cs	3634	translate	P2	Hostile Near Count Max Range: {0}			Debug tab
-15f319a812	RotationSolver/UI/RotationConfigWindow.cs	3635	translate	P2	Have Companion: {0}	Companion=搭檔#Addon:3511:0		Debug tab
-069ac1c8cc	RotationSolver/UI/RotationConfigWindow.cs	3636	translate	P2	MP: {0}			Debug tab
-fcc65cbfab	RotationSolver/UI/RotationConfigWindow.cs	3637	translate	P2	Count Down: {0}			Debug tab
-7d0aba8c95	RotationSolver/UI/RotationConfigWindow.cs	3640	translate	P2	Statuses:			Debug tab
-80460c8fc4	RotationSolver/UI/RotationConfigWindow.cs	3643	translate	P2	You			Debug tab
-593db75d30	RotationSolver/UI/RotationConfigWindow.cs	3643	translate	P2	None			Debug tab
-d00128fd1b	RotationSolver/UI/RotationConfigWindow.cs	3643	translate	P2	Others	Others=NPC#Addon:2945:0;Others=其他#Addon:3146:0;Others=他人#Addon:7691:0;Others=其他玩家#Addon:12369:0		Debug tab
-70560d2dc5	RotationSolver/UI/RotationConfigWindow.cs	3645	translate	P2	N/A			Debug tab
-221a028882	RotationSolver/UI/RotationConfigWindow.cs	3646	translate	P2	{0}: {1} From: {2} Stacks: {3}			Debug tab
-ae9b4d5af3	RotationSolver/UI/RotationConfigWindow.cs	3652	translate	P2	Can Raise: {0}			Debug tab
-1019cf6b45	RotationSolver/UI/RotationConfigWindow.cs	3653	translate	P2	Death Target: {0}			Debug tab
-864d22b821	RotationSolver/UI/RotationConfigWindow.cs	3663	translate	P2	Dead Party Members:	Party Members=小隊隊員#Addon:960:0;Party Members=小隊#Addon:3992:0;Party Members=隊員介紹#Addon:14946:0;Party Members=允許小隊成員入場#Addon:15345:0		Debug tab
-e86196bec0	RotationSolver/UI/RotationConfigWindow.cs	3666	preserve	-	- {0}			
-069611fde8	RotationSolver/UI/RotationConfigWindow.cs	3671	translate	P2	Dead Party Members: None	Party Members=小隊隊員#Addon:960:0;Party Members=小隊#Addon:3992:0;Party Members=隊員介紹#Addon:14946:0;Party Members=允許小隊成員入場#Addon:15345:0		Debug tab
-af9834d06f	RotationSolver/UI/RotationConfigWindow.cs	3682	translate	P2	Dead Alliance Members:	Alliance Members=團隊隊員#Addon:2051:0;Alliance Members=團隊#Addon:7596:0		Debug tab
-8f0b3984d2	RotationSolver/UI/RotationConfigWindow.cs	3685	preserve	-	- {0}			
-08b11569a1	RotationSolver/UI/RotationConfigWindow.cs	3690	translate	P2	Dead Alliance Members: None	Alliance Members=團隊隊員#Addon:2051:0;Alliance Members=團隊#Addon:7596:0		Debug tab
-a2783180a6	RotationSolver/UI/RotationConfigWindow.cs	3697	translate	P2	DC State: {0}			Debug tab
-172d61c682	RotationSolver/UI/RotationConfigWindow.cs	3698	translate	P2	Your combat state: {0}			Debug tab
-e66105c161	RotationSolver/UI/RotationConfigWindow.cs	3699	translate	P2	Combat Time: {0}			Debug tab
-873ec4d038	RotationSolver/UI/RotationConfigWindow.cs	3700	translate	P2	TerritoryID: {0}			Debug tab
-6502346fe8	RotationSolver/UI/RotationConfigWindow.cs	3701	translate	P2	TerritoryType: {0}			Debug tab
-b964224105	RotationSolver/UI/RotationConfigWindow.cs	3702	translate	P2	Is in Alliance Raid: {0}	Alliance=團隊#Addon:648:0		Debug tab
-3423223f58	RotationSolver/UI/RotationConfigWindow.cs	3704	translate	P2	IsPvP: {0}			Debug tab
-85c4b7dad7	RotationSolver/UI/RotationConfigWindow.cs	3705	translate	P2	IsInFate: {0}			Debug tab
-d8abf1d12f	RotationSolver/UI/RotationConfigWindow.cs	3708	translate	P2	Fate ID: {0}	ID=編號#Addon:1897:0		Debug tab
-c40126119e	RotationSolver/UI/RotationConfigWindow.cs	3711	translate	P2	IsInBozjanFieldOp: {0}			Debug tab
-70c7cf728b	RotationSolver/UI/RotationConfigWindow.cs	3712	translate	P2	IsInBozjanFieldOpCE: {0}			Debug tab
-1e71b63235	RotationSolver/UI/RotationConfigWindow.cs	3713	translate	P2	IsInDelubrumNormal: {0}			Debug tab
-e56df3acfc	RotationSolver/UI/RotationConfigWindow.cs	3714	translate	P2	IsInDelubrumSavage: {0}			Debug tab
-6f24b00985	RotationSolver/UI/RotationConfigWindow.cs	3715	translate	P2	IsInBozja: {0}			Debug tab
-c064791fba	RotationSolver/UI/RotationConfigWindow.cs	3717	translate	P2	In Occult Crescent: {0}	Occult Crescent=蜃景幻界新月島#ContentType:38:0		Debug tab
-12712ee8dd	RotationSolver/UI/RotationConfigWindow.cs	3718	translate	P2	Is In ForkedTower: {0}			Debug tab
-90895a7ebc	RotationSolver/UI/RotationConfigWindow.cs	3719	translate	P2	FreelancerLevel: {0}			Debug tab
-ed9fc0f648	RotationSolver/UI/RotationConfigWindow.cs	3720	translate	P2	KnightLevel: {0}			Debug tab
-9116556098	RotationSolver/UI/RotationConfigWindow.cs	3721	translate	P2	MonkLevel: {0}			Debug tab
-d85b83c6fe	RotationSolver/UI/RotationConfigWindow.cs	3722	translate	P2	BardLevel: {0}			Debug tab
-d7dee27b0c	RotationSolver/UI/RotationConfigWindow.cs	3723	translate	P2	ChemistLevel: {0}			Debug tab
-989d0223bb	RotationSolver/UI/RotationConfigWindow.cs	3724	translate	P2	TimeMageLevel: {0}			Debug tab
-b7d569abac	RotationSolver/UI/RotationConfigWindow.cs	3725	translate	P2	CannoneerLevel: {0}			Debug tab
-9f84f8e6c1	RotationSolver/UI/RotationConfigWindow.cs	3726	translate	P2	OracleLevel: {0}			Debug tab
-a2191c9137	RotationSolver/UI/RotationConfigWindow.cs	3727	translate	P2	BerserkerLevel: {0}			Debug tab
-dcf9d46904	RotationSolver/UI/RotationConfigWindow.cs	3728	translate	P2	RangerLevel: {0}			Debug tab
-78d9e9403f	RotationSolver/UI/RotationConfigWindow.cs	3729	translate	P2	ThiefLevel: {0}			Debug tab
-32d4e7e873	RotationSolver/UI/RotationConfigWindow.cs	3730	translate	P2	SamuraiLevel: {0}			Debug tab
-3eb10f9a3a	RotationSolver/UI/RotationConfigWindow.cs	3731	translate	P2	GeomancerLevel: {0}			Debug tab
-1f48aa8e47	RotationSolver/UI/RotationConfigWindow.cs	3733	translate	P2	InVariantDungeon: {0}			Debug tab
-8afb6ef968	RotationSolver/UI/RotationConfigWindow.cs	3734	translate	P2	AloaloIsland: {0}			Debug tab
-a6daabf24e	RotationSolver/UI/RotationConfigWindow.cs	3735	translate	P2	MountRokkon: {0}			Debug tab
-7c39cd1c03	RotationSolver/UI/RotationConfigWindow.cs	3736	translate	P2	SildihnSubterrane: {0}			Debug tab
-54c505f99c	RotationSolver/UI/RotationConfigWindow.cs	3738	translate	P2	IsCastingMultiHit: {0}			Debug tab
-72c9fd8ff1	RotationSolver/UI/RotationConfigWindow.cs	3739	translate	P2	IsCastingTankVfx: {0}			Debug tab
-c11fd19ac5	RotationSolver/UI/RotationConfigWindow.cs	3740	translate	P2	IsCastingAreaVfx: {0}			Debug tab
-61db0ad026	RotationSolver/UI/RotationConfigWindow.cs	3741	translate	P2	AreHostilesCastingKnockback: {0}			Debug tab
-0150132c7c	RotationSolver/UI/RotationConfigWindow.cs	3742	translate	P2	IsHostileCastingAOE: {0}			Debug tab
-003ee846a7	RotationSolver/UI/RotationConfigWindow.cs	3743	translate	P2	IsHostileCastingToTank: {0}			Debug tab
-0f1d56159c	RotationSolver/UI/RotationConfigWindow.cs	3744	translate	P2	IsHostileCastingStop: {0}			Debug tab
-d6164ad9a0	RotationSolver/UI/RotationConfigWindow.cs	3749	translate	P2	Number of Party Members: {0}	Party Members=小隊隊員#Addon:960:0;Party Members=小隊#Addon:3992:0;Party Members=隊員介紹#Addon:14946:0;Party Members=允許小隊成員入場#Addon:15345:0		Debug tab
-16474f50e1	RotationSolver/UI/RotationConfigWindow.cs	3750	translate	P2	Number of Alliance Members: {0}	Alliance Members=團隊隊員#Addon:2051:0;Alliance Members=團隊#Addon:7596:0		Debug tab
-27ebdd5fde	RotationSolver/UI/RotationConfigWindow.cs	3751	translate	P2	Average Party HP Percent: {0}	Party=組隊#Addon:176:0;Party=小隊#Addon:310:0		Debug tab
-1f2c03f018	RotationSolver/UI/RotationConfigWindow.cs	3752	translate	P2	Average Lowest Party HP Percent: {0}	Party=組隊#Addon:176:0;Party=小隊#Addon:310:0		Debug tab
-204d46e51f	RotationSolver/UI/RotationConfigWindow.cs	3758	translate	P2	Number of Party Members with Doomed To Heal status: {0}	Party Members=小隊隊員#Addon:960:0;Party Members=小隊#Addon:3992:0;Party Members=隊員介紹#Addon:14946:0;Party Members=允許小隊成員入場#Addon:15345:0		Debug tab
-1faa07b0b9	RotationSolver/UI/RotationConfigWindow.cs	3767	translate	P2	AST Card Targets (Preview):	Card=幻卡名稱#Addon:9512:0;Targets=目標#Addon:7658:0		Debug tab
-cb3a6b7574	RotationSolver/UI/RotationConfigWindow.cs	3768	translate	P2	- The Spear: {0}	the Spear=戰爭神之槍#Action:4403:0;the Spear=冰天座的奧秘#EObjName:2005964:0		Debug tab
-45389e5987	RotationSolver/UI/RotationConfigWindow.cs	3768	translate	P2	None			Debug tab
-4de3188a67	RotationSolver/UI/RotationConfigWindow.cs	3769	translate	P2	- The Balance: {0}	the Balance=太陽神之衡#Action:4401:0;the Balance=炎天座的奧秘#EObjName:2005959:0		Debug tab
-8cf1624e09	RotationSolver/UI/RotationConfigWindow.cs	3769	translate	P2	None			Debug tab
-1ebee3a8d0	RotationSolver/UI/RotationConfigWindow.cs	3780	translate	P2	Name: {0}, In Combat: {1}			Debug tab
-5054c89755	RotationSolver/UI/RotationConfigWindow.cs	3783	translate	P2	, Time Alive: {0}			Debug tab
-5d4b1b3c26	RotationSolver/UI/RotationConfigWindow.cs	3788	translate	P2	, Time Dead: {0}			Debug tab
-935511a57e	RotationSolver/UI/RotationConfigWindow.cs	3794	translate	P2	Limit Break: {0}	Limit Break=極限爆發#Addon:1190:0		Debug tab
-c59d48bd2a	RotationSolver/UI/RotationConfigWindow.cs	3796	translate	P2	Object Data			Debug tab
-11ee82532f	RotationSolver/UI/RotationConfigWindow.cs	3797	translate	P2	NumberOfPartyMembersInRangeOf 5m: {0}	5m=5分鐘#Addon:8291:0		Debug tab
-ee07a5fe60	RotationSolver/UI/RotationConfigWindow.cs	3798	translate	P2	AllTargets Count: {0}			Debug tab
-e76834d0c8	RotationSolver/UI/RotationConfigWindow.cs	3799	translate	P2	AllHostileTargets Count: {0}			Debug tab
-ea4073a340	RotationSolver/UI/RotationConfigWindow.cs	3805	translate	P2	Party Composition:	Party=組隊#Addon:176:0;Party=小隊#Addon:310:0		Debug tab
-96d1148905	RotationSolver/UI/RotationConfigWindow.cs	3809	translate	P2	No party members.	Party Members=小隊隊員#Addon:960:0;Party Members=小隊#Addon:3992:0;Party Members=隊員介紹#Addon:14946:0;Party Members=允許小隊成員入場#Addon:15345:0		Debug tab
-38e5ddb6e6	RotationSolver/UI/RotationConfigWindow.cs	3817	translate	P2	Job #{0}	Job=特職技能#Addon:684:0;Job=特職#Addon:804:0		Debug tab
-5346cef700	RotationSolver/UI/RotationConfigWindow.cs	3818	preserve	-	{0}: {1}			
-be2cd088fc	RotationSolver/UI/RotationConfigWindow.cs	3823	translate	P2	Current Mitigation Percent: {0:F1}%			Debug tab
-1a8dafffd8	RotationSolver/UI/RotationConfigWindow.cs	3824	translate	P2	Current Mitigation Percent RAW: {0}			Debug tab
-c7a8e3a0bb	RotationSolver/UI/RotationConfigWindow.cs	3826	translate	P2	Is Magical Damage Incoming: {0}	Magical=魔法#Addon:13101:0;Damage=傷害#Addon:267:0;Damage=傷害值#Addon:510:0		Debug tab
-ce64c411e8	RotationSolver/UI/RotationConfigWindow.cs	3836	translate	P2	Height: {0}			Debug tab
-55a0307723	RotationSolver/UI/RotationConfigWindow.cs	3837	translate	P2	Kind: {0}			Debug tab
-967842249a	RotationSolver/UI/RotationConfigWindow.cs	3838	translate	P2	SubKind: {0}			Debug tab
-5f11719511	RotationSolver/UI/RotationConfigWindow.cs	3843	translate	P2	Owner: {0}			Debug tab
-fba9f58cf6	RotationSolver/UI/RotationConfigWindow.cs	3848	translate	P2	Is Status Capped: {0}			Debug tab
-b3faaf3bae	RotationSolver/UI/RotationConfigWindow.cs	3849	translate	P2	CanSee: {0}			Debug tab
-ae73f8d651	RotationSolver/UI/RotationConfigWindow.cs	3850	translate	P2	CanBeRaised: {0}			Debug tab
-d8335d08a1	RotationSolver/UI/RotationConfigWindow.cs	3851	translate	P2	HP: {0} / {1}			Debug tab
-4ee5c58a16	RotationSolver/UI/RotationConfigWindow.cs	3852	translate	P2	HealthRatio: {0}			Debug tab
-3f93b104b6	RotationSolver/UI/RotationConfigWindow.cs	3854	translate	P2	NamePlate Icon ID: {0}	nameplate=名牌#glossary;ID=編號#Addon:1897:0		Debug tab
-5d22316ff6	RotationSolver/UI/RotationConfigWindow.cs	3855	translate	P2	Event Type: {0}	Event=劇情#Addon:665:0		Debug tab
-6e95b55fc1	RotationSolver/UI/RotationConfigWindow.cs	3856	translate	P2	TargetCharaCondition: {0}			Debug tab
-14be0bad72	RotationSolver/UI/RotationConfigWindow.cs	3858	translate	P2	Name Id: {0}			Debug tab
-a2569ecc18	RotationSolver/UI/RotationConfigWindow.cs	3859	translate	P2	Data Id: {0}			Debug tab
-d58008b98f	RotationSolver/UI/RotationConfigWindow.cs	3861	translate	P2	Is Attackable: {0}			Debug tab
-2e4f0f7172	RotationSolver/UI/RotationConfigWindow.cs	3862	translate	P2	Is Others Players Mob: {0}	Others=NPC#Addon:2945:0;Others=其他#Addon:3146:0;Others=他人#Addon:7691:0;Others=其他玩家#Addon:12369:0;mob=魔物#glossary		Debug tab
-1f0b910a90	RotationSolver/UI/RotationConfigWindow.cs	3863	translate	P2	Is Alliance: {0}	Alliance=團隊#Addon:648:0		Debug tab
-bd9c6998b3	RotationSolver/UI/RotationConfigWindow.cs	3864	translate	P2	Is Enemy Action Check: {0}	Enemy=敵人#Addon:972:0;Enemy=敵方#Addon:13120:0		Debug tab
-d7faf91923	RotationSolver/UI/RotationConfigWindow.cs	3865	translate	P2	IsSpecialExecptionImmune: {0}			Debug tab
-f4389a0638	RotationSolver/UI/RotationConfigWindow.cs	3866	translate	P2	IsSpecialImmune: {0}			Debug tab
-8ddd7c8b27	RotationSolver/UI/RotationConfigWindow.cs	3867	translate	P2	IsTopPriorityNamedHostile: {0}			Debug tab
-714cd2641f	RotationSolver/UI/RotationConfigWindow.cs	3868	translate	P2	IsTopPriorityHostile: {0}			Debug tab
-795b4bcbe0	RotationSolver/UI/RotationConfigWindow.cs	3870	translate	P2	FateID: {0}			Debug tab
-ba2b548da7	RotationSolver/UI/RotationConfigWindow.cs	3871	translate	P2	EventType: {0}			Debug tab
-5248f841e0	RotationSolver/UI/RotationConfigWindow.cs	3872	translate	P2	IsBozjanCEFateMob: {0}			Debug tab
-994efc6df9	RotationSolver/UI/RotationConfigWindow.cs	3874	translate	P2	IsOccultCEMob: {0}			Debug tab
-4a4819e8d6	RotationSolver/UI/RotationConfigWindow.cs	3875	translate	P2	IsOccultFateMob: {0}			Debug tab
-eb0e825220	RotationSolver/UI/RotationConfigWindow.cs	3876	translate	P2	IsOCUndeadTarget: {0}			Debug tab
-13dcb709c2	RotationSolver/UI/RotationConfigWindow.cs	3877	translate	P2	IsOCSlowgaImmuneTarget: {0}			Debug tab
-a99d7b6631	RotationSolver/UI/RotationConfigWindow.cs	3878	translate	P2	IsOCDoomImmuneTarget: {0}			Debug tab
-d5e46f50f8	RotationSolver/UI/RotationConfigWindow.cs	3879	translate	P2	IsOCStunImmuneTarget: {0}			Debug tab
-6d135c970d	RotationSolver/UI/RotationConfigWindow.cs	3880	translate	P2	IsOCFreezeImmuneTarget: {0}			Debug tab
-e521527e74	RotationSolver/UI/RotationConfigWindow.cs	3881	translate	P2	IsOCBlindImmuneTarget: {0}			Debug tab
-2e6602a8ab	RotationSolver/UI/RotationConfigWindow.cs	3882	translate	P2	IsOCParalysisImmuneTarget: {0}			Debug tab
-83b63313b1	RotationSolver/UI/RotationConfigWindow.cs	3884	translate	P2	Is Current Focus Target: {0}	Focus Target=焦點目標#Addon:633:0		Debug tab
-2c62ee40de	RotationSolver/UI/RotationConfigWindow.cs	3885	translate	P2	TTK: {0}			Debug tab
-8a67316180	RotationSolver/UI/RotationConfigWindow.cs	3886	translate	P2	Is Boss TTK: {0}	boss=頭目#glossary		Debug tab
-1a6e262742	RotationSolver/UI/RotationConfigWindow.cs	3887	translate	P2	Is Boss Icon: {0}	boss=頭目#glossary		Debug tab
-fa0fc12e11	RotationSolver/UI/RotationConfigWindow.cs	3888	translate	P2	Rank: {0}			Debug tab
-b888fcf118	RotationSolver/UI/RotationConfigWindow.cs	3889	translate	P2	Has Positional: {0}	positional=身位#glossary		Debug tab
-48397a8e2f	RotationSolver/UI/RotationConfigWindow.cs	3890	translate	P2	IsNpcPartyMember: {0}			Debug tab
-f10c0aa761	RotationSolver/UI/RotationConfigWindow.cs	3891	translate	P2	IsPlayerCharacterChocobo: {0}			Debug tab
-11c9c5fa9c	RotationSolver/UI/RotationConfigWindow.cs	3892	translate	P2	IsFriendlyBattleNPC: {0}			Debug tab
-a0e45d0729	RotationSolver/UI/RotationConfigWindow.cs	3893	translate	P2	Is Dying: {0}			Debug tab
-beb613a7b4	RotationSolver/UI/RotationConfigWindow.cs	3894	translate	P2	Is Alive: {0}			Debug tab
-25bfce88e9	RotationSolver/UI/RotationConfigWindow.cs	3895	translate	P2	Is Party: {0}	Party=組隊#Addon:176:0;Party=小隊#Addon:310:0		Debug tab
-b6c2b9e84a	RotationSolver/UI/RotationConfigWindow.cs	3896	translate	P2	Is Healer: {0}	Healer=治療職業#Addon:1083:0;Healer=治療#Addon:4913:0		Debug tab
-edb73f6774	RotationSolver/UI/RotationConfigWindow.cs	3897	translate	P2	Is DPS: {0}	DPS=單位傷害#Addon:511:0;DPS=進攻職業#Addon:2786:0;DPS=物攻系#Addon:10670:0		Debug tab
-7ee9c45916	RotationSolver/UI/RotationConfigWindow.cs	3898	translate	P2	Is Tank: {0}	Tank=防護職業#Addon:1082:0;Tank=防護系#Addon:10669:0		Debug tab
-b501ebbc13	RotationSolver/UI/RotationConfigWindow.cs	3899	translate	P2	Is Alliance: {0}	Alliance=團隊#Addon:648:0		Debug tab
-e7d417569a	RotationSolver/UI/RotationConfigWindow.cs	3900	translate	P2	Distance To Player: {0}	Distance=距離#Addon:6691:0;Player=玩家#Addon:973:0		Debug tab
-f0cceb3877	RotationSolver/UI/RotationConfigWindow.cs	3901	translate	P2	CanProvoke: {0}			Debug tab
-dd15c84edd	RotationSolver/UI/RotationConfigWindow.cs	3902	translate	P2	StatusFlags: {0}			Debug tab
-16477fd839	RotationSolver/UI/RotationConfigWindow.cs	3903	translate	P2	InView: {0}			Debug tab
-19079946c6	RotationSolver/UI/RotationConfigWindow.cs	3904	translate	P2	Enemy Positional: {0}	Enemy=敵人#Addon:972:0;Enemy=敵方#Addon:13120:0;positional=身位#glossary		Debug tab
-f159e4b0ff	RotationSolver/UI/RotationConfigWindow.cs	3905	translate	P2	NameplateKind: {0}			Debug tab
-3bc39e3bb9	RotationSolver/UI/RotationConfigWindow.cs	3906	translate	P2	BattleNPCSubKind: {0}			Debug tab
-618098def6	RotationSolver/UI/RotationConfigWindow.cs	3907	translate	P2	Is Top Priority Hostile: {0}			Debug tab
-884b531e25	RotationSolver/UI/RotationConfigWindow.cs	3908	translate	P2	Targetable: {0}			Debug tab
-11eac3c353	RotationSolver/UI/RotationConfigWindow.cs	3910	translate	P2	Statuses:			Debug tab
-3a0ded6987	RotationSolver/UI/RotationConfigWindow.cs	3913	translate	P2	You			Debug tab
-5891bf440f	RotationSolver/UI/RotationConfigWindow.cs	3913	translate	P2	None			Debug tab
-5a1bf23154	RotationSolver/UI/RotationConfigWindow.cs	3913	translate	P2	Others	Others=NPC#Addon:2945:0;Others=其他#Addon:3146:0;Others=他人#Addon:7691:0;Others=其他玩家#Addon:12369:0		Debug tab
-6c46688f49	RotationSolver/UI/RotationConfigWindow.cs	3914	translate	P2	{0}: {1} From: {2}			Debug tab
-e94e131593	RotationSolver/UI/RotationConfigWindow.cs	3924	translate	P2	null			Debug tab
-ae30183daa	RotationSolver/UI/RotationConfigWindow.cs	3925	translate	P2	GCD Total: {0}	GCD=GCD#glossary		Debug tab
-f2cd6d277d	RotationSolver/UI/RotationConfigWindow.cs	3926	translate	P2	GCD Remain: {0}	GCD=GCD#glossary		Debug tab
-850222cea4	RotationSolver/UI/RotationConfigWindow.cs	3927	translate	P2	GCD Elapsed: {0}	GCD=GCD#glossary		Debug tab
-537dc8bd8a	RotationSolver/UI/RotationConfigWindow.cs	3928	translate	P2	Calculated Action Ahead: {0}			Debug tab
-af931010b4	RotationSolver/UI/RotationConfigWindow.cs	3929	translate	P2	Animation Lock Delay: {0}	animation lock=動作僵直#glossary		Debug tab
-7ae24efa99	RotationSolver/UI/RotationConfigWindow.cs	3938	translate	P2	IsLastActionAbility: {0}			Debug tab
-d924906264	RotationSolver/UI/RotationConfigWindow.cs	3939	translate	P2	IsLastActionGCD: {0}			Debug tab
-b355ba6bc1	RotationSolver/UI/RotationConfigWindow.cs	3942	translate	P2	Sent data			Debug tab
-6d0fcaa551	RotationSolver/UI/RotationConfigWindow.cs	3947	internal-id	-				
-9282a92d93	RotationSolver/UI/RotationConfigWindow.cs	3949	translate	P2	Test Function			Debug tab
-841c69fd22	RotationSolver/UI/RotationConfigWindow.cs	3955	translate	P2	Test ChangeOperatingMode to Manual IPC			Debug tab
-c7b3e77371	RotationSolver/UI/RotationConfigWindow.cs	3961	translate	P2	Test ChangeOperatingMode to Off IPC			Debug tab
-4cdfff5027	RotationSolver/UI/RotationConfigWindow.cs	3967	translate	P2	Test TriggerSpecialState DefenseArea IPC			Debug tab
-c19eae7fcc	RotationSolver/UI/RotationConfigWindow.cs	3973	translate	P2	Test TriggerSpecialState AntiKnockback IPC			Debug tab
-292a5e5990	RotationSolver/UI/RotationConfigWindow.cs	3979	translate	P2	Test Setting IPC (Changing engage setting to All Target)			Debug tab
-202983e07d	RotationSolver/UI/RotationConfigWindow.cs	3982	preserve	-	HostileType AllTargetsCanAttack			
-4e920431c0	RotationSolver/UI/RotationConfigWindow.cs	3985	translate	P2	Test OtherCommand DoAction IPC (Magick Barrier on RDM)	Magick Barrier=抗死#Action:25857:0		Debug tab
-2375258aed	RotationSolver/UI/RotationConfigWindow.cs	3988	preserve	-	Magick Barrier-5			
-4d7b2488b1	RotationSolver/UI/RotationConfigWindow.cs	3991	translate	P2	Test ToggleAction IPC (Magick Barrier on RDM)	Magick Barrier=抗死#Action:25857:0		Debug tab
-68bdcb05a4	RotationSolver/UI/RotationConfigWindow.cs	3994	preserve	-	Magick Barrier			
-744332869c	RotationSolver/UI/RotationConfigWindow.cs	3997	translate	P2	Test ActionCommand IPC (Magick Barrier on RDM)	Magick Barrier=抗死#Action:25857:0		Debug tab
-9d57c4084d	RotationSolver/UI/RotationConfigWindow.cs	4000	preserve	-	Magick Barrier			
-9f939a0f39	RotationSolver/UI/RotationConfigWindow.cs	4002	translate	P2	Test AutodutyChangeOperatingMode IPC (AutoDuty, HighHPPercent)			Debug tab
-c3ea2de966	RotationSolver/UI/RotationConfigWindow.cs	4007	translate	P2	Test Henchman IPC support			Debug tab
-4bf25fb2fb	RotationSolver/UI/RotationConfigWindow.cs	4016	preserve	-	{0}: {1}			
+52594fe789	RotationSolver/UI/RotationConfigWindow.cs	487	translate	P1	Main		主要	
+5ebc887b4d	RotationSolver/UI/RotationConfigWindow.cs	488	translate	P1	Job	Job=特職#Addon:804:0	特職	
+fee6136dd1	RotationSolver/UI/RotationConfigWindow.cs	489	translate	P1	Duty	Duty=任務#Addon:2225:0	任務	
+6fdff3cf6d	RotationSolver/UI/RotationConfigWindow.cs	490	translate	P1	Actions	Actions=技能#Addon:4997:0	技能	
+918ee60413	RotationSolver/UI/RotationConfigWindow.cs	491	translate	P1	List		清單	
+de7de287f8	RotationSolver/UI/RotationConfigWindow.cs	492	translate	P1	Basic		基本	
+9790feb9e9	RotationSolver/UI/RotationConfigWindow.cs	493	translate	P1	UI		介面	
+1a4682fc12	RotationSolver/UI/RotationConfigWindow.cs	494	translate	P1	Auto		自動	
+3acfe09a6b	RotationSolver/UI/RotationConfigWindow.cs	495	translate	P1	Target	Target=目標#Addon:1030:0	目標	
+07a5d5e249	RotationSolver/UI/RotationConfigWindow.cs	496	translate	P1	Extra		額外	
+8a25edf302	RotationSolver/UI/RotationConfigWindow.cs	512	translate	P1	Duty - {0}	Duty=任務#Addon:2225:0;Duty=副本任務專用#Addon:3770:0;Duty=項目#Addon:15903:0;Duty=任務輔助#MainCommand:43:5;Duty=任務情報#MainCommandCategory:2:1	任務 - {0}	
+7eee0f2690	RotationSolver/UI/RotationConfigWindow.cs	513	translate	P1	Duty - Variant	Duty=任務#Addon:2225:0;Duty=副本任務專用#Addon:3770:0;Duty=項目#Addon:15903:0;Duty=任務輔助#MainCommand:43:5;Duty=任務情報#MainCommandCategory:2:1;Variant=多變迷宮#Addon:15402:0	任務 - 多變迷宮	
+d65bcfa7b5	RotationSolver/UI/RotationConfigWindow.cs	514	translate	P1	Duty - Bozja	Duty=任務#Addon:2225:0;Duty=副本任務專用#Addon:3770:0;Duty=項目#Addon:15903:0;Duty=任務輔助#MainCommand:43:5;Duty=任務情報#MainCommandCategory:2:1	任務 - 博茲雅	Bozja=博茲雅, prefix of PlaceName:3534 南方博茲雅戰線
+a6383be73d	RotationSolver/UI/RotationConfigWindow.cs	515	translate	P1	Duty - Monster Hunter	Duty=任務#Addon:2225:0;Duty=副本任務專用#Addon:3770:0;Duty=項目#Addon:15903:0;Duty=任務輔助#MainCommand:43:5;Duty=任務情報#MainCommandCategory:2:1;!Monster=魔物#Addon:9632:0	任務 - Monster Hunter	
+efd29f367a	RotationSolver/UI/RotationConfigWindow.cs	538	preserve	-	\n \n			
+013cf87c29	RotationSolver/UI/RotationConfigWindow.cs	545	preserve	-	{0}			
+2b5e43e7b4	RotationSolver/UI/RotationConfigWindow.cs	593	internal-id	-	About Icon			ImGui ID or popup key
+01eb55001b	RotationSolver/UI/RotationConfigWindow.cs	631	preserve	-	https://raw.githubusercontent.com/{0}/{1}/main/Images/Logo.png			
+471179edfd	RotationSolver/UI/RotationConfigWindow.cs	656	log	-	UiString.ConfigWindow_NoRotation.GetDescription() returned null or empty.			
+c7af2647dc	RotationSolver/UI/RotationConfigWindow.cs	667	translate	P1	Please update your rotations!		請更新你的技能循環！	
+2796e25cbb	RotationSolver/UI/RotationConfigWindow.cs	673	preserve	-	:(			
+ef66b6a681	RotationSolver/UI/RotationConfigWindow.cs	695	preserve	-	Unknown			placeholder rotation name
+60eba9577c	RotationSolver/UI/RotationConfigWindow.cs	710	preserve	-	Delete			keyboard key name
+33b39ea79c	RotationSolver/UI/RotationConfigWindow.cs	711	preserve	-	Delete			keyboard key name
+c46fd07ba6	RotationSolver/UI/RotationConfigWindow.cs	733	preserve	-	{0} ({1})			
+4df86b927a	RotationSolver/UI/RotationConfigWindow.cs	764	internal-id	-	Rotation Solver Select Rotation	Rotation=切換顯示的幣種#Addon:5769:0;Rotation=旋轉#Addon:14712:0;solver=求解器#glossary		ImGui ID or popup key
+77731d33d0	RotationSolver/UI/RotationConfigWindow.cs	768	internal-id	-				
+de7ec3cff5	RotationSolver/UI/RotationConfigWindow.cs	824	translate	P1	Game version: 		遊戲版本：	
+abe65bb5db	RotationSolver/UI/RotationConfigWindow.cs	825	preserve	-	\n \n			
+0bfc956f43	RotationSolver/UI/RotationConfigWindow.cs	837	parser	-	release			
+9f07906c4f	RotationSolver/UI/RotationConfigWindow.cs	841	translate	P1	Warning: You are running the '{0}' branch of Dalamud. For best compatibility, use /xlbranch and switch back to 'release' branch if available for your current version of FFXIV.	Dalamud=Dalamud#glossary	警告：你正在使用 Dalamud 的「{0}」分支。為了最佳相容性，請使用 /xlbranch，若你目前的 FFXIV 版本有提供，請切回「release」分支。	
+2d925a2891	RotationSolver/UI/RotationConfigWindow.cs	849	translate	P1	Disable {0}, can cause conflicts/crashes.		請停用 {0}，可能造成衝突或當機。	
+934c7a2de4	RotationSolver/UI/RotationConfigWindow.cs	855	translate	P1	You are on an unsupported class: {0}		你目前是不支援的職業：{0}	
+ff4591e3c0	RotationSolver/UI/RotationConfigWindow.cs	928	translate	P1	Tip: {0}		提示：{0}	
+e68b87fb58	RotationSolver/UI/RotationConfigWindow.cs	942	internal-id	-	Rotation Solver Body			
+056d2d50f0	RotationSolver/UI/RotationConfigWindow.cs	980	internal-id	-	##JumpToMenu_{0}_{1}			
+e88a53fe52	RotationSolver/UI/RotationConfigWindow.cs	990	translate	P1	Open: {0}		開啟：{0}	
+d638af7fee	RotationSolver/UI/RotationConfigWindow.cs	1060	translate	P1	Unknown tab selected.		選取了未知的分頁。	
+332f91352d	RotationSolver/UI/RotationConfigWindow.cs	1072	preserve	-	Basic > {0}			tab names are enum names drawn in English
+7498ad633d	RotationSolver/UI/RotationConfigWindow.cs	1073	preserve	-	Basic > {0}			tab names are enum names drawn in English
+3e65b2f216	RotationSolver/UI/RotationConfigWindow.cs	1075	preserve	-	UI > {0}			tab names are enum names drawn in English
+52e7ed179f	RotationSolver/UI/RotationConfigWindow.cs	1076	preserve	-	UI > {0}			tab names are enum names drawn in English
+f2620a5e5b	RotationSolver/UI/RotationConfigWindow.cs	1078	preserve	-	Auto > {0}			tab names are enum names drawn in English
+e0bf52ad5e	RotationSolver/UI/RotationConfigWindow.cs	1079	preserve	-	Auto > {0}			tab names are enum names drawn in English
+193c2ac2d7	RotationSolver/UI/RotationConfigWindow.cs	1080	preserve	-	Auto > {0}			tab names are enum names drawn in English
+a98be701a9	RotationSolver/UI/RotationConfigWindow.cs	1081	preserve	-	Auto > {0}			tab names are enum names drawn in English
+848f772c4c	RotationSolver/UI/RotationConfigWindow.cs	1083	preserve	-	Target > {0}			tab names are enum names drawn in English
+364aebc520	RotationSolver/UI/RotationConfigWindow.cs	1085	preserve	-	Extra > {0}			tab names are enum names drawn in English
+689c1b1205	RotationSolver/UI/RotationConfigWindow.cs	1087	preserve	-	List > {0}			tab names are enum names drawn in English
+65f438ccd5	RotationSolver/UI/RotationConfigWindow.cs	1088	preserve	-	List > {0}			tab names are enum names drawn in English
+72072b2d14	RotationSolver/UI/RotationConfigWindow.cs	1089	preserve	-	List > {0}			tab names are enum names drawn in English
+9a53594b7a	RotationSolver/UI/RotationConfigWindow.cs	1091	preserve	-	Debug			tab names are enum names drawn in English
+3325efdc72	RotationSolver/UI/RotationConfigWindow.cs	1209	preserve	-	.			
+02a802dea2	RotationSolver/UI/RotationConfigWindow.cs	1210	internal-id	-	##{0}_{1}.Name			
+027a17c739	RotationSolver/UI/RotationConfigWindow.cs	1234	preserve	-				
+83b110978b	RotationSolver/UI/RotationConfigWindow.cs	1266	preserve	-	{0:F1}{1}			
+7efaa670d3	RotationSolver/UI/RotationConfigWindow.cs	1273	preserve	-	{0:F2}{1}			
+6c06a0fa13	RotationSolver/UI/RotationConfigWindow.cs	1344	preserve	-	https://storage.ko-fi.com/cdn/brandasset/kofi_button_red.png			
+1546942556	RotationSolver/UI/RotationConfigWindow.cs	1344	internal-id	-	Ko-fi link			ImGui ID or header value
+dc5f268d8f	RotationSolver/UI/RotationConfigWindow.cs	1346	preserve	-	https://ko-fi.com/ltscombatreborn			
+360c69c33e	RotationSolver/UI/RotationConfigWindow.cs	1352	preserve	-	https://discordapp.com/api/guilds/1064448004498653245/embed.png?style=banner2			
+bc8470250b	RotationSolver/UI/RotationConfigWindow.cs	1352	internal-id	-	Discord link			ImGui ID or header value
+53f5fd3a54	RotationSolver/UI/RotationConfigWindow.cs	1354	preserve	-	https://discord.gg/p54TZMPnC9			
+629614b756	RotationSolver/UI/RotationConfigWindow.cs	1424	translate	P1	These commands can be used to open or change plugin settings directly from chat or macros.	plugin=插件#glossary	這些指令可直接從聊天或巨集開啟或變更插件設定。	
+054f8c2436	RotationSolver/UI/RotationConfigWindow.cs	1426	translate	P1	Simply right clicking any action, setting, or toggle will pop up the macro associated with it.	macro=巨集#glossary	只要在任何技能、設定或切換上按右鍵，就會彈出對應的巨集。	
+139d1e956e	RotationSolver/UI/RotationConfigWindow.cs	1445	internal-id	-	Incompatible plugin			
+831fc8170e	RotationSolver/UI/RotationConfigWindow.cs	1455	translate	P1	Name		名稱	
+3710b65bc4	RotationSolver/UI/RotationConfigWindow.cs	1458	translate	P1	Icon/Link		圖示／連結	
+7ac3c80c5f	RotationSolver/UI/RotationConfigWindow.cs	1461	translate	P1	Features		功能	
+fe58c119be	RotationSolver/UI/RotationConfigWindow.cs	1464	translate	P1	Type		類型	
+3b10094e62	RotationSolver/UI/RotationConfigWindow.cs	1467	translate	P1	Enabled		已啟用	
+d264f56924	RotationSolver/UI/RotationConfigWindow.cs	1483	preserve	-	https://raw.githubusercontent.com/goatcorp/DalamudAssets/master/UIRes/defaultIcon.png			
+fae00a26df	RotationSolver/UI/RotationConfigWindow.cs	1501	translate	P1	Yes		是	
+3cae1bda75	RotationSolver/UI/RotationConfigWindow.cs	1501	translate	P1	No		否	
+9e7facad1c	RotationSolver/UI/RotationConfigWindow.cs	1546	preserve	-	explorer.exe			
+aa15345d01	RotationSolver/UI/RotationConfigWindow.cs	1551	translate	P1	Failed to open config folder: {0}	folder=資料夾#glossary	無法開啟設定資料夾：{0}	
+149894a780	RotationSolver/UI/RotationConfigWindow.cs	1558	preserve	-	https://GitHub-readme-stats.vercel.app/api/pin/?username=FFXIV-CombatReborn&repo=RotationSolverReborn&show_icons=true&theme=dark			
+61a2340ee9	RotationSolver/UI/RotationConfigWindow.cs	1562	preserve	-	https://GitHub.com/{0}/{1}			
+b726875e6d	RotationSolver/UI/RotationConfigWindow.cs	1568	translate	P1	Failed to load GitHub icon.		無法載入 GitHub 圖示。	
+c3bf61dd28	RotationSolver/UI/RotationConfigWindow.cs	1577	translate	P1	While the RSR Team has made effort to make RSR compatible with Autoduty, please keep in mind that RSR is not designed with botting in mind.	!Team=小隊#Addon:4759:0;!Team=陣營#Addon:11341:0	雖然 RSR 團隊已努力讓 RSR 與 Autoduty 相容，但請記得 RSR 並非為掛機而設計。	
+5f9ff38c41	RotationSolver/UI/RotationConfigWindow.cs	1579	translate	P1	This menu is for troubleshooting and initial setup purposes and is a good first step to share to get assistance.		此選單用於疑難排解與初始設定，也是求助時適合先分享的內容。	
+beafd78740	RotationSolver/UI/RotationConfigWindow.cs	1581	translate	P1	Below are relevant settings and their current states for RSR to work well with AutoDuty mode.		以下是讓 RSR 在 AutoDuty 模式下正常運作的相關設定與其目前狀態。	
+8a62f8c529	RotationSolver/UI/RotationConfigWindow.cs	1586	translate	P1	Current Targeting Mode: {0}	Targeting=目標#Addon:1303:0	目前的目標選取模式：{0}	
+1272a4c96d	RotationSolver/UI/RotationConfigWindow.cs	1589	translate	P1	Change Targeting to Autoduty Mode	Targeting=目標#Addon:1303:0	將目標選取改為 Autoduty 模式	
+9cd5d56956	RotationSolver/UI/RotationConfigWindow.cs	1595	translate	P1	NPC Heal/Raise Support Enabled: {0}	NPC=NPC#glossary;!Support=服務#Addon:1133:0	NPC 治療／復活支援已啟用：{0}	
+c8c857e871	RotationSolver/UI/RotationConfigWindow.cs	1596	translate	P1	Enable NPC Heal/Raise Support	NPC=NPC#glossary;!Support=服務#Addon:1133:0	啟用 NPC 治療／復活支援	
+5f45826a15	RotationSolver/UI/RotationConfigWindow.cs	1602	translate	P1	Auto Off Between Areas: {0}		區域間自動關閉：{0}	
+3ed49843a4	RotationSolver/UI/RotationConfigWindow.cs	1603	translate	P1	Disable Auto Off Between Areas		停用區域間自動關閉	
+c84ca6af7d	RotationSolver/UI/RotationConfigWindow.cs	1609	translate	P1	Auto Off During Cutscenes: {0}		過場動畫期間自動關閉：{0}	
+e272eec6da	RotationSolver/UI/RotationConfigWindow.cs	1610	translate	P1	Disable Auto Off During Cutscenes		停用過場動畫期間自動關閉	
+9b8f8a2963	RotationSolver/UI/RotationConfigWindow.cs	1616	translate	P1	Auto Off After Combat: {0}		戰鬥後自動關閉：{0}	
+9f374883b5	RotationSolver/UI/RotationConfigWindow.cs	1617	translate	P1	Disable Auto Off After Combat		停用戰鬥後自動關閉	
+41473de4a1	RotationSolver/UI/RotationConfigWindow.cs	1624	translate	P1	Below are plugins used by Autoduty and their current states		以下是 Autoduty 使用的插件與其目前狀態	
+cd61db5a31	RotationSolver/UI/RotationConfigWindow.cs	1630	preserve	-	AutoDuty			
+431b42a792	RotationSolver/UI/RotationConfigWindow.cs	1630	preserve	-	https://puni.sh/api/repository/erdelf			
+2f4d068a28	RotationSolver/UI/RotationConfigWindow.cs	1631	preserve	-	vnavmesh			plugin name
+c2840eb2bd	RotationSolver/UI/RotationConfigWindow.cs	1631	preserve	-	https://puni.sh/api/repository/veyn			
+2a1ba5c601	RotationSolver/UI/RotationConfigWindow.cs	1632	preserve	-	BossModReborn			
+839643da3e	RotationSolver/UI/RotationConfigWindow.cs	1632	preserve	-	https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json			
+0a18f7fb9e	RotationSolver/UI/RotationConfigWindow.cs	1633	preserve	-	Boss Mod	boss=頭目#glossary		plugin name
+867feec871	RotationSolver/UI/RotationConfigWindow.cs	1633	preserve	-	https://puni.sh/api/repository/veyn			
+54ffbf9c34	RotationSolver/UI/RotationConfigWindow.cs	1634	preserve	-	Avarice			plugin name
+019fc00b77	RotationSolver/UI/RotationConfigWindow.cs	1634	preserve	-	https://love.puni.sh/ment.json			
+c8a4f4b9dc	RotationSolver/UI/RotationConfigWindow.cs	1635	preserve	-	AutoRetainer			
+9ac0f46634	RotationSolver/UI/RotationConfigWindow.cs	1635	preserve	-	https://love.puni.sh/ment.json			
+6f4c09ea08	RotationSolver/UI/RotationConfigWindow.cs	1636	preserve	-	SkipCutscene			
+dfad82c7b5	RotationSolver/UI/RotationConfigWindow.cs	1636	preserve	-	https://raw.githubusercontent.com/KangasZ/DalamudPluginRepository/main/plugin_repository.json			
+40ed708af7	RotationSolver/UI/RotationConfigWindow.cs	1637	preserve	-	AntiAfkKick			
+d4a0808f7b	RotationSolver/UI/RotationConfigWindow.cs	1637	preserve	-	https://raw.githubusercontent.com/NightmareXIV/MyDalamudPlugins/main/pluginmaster.json			
+b082cfd5d4	RotationSolver/UI/RotationConfigWindow.cs	1638	preserve	-	Gearsetter			plugin name
+513dd901b2	RotationSolver/UI/RotationConfigWindow.cs	1638	preserve	-	https://puni.sh/api/repository/vera			
+abd9321347	RotationSolver/UI/RotationConfigWindow.cs	1642	parser	-	Boss Mod			
+9b65fba0bc	RotationSolver/UI/RotationConfigWindow.cs	1643	parser	-	BossModReborn			
+321aa9ffd8	RotationSolver/UI/RotationConfigWindow.cs	1649	parser	-	Boss Mod			
+a65eb21680	RotationSolver/UI/RotationConfigWindow.cs	1662	translate	P1	Add Plugin	plugin=插件#glossary	新增插件	
+f7172eca6b	RotationSolver/UI/RotationConfigWindow.cs	1664	log	-	Attempting to add plugin: {0} from URL: {1}			
+3d515211f5	RotationSolver/UI/RotationConfigWindow.cs	1669	log	-	Successfully added plugin: {0} from URL: {1}			
+043f6fcb16	RotationSolver/UI/RotationConfigWindow.cs	1673	log	-	Failed to add plugin: {0} from URL: {1}			
+a4e71c6be1	RotationSolver/UI/RotationConfigWindow.cs	1683	translate	P1	Add Repo		新增儲存庫	
+dbc9957c18	RotationSolver/UI/RotationConfigWindow.cs	1685	log	-	Attempting to add repository: {0}			
+eb0d64eb89	RotationSolver/UI/RotationConfigWindow.cs	1688	log	-	Successfully added repository: {0}			
+3fd295c34e	RotationSolver/UI/RotationConfigWindow.cs	1697	parser	-	Boss Mod			
+709525e3bf	RotationSolver/UI/RotationConfigWindow.cs	1700	translate	P1	{0} is {1}. Both Boss Mods cannot be installed and enabled at the same time. Please disable Boss Mod.	!boss=頭目#glossary;!mod=模組#glossary	{0} {1}。兩個 Boss Mod 不能同時安裝並啟用。請停用 Boss Mod。	
+0cd87d4109	RotationSolver/UI/RotationConfigWindow.cs	1700	translate	P1	installed and enabled		已安裝並啟用	
+e00463faa4	RotationSolver/UI/RotationConfigWindow.cs	1700	translate	P1	not enabled		未啟用	
+a0e20d6dc0	RotationSolver/UI/RotationConfigWindow.cs	1702	parser	-	Boss Mod			
+24ee6cda50	RotationSolver/UI/RotationConfigWindow.cs	1705	translate	P1	{0} is {1}. Please use BossModReborn instead, BMR has specific integration with RSR that improves RSRs ability to react to combat i.e. Gaze effects.		{0} {1}。請改用 BossModReborn，BMR 與 RSR 有專門的整合，可提升 RSR 對戰鬥的反應能力，例如凝視效果。	
+76635c5dd7	RotationSolver/UI/RotationConfigWindow.cs	1705	translate	P1	installed and enabled		已安裝並啟用	
+804a73bc85	RotationSolver/UI/RotationConfigWindow.cs	1705	translate	P1	not enabled		未啟用	
+905af96854	RotationSolver/UI/RotationConfigWindow.cs	1707	parser	-	BossModReborn			
+4f1d125b88	RotationSolver/UI/RotationConfigWindow.cs	1710	translate	P1	{0} is {1}.		{0} {1}。	
+b1b0b99582	RotationSolver/UI/RotationConfigWindow.cs	1710	translate	P1	installed and enabled		已安裝並啟用	
+d578e6eb64	RotationSolver/UI/RotationConfigWindow.cs	1710	translate	P1	not enabled		未啟用	
+a488fd01d0	RotationSolver/UI/RotationConfigWindow.cs	1715	translate	P1	{0} is {1}		{0} {1}	
+d1ce5d7a7d	RotationSolver/UI/RotationConfigWindow.cs	1715	translate	P1	installed and enabled		已安裝並啟用	
+070ef2fbd0	RotationSolver/UI/RotationConfigWindow.cs	1715	translate	P1	not enabled		未啟用	
+937ff93e99	RotationSolver/UI/RotationConfigWindow.cs	1730	translate	P1	All Targets Can Attack aka Tank/Autoduty Mode	Targets=目標#Addon:7658:0;Attack=攻擊#Addon:57:0;Tank=防護職業#Addon:1082:0;Tank=防護系#Addon:10669:0	所有可攻擊的目標，即防護職業／Autoduty 模式	
+7f17205d90	RotationSolver/UI/RotationConfigWindow.cs	1731	translate	P1	Targets Have A Target	Targets=目標#Addon:7658:0	本身有目標的目標	
+2f903a1ac6	RotationSolver/UI/RotationConfigWindow.cs	1732	translate	P1	All Targets When Solo In Duty	Targets=目標#Addon:7658:0;Solo=單人#Addon:175:0;Solo=1人用#Addon:10806:0;Solo=單人專用#Addon:102255:0;In Duty=任務中#OnlineStatus:43:6	單人任務中的所有目標	
+a3ed3a8d69	RotationSolver/UI/RotationConfigWindow.cs	1733	translate	P1	All Targets When Solo	Targets=目標#Addon:7658:0;Solo=單人#Addon:175:0;Solo=1人用#Addon:10806:0;Solo=單人專用#Addon:102255:0	單人時的所有目標	
+d9df74b023	RotationSolver/UI/RotationConfigWindow.cs	1734	translate	P1	Unknown Target Type		未知的目標類型	
+5d294f3841	RotationSolver/UI/RotationConfigWindow.cs	1743	log	-	Targeting type changed to: {0}			
+d190b06c5d	RotationSolver/UI/RotationConfigWindow.cs	1805	internal-id	-	Rotation Description			
+348d9eefd8	RotationSolver/UI/RotationConfigWindow.cs	1858	preserve	-	 			
+7d9ba5ff2d	RotationSolver/UI/RotationConfigWindow.cs	1912	preserve	-				
+d78749df94	RotationSolver/UI/RotationConfigWindow.cs	1914	preserve	-	 			
+ab10db39c5	RotationSolver/UI/RotationConfigWindow.cs	1914	preserve	-	 			
+0c6f0757b2	RotationSolver/UI/RotationConfigWindow.cs	1917	preserve	-	 			
+a3e1bb83bd	RotationSolver/UI/RotationConfigWindow.cs	1960	preserve	-	ParentValue			
+3b4494b2d8	RotationSolver/UI/RotationConfigWindow.cs	2020	preserve	-	.			
+b1a6e9934b	RotationSolver/UI/RotationConfigWindow.cs	2021	internal-id	-	##{0}_{1}.Name			
+9ccf98eee1	RotationSolver/UI/RotationConfigWindow.cs	2043	preserve	-				
+8cac1de86c	RotationSolver/UI/RotationConfigWindow.cs	2073	preserve	-	{0:F1}{1}			
+f832e068cb	RotationSolver/UI/RotationConfigWindow.cs	2080	preserve	-	{0:F2}{1}			
+515b53e153	RotationSolver/UI/RotationConfigWindow.cs	2125	translate	P1	Dance Partner Priority	Dance Partner=舞伴#Status:1824:0	舞伴優先順序	
+f0e9106416	RotationSolver/UI/RotationConfigWindow.cs	2131	translate	P1	Reset to Default		重設為預設	
+14c3fd64e2	RotationSolver/UI/RotationConfigWindow.cs	2140	internal-id	-	DancePartnerPriorityList			
+4064a9b477	RotationSolver/UI/RotationConfigWindow.cs	2147	internal-id	-				
+527aa4dbc7	RotationSolver/UI/RotationConfigWindow.cs	2155	internal-id	-				
+f3bcc846c0	RotationSolver/UI/RotationConfigWindow.cs	2177	translate	P1	Kardia Tank Priority	Tank=防護職業#Addon:1082:0;Tank=防護系#Addon:10669:0;Kardia=心關#Action:24285:0	心關防護職業優先順序	
+2a5b426288	RotationSolver/UI/RotationConfigWindow.cs	2183	translate	P1	Reset to Default		重設為預設	
+ff99fbcdb8	RotationSolver/UI/RotationConfigWindow.cs	2192	internal-id	-	KardiaTankPriorityList			
+3c2a3dc500	RotationSolver/UI/RotationConfigWindow.cs	2199	internal-id	-				
+fa61b425ae	RotationSolver/UI/RotationConfigWindow.cs	2207	internal-id	-				
+84a2c1c183	RotationSolver/UI/RotationConfigWindow.cs	2228	internal-id	-	AstCardPriorityTable			
+7fcb1a873c	RotationSolver/UI/RotationConfigWindow.cs	2235	translate	P1	Spear Card Priority	!Card=幻卡名稱#Addon:9512:0;the Spear=戰爭神之槍#Action:4403:0	戰爭神之槍卡牌優先順序	
+3d769776d8	RotationSolver/UI/RotationConfigWindow.cs	2241	translate	P1	Reset to Default		重設為預設	
+e5b7792068	RotationSolver/UI/RotationConfigWindow.cs	2250	internal-id	-	TheSpearPriorityList			
+cef529b047	RotationSolver/UI/RotationConfigWindow.cs	2257	internal-id	-				
+5e6753a83b	RotationSolver/UI/RotationConfigWindow.cs	2265	internal-id	-				
+a7bbdfa7bf	RotationSolver/UI/RotationConfigWindow.cs	2286	translate	P1	Balance Card Priority	!Card=幻卡名稱#Addon:9512:0;the Balance=太陽神之衡#Action:4401:0	太陽神之衡卡牌優先順序	
+99874094c0	RotationSolver/UI/RotationConfigWindow.cs	2292	translate	P1	Reset to Default		重設為預設	
+275e07a856	RotationSolver/UI/RotationConfigWindow.cs	2301	internal-id	-	TheBalancePriorityList			
+6c1f5991e9	RotationSolver/UI/RotationConfigWindow.cs	2308	internal-id	-				
+70dc312957	RotationSolver/UI/RotationConfigWindow.cs	2316	internal-id	-				
+442af31c02	RotationSolver/UI/RotationConfigWindow.cs	2342	internal-id	-	Rotation Solver Actions			
+89b759400c	RotationSolver/UI/RotationConfigWindow.cs	2346	internal-id	-	Action Column			table column ID; the table shows no headers
+a20eb49498	RotationSolver/UI/RotationConfigWindow.cs	2426	internal-id	-	ui/uld/readycheck_hr1.tex			
+42181346e9	RotationSolver/UI/RotationConfigWindow.cs	2436	internal-id	-	Action Macro Usage {0} {1}	macro=巨集#glossary		ImGui ID or popup key
+ddf5ff42b2	RotationSolver/UI/RotationConfigWindow.cs	2437	preserve	-	{0}-{1}			
+ad4cb1ac7d	RotationSolver/UI/RotationConfigWindow.cs	2462	preserve	-	{0}			
+d5d9edac58	RotationSolver/UI/RotationConfigWindow.cs	2467	internal-id	-	Action Enable Popup			ImGui ID or popup key
+af8a702928	RotationSolver/UI/RotationConfigWindow.cs	2473	preserve	-	{0}			
+03b6c93952	RotationSolver/UI/RotationConfigWindow.cs	2479	preserve	-	{0}			
+6e3e97ca10	RotationSolver/UI/RotationConfigWindow.cs	2485	preserve	-	{0}			
+41026b68ac	RotationSolver/UI/RotationConfigWindow.cs	2495	preserve	-	{0}			
+c5e5e5d823	RotationSolver/UI/RotationConfigWindow.cs	2496	preserve	-	{0:F1}{1}			
+eec9a7250c	RotationSolver/UI/RotationConfigWindow.cs	2503	preserve	-	{0}			
+75b7451eac	RotationSolver/UI/RotationConfigWindow.cs	2523	preserve	-	{0}			
+6abab27ba8	RotationSolver/UI/RotationConfigWindow.cs	2524	preserve	-	{0:F2}{1}			
+ad0e0b7ac8	RotationSolver/UI/RotationConfigWindow.cs	2533	preserve	-	{0}			
+68062f6676	RotationSolver/UI/RotationConfigWindow.cs	2542	preserve	-	{0}			
+40c2498b0f	RotationSolver/UI/RotationConfigWindow.cs	2554	preserve	-	{0}			
+1a8e23931c	RotationSolver/UI/RotationConfigWindow.cs	2563	preserve	-	{0}			
+249696960f	RotationSolver/UI/RotationConfigWindow.cs	2564	preserve	-	{0:F1}{1}			
+55f6df837f	RotationSolver/UI/RotationConfigWindow.cs	2587	translate	P2	Target is not a valid BattleChara.			Debug tab
+84cafa9e7c	RotationSolver/UI/RotationConfigWindow.cs	2590	translate	P2	Can Use: 			Debug tab
+3b4594b019	RotationSolver/UI/RotationConfigWindow.cs	2592	translate	P2	ID: 	ID=編號#Addon:1897:0		Debug tab
+3b765718ff	RotationSolver/UI/RotationConfigWindow.cs	2593	translate	P2	GCDSingleHeal: 			Debug tab
+d083a506a8	RotationSolver/UI/RotationConfigWindow.cs	2594	translate	P2	MinHPPercent: 			Debug tab
+2ae266ea1c	RotationSolver/UI/RotationConfigWindow.cs	2595	translate	P2	AdjustedID: 			Debug tab
+574d4b2451	RotationSolver/UI/RotationConfigWindow.cs	2596	translate	P2	IsQuestUnlocked: {0} ({1})			Debug tab
+a552bac08f	RotationSolver/UI/RotationConfigWindow.cs	2597	translate	P2	EnoughLevel: 			Debug tab
+8dbd3ea223	RotationSolver/UI/RotationConfigWindow.cs	2600	translate	P2	AoeCount: 			Debug tab
+ba5a6ed12e	RotationSolver/UI/RotationConfigWindow.cs	2602	translate	P2	ShouldCheckStatus: 			Debug tab
+75c9cb1827	RotationSolver/UI/RotationConfigWindow.cs	2603	translate	P2	ShouldCheckTargetStatus: 			Debug tab
+e30ef1783c	RotationSolver/UI/RotationConfigWindow.cs	2604	translate	P2	Is Real GCD: 	GCD=GCD#glossary		Debug tab
+a768b6cfb1	RotationSolver/UI/RotationConfigWindow.cs	2605	translate	P2	Is PvP Action: 	PvP Action=PvP技能#Addon:102479:0		Debug tab
+5591de617f	RotationSolver/UI/RotationConfigWindow.cs	2606	translate	P2	Cast Type: 	Cast=詠唱時間#Addon:701:0;Cast=投影#Addon:3718:0		Debug tab
+58fd139d73	RotationSolver/UI/RotationConfigWindow.cs	2611	translate	P2	Resources: 	Resources=開拓素材#Addon:14334:0		Debug tab
+4ecfb29c42	RotationSolver/UI/RotationConfigWindow.cs	2612	translate	P2	Status: 			Debug tab
+59484e8659	RotationSolver/UI/RotationConfigWindow.cs	2614	translate	P2	Cast Time: 	Cast=詠唱時間#Addon:701:0;Cast=投影#Addon:3718:0		Debug tab
+cf8aa1af6a	RotationSolver/UI/RotationConfigWindow.cs	2615	translate	P2	MP: 			Debug tab
+7df28b86e7	RotationSolver/UI/RotationConfigWindow.cs	2616	translate	P2	HasEnoughMP: 			Debug tab
+0c6447c8d9	RotationSolver/UI/RotationConfigWindow.cs	2617	translate	P2	AttackType: 			Debug tab
+950ebeb03e	RotationSolver/UI/RotationConfigWindow.cs	2618	translate	P2	Level: 			Debug tab
+ca5b87277c	RotationSolver/UI/RotationConfigWindow.cs	2619	translate	P2	Range: 			Debug tab
+baf2e96c96	RotationSolver/UI/RotationConfigWindow.cs	2620	translate	P2	EffectRange: 			Debug tab
+0060c8b1ce	RotationSolver/UI/RotationConfigWindow.cs	2621	translate	P2	Aspect: 	Aspect=攻擊屬性#Addon:13105:0		Debug tab
+00810897ce	RotationSolver/UI/RotationConfigWindow.cs	2622	translate	P2	Has One:			Debug tab
+0b2f4b8d1f	RotationSolver/UI/RotationConfigWindow.cs	2623	translate	P2	Recast One: 	Recast=冷卻時間#Addon:702:0;Recast=冷卻工次#Addon:703:0		Debug tab
+d58fd1b40e	RotationSolver/UI/RotationConfigWindow.cs	2624	translate	P2	Recast Elapsed: 	Recast=冷卻時間#Addon:702:0;Recast=冷卻工次#Addon:703:0		Debug tab
+c0f3baa8e0	RotationSolver/UI/RotationConfigWindow.cs	2625	translate	P2	Recast Time Elapsed One Charge: 	Recast=冷卻時間#Addon:702:0;Recast=冷卻工次#Addon:703:0;Charge=寓意物#Addon:4823:0;Charge=充能率#Addon:8633:0;Charge=設置#Addon:8638:0		Debug tab
+9fa1fdfd6c	RotationSolver/UI/RotationConfigWindow.cs	2626	translate	P2	Recast Time Remain One Charge: 	Recast=冷卻時間#Addon:702:0;Recast=冷卻工次#Addon:703:0;Charge=寓意物#Addon:4823:0;Charge=充能率#Addon:8633:0;Charge=設置#Addon:8638:0		Debug tab
+0f8244bff2	RotationSolver/UI/RotationConfigWindow.cs	2627	translate	P2	Charges: {0} / {1}			Debug tab
+59a4538d79	RotationSolver/UI/RotationConfigWindow.cs	2629	translate	P2	IgnoreCastCheck:			Debug tab
+2085ec00e9	RotationSolver/UI/RotationConfigWindow.cs	2630	translate	P2	Target Name: 	target name=目標名#Addon:3621:0		Debug tab
+daafa8016a	RotationSolver/UI/RotationConfigWindow.cs	2634	translate	P2	Error: 			Debug tab
+711504152c	RotationSolver/UI/RotationConfigWindow.cs	2644	translate	P2	Status: 			Debug tab
+151180f912	RotationSolver/UI/RotationConfigWindow.cs	2645	translate	P2	Status HQ: 	HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0		Debug tab
+257bd270c8	RotationSolver/UI/RotationConfigWindow.cs	2647	translate	P2	remain: 			Debug tab
+9d874905f3	RotationSolver/UI/RotationConfigWindow.cs	2648	translate	P2	ID: 	ID=編號#Addon:1897:0		Debug tab
+0a083bf264	RotationSolver/UI/RotationConfigWindow.cs	2649	preserve	-	A4: 			
+be20b0611b	RotationSolver/UI/RotationConfigWindow.cs	2650	translate	P2	AdjustedID: 			Debug tab
+6adf539223	RotationSolver/UI/RotationConfigWindow.cs	2653	translate	P2	CanUse: 			Debug tab
+18daadcd5e	RotationSolver/UI/RotationConfigWindow.cs	2657	translate	P2	MaxHP:			Debug tab
+02980200b4	RotationSolver/UI/RotationConfigWindow.cs	2662	translate	P2	Error: 			Debug tab
+06caba6d9e	RotationSolver/UI/RotationConfigWindow.cs	2766	internal-id	-				
+49fd18118d	RotationSolver/UI/RotationConfigWindow.cs	2768	internal-id	-	Rotation Solver List Statuses			
+1a92c02522	RotationSolver/UI/RotationConfigWindow.cs	2775	translate	P1	Reset and Update Invuln Status List		重設並更新無敵狀態清單	
+291aa1f7f5	RotationSolver/UI/RotationConfigWindow.cs	2782	translate	P1	Reset and Update Priority Status List		重設並更新優先狀態清單	
+043aed6c7a	RotationSolver/UI/RotationConfigWindow.cs	2789	translate	P1	Reset and Update Dispell Debuff List	Debuff=弱化效果#Addon:1929:0	重設並更新可驅散弱化效果清單	
+9f4b698872	RotationSolver/UI/RotationConfigWindow.cs	2796	translate	P1	Reset and Update No Casting Status List	Casting=發動中#Addon:1050:0;Casting=詠唱#Addon:16482:0	重設並更新禁止詠唱狀態清單	
+d04fccd90b	RotationSolver/UI/RotationConfigWindow.cs	2824	log	-	Failed to copy the values to the clipboard.		無法將值複製到剪貼簿。	used only in PluginLog.Warning
+4648428134	RotationSolver/UI/RotationConfigWindow.cs	2825	log	-	Failed to copy the values from the clipboard.		無法從剪貼簿複製值。	used only in PluginLog.Warning
+677d389355	RotationSolver/UI/RotationConfigWindow.cs	2835	log	-	{0}: {1}			
+63ae5938c5	RotationSolver/UI/RotationConfigWindow.cs	2856	log	-	{0}: {1}			
+4082fc4dbc	RotationSolver/UI/RotationConfigWindow.cs	2879	internal-id	-	Rotation Solver Popup{0}	Rotation=切換顯示的幣種#Addon:5769:0;Rotation=旋轉#Addon:14712:0;solver=求解器#glossary		ImGui ID or popup key
+1367820aac	RotationSolver/UI/RotationConfigWindow.cs	2894	preserve	-	+			
+ae049c71d7	RotationSolver/UI/RotationConfigWindow.cs	2916	internal-id	-	Status{0}			ImGui ID or popup key
+57db453830	RotationSolver/UI/RotationConfigWindow.cs	2926	internal-id	-	Status{0}			ImGui ID or popup key
+4429fa9836	RotationSolver/UI/RotationConfigWindow.cs	2928	preserve	-	{0} ({1})			
+af8aa7cb8c	RotationSolver/UI/RotationConfigWindow.cs	2951	internal-id	-				
+a891c39cb1	RotationSolver/UI/RotationConfigWindow.cs	2951	translate	P1	Enter status name/number	status name=狀態名#Addon:3639:0	輸入狀態名或編號	
+206082b6f3	RotationSolver/UI/RotationConfigWindow.cs	2955	internal-id	-	Rotation Solver Reborn Add Status			
+91dee6182d	RotationSolver/UI/RotationConfigWindow.cs	2973	preserve	-	{0} {1}			
+9ca7e9dd4e	RotationSolver/UI/RotationConfigWindow.cs	2994	translate	P1	No matching statuses found.		找不到符合的狀態。	
+210d194c8a	RotationSolver/UI/RotationConfigWindow.cs	3007	internal-id	-	Adding{0}			ImGui ID or popup key
+80b0cbece0	RotationSolver/UI/RotationConfigWindow.cs	3012	preserve	-	{0} ({1})			
+6bda437a91	RotationSolver/UI/RotationConfigWindow.cs	3022	internal-id	-				
+a6e00147a3	RotationSolver/UI/RotationConfigWindow.cs	3024	internal-id	-	Rotation Solver List Actions			
+06453b7c99	RotationSolver/UI/RotationConfigWindow.cs	3031	translate	P1	Reset and Update Tankbuster List		重設並更新死刑清單	glossary: tank buster=死刑
+b235656684	RotationSolver/UI/RotationConfigWindow.cs	3038	translate	P1	Reset and Update AOE List		重設並更新 AOE 清單	
+07dbe06f9f	RotationSolver/UI/RotationConfigWindow.cs	3045	translate	P1	Reset and Update Knockback List		重設並更新擊退清單	glossary: knockback=擊退
+a738c956f3	RotationSolver/UI/RotationConfigWindow.cs	3052	translate	P1	Reset and Stop Casting List	Casting=發動中#Addon:1050:0;Casting=詠唱#Addon:16482:0	重設停止詠唱清單	
+4e2114b053	RotationSolver/UI/RotationConfigWindow.cs	3093	internal-id	-	Rotation Solver Reborn Action Popup{0}	Rotation=切換顯示的幣種#Addon:5769:0;Rotation=旋轉#Addon:14712:0;solver=求解器#glossary		ImGui ID or popup key
+c8ddc4147b	RotationSolver/UI/RotationConfigWindow.cs	3095	preserve	-	{0}			
+da8cdc2314	RotationSolver/UI/RotationConfigWindow.cs	3126	preserve	-	{0} {1}			
+4e25b256b9	RotationSolver/UI/RotationConfigWindow.cs	3143	internal-id	-	Action{0}			ImGui ID or popup key
+292932f15c	RotationSolver/UI/RotationConfigWindow.cs	3147	preserve	-	{0} ({1})			
+21f84b51ed	RotationSolver/UI/RotationConfigWindow.cs	3173	internal-id	-				
+19369f7181	RotationSolver/UI/RotationConfigWindow.cs	3177	internal-id	-	Rotation Solver Add action			
+2f65570498	RotationSolver/UI/RotationConfigWindow.cs	3182	translate	P1	Enter a search term to filter actions.		輸入搜尋字詞以篩選技能。	
+55b189ad10	RotationSolver/UI/RotationConfigWindow.cs	3217	preserve	-	{0} {1}			
+2f0880553f	RotationSolver/UI/RotationConfigWindow.cs	3240	preserve	-	{0} ({1})			
+225ad61ada	RotationSolver/UI/RotationConfigWindow.cs	3243	preserve	-	{0} ({1})			
+30c9c78bd3	RotationSolver/UI/RotationConfigWindow.cs	3256	translate	P1	No matching actions found.		找不到符合的技能。	
+340a1248b1	RotationSolver/UI/RotationConfigWindow.cs	3269	internal-id	-	Rotation Solver List Territories			
+5fc6d27fd5	RotationSolver/UI/RotationConfigWindow.cs	3316	internal-id	-				
+48b67e3c65	RotationSolver/UI/RotationConfigWindow.cs	3323	internal-id	-				
+a67f808887	RotationSolver/UI/RotationConfigWindow.cs	3369	internal-id	-				
+d412e81939	RotationSolver/UI/RotationConfigWindow.cs	3376	internal-id	-				
+5cf9e88c75	RotationSolver/UI/RotationConfigWindow.cs	3432	internal-id	-	Beneficial Positions			ImGui ID or popup key
+b8b21c987f	RotationSolver/UI/RotationConfigWindow.cs	3434	preserve	-	Delete			keyboard key name
+f6d9c658d8	RotationSolver/UI/RotationConfigWindow.cs	3485	translate	P2	Reset Action Configs			Debug tab
+80749e49e3	RotationSolver/UI/RotationConfigWindow.cs	3489	translate	P2	Reset Action Configs: {0}			Debug tab
+66fdd31410	RotationSolver/UI/RotationConfigWindow.cs	3490	translate	P2	Add Test Warning			Debug tab
+89987a309c	RotationSolver/UI/RotationConfigWindow.cs	3492	translate	P2	This is a test warning.			Debug tab
+9151485bd9	RotationSolver/UI/RotationConfigWindow.cs	3498	translate	P2	Loaded Rotation Info	Rotation=切換顯示的幣種#Addon:5769:0;Rotation=旋轉#Addon:14712:0		Debug tab
+43087ad1ce	RotationSolver/UI/RotationConfigWindow.cs	3499	translate	P2	Base Rotation Info	Base=基礎物品#Addon:3703:0;Base=基本酬勞#Addon:5443:0;Base=基礎#Addon:7022:0;Rotation=切換顯示的幣種#Addon:5769:0;Rotation=旋轉#Addon:14712:0		Debug tab
+b60a80b0c6	RotationSolver/UI/RotationConfigWindow.cs	3500	translate	P2	Player Status	Player=玩家#Addon:973:0		Debug tab
+b1d1774c21	RotationSolver/UI/RotationConfigWindow.cs	3501	translate	P2	Raise Info			Debug tab
+f098b63ed7	RotationSolver/UI/RotationConfigWindow.cs	3502	translate	P2	Duty Info	Duty=任務#Addon:2225:0;Duty=副本任務專用#Addon:3770:0;Duty=項目#Addon:15903:0;Duty=任務輔助#MainCommand:43:5;Duty=任務情報#MainCommandCategory:2:1		Debug tab
+fdf4c11b58	RotationSolver/UI/RotationConfigWindow.cs	3503	translate	P2	Party	Party=組隊#Addon:176:0;Party=小隊#Addon:310:0		Debug tab
+e2ba34e503	RotationSolver/UI/RotationConfigWindow.cs	3504	translate	P2	Target Data			Debug tab
+0d59953d04	RotationSolver/UI/RotationConfigWindow.cs	3505	translate	P2	Next Action			Debug tab
+7ac8ebcfcd	RotationSolver/UI/RotationConfigWindow.cs	3506	translate	P2	Last Action			Debug tab
+6ebf12328d	RotationSolver/UI/RotationConfigWindow.cs	3507	translate	P2	IPC Testing			Debug tab
+56013492a0	RotationSolver/UI/RotationConfigWindow.cs	3508	translate	P2	Effect			Debug tab
+59813d5b18	RotationSolver/UI/RotationConfigWindow.cs	3528	translate	P2	PlayerSyncedLevel: {0}			Debug tab
+30b4562a8a	RotationSolver/UI/RotationConfigWindow.cs	3529	translate	P2	PlayerUnsyncedLevel: {0}			Debug tab
+1faf834621	RotationSolver/UI/RotationConfigWindow.cs	3530	translate	P2	Merged Status: {0}			Debug tab
+b435608117	RotationSolver/UI/RotationConfigWindow.cs	3531	translate	P2	PlayerHasLockActions: {0}			Debug tab
+9813ec198c	RotationSolver/UI/RotationConfigWindow.cs	3532	translate	P2	Height: {0}			Debug tab
+115f3be12d	RotationSolver/UI/RotationConfigWindow.cs	3533	translate	P2	AutoFaceTargetOnActionSetting: {0}			Debug tab
+43a674efc4	RotationSolver/UI/RotationConfigWindow.cs	3534	translate	P2	MoveModeSetting: {0}			Debug tab
+86c104e637	RotationSolver/UI/RotationConfigWindow.cs	3536	translate	P2	InternalCondition:			Debug tab
+2045b5fcb8	RotationSolver/UI/RotationConfigWindow.cs	3539	preserve	-	    {0}			
+b17dfb546c	RotationSolver/UI/RotationConfigWindow.cs	3541	translate	P2	OnlineStatus: {0}			Debug tab
+e681bf370a	RotationSolver/UI/RotationConfigWindow.cs	3542	translate	P2	CanBeRaised: {0}			Debug tab
+514301d0a3	RotationSolver/UI/RotationConfigWindow.cs	3543	translate	P2	Current Hp: {0}			Debug tab
+8994e8daa8	RotationSolver/UI/RotationConfigWindow.cs	3544	translate	P2	Effective Hp: {0}			Debug tab
+b25ecf9284	RotationSolver/UI/RotationConfigWindow.cs	3545	translate	P2	Effective Hp Percent: {0}			Debug tab
+b0aae96d6a	RotationSolver/UI/RotationConfigWindow.cs	3546	translate	P2	IsDead: {0}			Debug tab
+d00fddb35f	RotationSolver/UI/RotationConfigWindow.cs	3547	translate	P2	DoomNeedHealing: {0}			Debug tab
+5a23c07421	RotationSolver/UI/RotationConfigWindow.cs	3548	translate	P2	Dead Time: {0}			Debug tab
+f2905adb19	RotationSolver/UI/RotationConfigWindow.cs	3549	translate	P2	Alive Time: {0}			Debug tab
+3207718b3c	RotationSolver/UI/RotationConfigWindow.cs	3550	translate	P2	Moving: {0}			Debug tab
+2bd2f6d662	RotationSolver/UI/RotationConfigWindow.cs	3551	translate	P2	Moving Time: {0}			Debug tab
+1b35562b75	RotationSolver/UI/RotationConfigWindow.cs	3552	translate	P2	Stop Moving: {0}			Debug tab
+9afc850918	RotationSolver/UI/RotationConfigWindow.cs	3553	translate	P2	CountDownTime: {0}			Debug tab
+9fec8f4673	RotationSolver/UI/RotationConfigWindow.cs	3554	translate	P2	Combo Time: {0}	Combo=連擊#Addon:1041:0		Debug tab
+7062125484	RotationSolver/UI/RotationConfigWindow.cs	3555	translate	P2	TargetingType: {0}			Debug tab
+fb611e2036	RotationSolver/UI/RotationConfigWindow.cs	3557	translate	P2	IsHostileCastingToTank: {0}			Debug tab
+9c30936818	RotationSolver/UI/RotationConfigWindow.cs	3558	translate	P2	AttackedTargets: {0}			Debug tab
+238f409d7f	RotationSolver/UI/RotationConfigWindow.cs	3563	translate	P2	Unknown ID	ID=編號#Addon:1897:0		Debug tab
+d673cab908	RotationSolver/UI/RotationConfigWindow.cs	3581	translate	P2	Casting Vfx:	Casting=發動中#Addon:1050:0;Casting=詠唱#Addon:16482:0		Debug tab
+b0f2ba4d75	RotationSolver/UI/RotationConfigWindow.cs	3585	parser	-	vfx/lockon/eff/			
+631e99a9c6	RotationSolver/UI/RotationConfigWindow.cs	3592	translate	P2	Path: {0}			Debug tab
+6e3bd8b382	RotationSolver/UI/RotationConfigWindow.cs	3599	translate	P2	Party Members:	Party Members=小隊隊員#Addon:960:0;Party Members=小隊#Addon:3992:0;Party Members=隊員介紹#Addon:14946:0;Party Members=允許小隊成員入場#Addon:15345:0		Debug tab
+130d1173da	RotationSolver/UI/RotationConfigWindow.cs	3602	preserve	-	- {0}			
+84921a5b4c	RotationSolver/UI/RotationConfigWindow.cs	3607	translate	P2	Party Members: None	Party Members=小隊隊員#Addon:960:0;Party Members=小隊#Addon:3992:0;Party Members=隊員介紹#Addon:14946:0;Party Members=允許小隊成員入場#Addon:15345:0		Debug tab
+9a608ddae2	RotationSolver/UI/RotationConfigWindow.cs	3618	translate	P2	Tank Party Members:	Tank=防護職業#Addon:1082:0;Tank=防護系#Addon:10669:0;Party Members=小隊隊員#Addon:960:0;Party Members=小隊#Addon:3992:0;Party Members=隊員介紹#Addon:14946:0;Party Members=允許小隊成員入場#Addon:15345:0		Debug tab
+0adc6c3682	RotationSolver/UI/RotationConfigWindow.cs	3621	preserve	-	- {0}			
+efd206b8cd	RotationSolver/UI/RotationConfigWindow.cs	3626	translate	P2	Tank Party Members: None	Tank=防護職業#Addon:1082:0;Tank=防護系#Addon:10669:0;Party Members=小隊隊員#Addon:960:0;Party Members=小隊#Addon:3992:0;Party Members=隊員介紹#Addon:14946:0;Party Members=允許小隊成員入場#Addon:15345:0		Debug tab
+24909d97d1	RotationSolver/UI/RotationConfigWindow.cs	3633	translate	P2	Dispel Target:	Dispel=解除#Addon:3725:0;Dispel=解除投影#Addon:11450:0		Debug tab
+8cf0b1374a	RotationSolver/UI/RotationConfigWindow.cs	3634	preserve	-	- {0}			
+3d6501166c	RotationSolver/UI/RotationConfigWindow.cs	3638	translate	P2	Dispel Target: None	Dispel=解除#Addon:3725:0;Dispel=解除投影#Addon:11450:0		Debug tab
+5ea34ff479	RotationSolver/UI/RotationConfigWindow.cs	3641	translate	P2	DPSTaken: {0}			Debug tab
+26620954d5	RotationSolver/UI/RotationConfigWindow.cs	3642	translate	P2	CurrentRotation: {0}			Debug tab
+1891d731e2	RotationSolver/UI/RotationConfigWindow.cs	3643	translate	P2	Job: {0}	Job=特職技能#Addon:684:0;Job=特職#Addon:804:0		Debug tab
+b038be10a9	RotationSolver/UI/RotationConfigWindow.cs	3644	translate	P2	JobRange: {0}			Debug tab
+aacc3fbc1e	RotationSolver/UI/RotationConfigWindow.cs	3645	translate	P2	Job Role: {0}	Job=特職技能#Addon:684:0;Job=特職#Addon:804:0;Role=職能#Addon:2206:0;Role=職能特性#Addon:3288:0;Role=額外技能#Addon:5536:0;Role=職能技能#Addon:8575:0		Debug tab
+54abd32afb	RotationSolver/UI/RotationConfigWindow.cs	3646	translate	P2	Have pet: {0}			Debug tab
+203fda55de	RotationSolver/UI/RotationConfigWindow.cs	3647	translate	P2	Hostile Near Count: {0}			Debug tab
+71c11b5fdd	RotationSolver/UI/RotationConfigWindow.cs	3648	translate	P2	Hostile Near Count Max Range: {0}			Debug tab
+15f319a812	RotationSolver/UI/RotationConfigWindow.cs	3649	translate	P2	Have Companion: {0}	Companion=搭檔#Addon:3511:0		Debug tab
+069ac1c8cc	RotationSolver/UI/RotationConfigWindow.cs	3650	translate	P2	MP: {0}			Debug tab
+fcc65cbfab	RotationSolver/UI/RotationConfigWindow.cs	3651	translate	P2	Count Down: {0}			Debug tab
+7d0aba8c95	RotationSolver/UI/RotationConfigWindow.cs	3654	translate	P2	Statuses:			Debug tab
+80460c8fc4	RotationSolver/UI/RotationConfigWindow.cs	3657	translate	P2	You			Debug tab
+593db75d30	RotationSolver/UI/RotationConfigWindow.cs	3657	translate	P2	None			Debug tab
+d00128fd1b	RotationSolver/UI/RotationConfigWindow.cs	3657	translate	P2	Others	Others=NPC#Addon:2945:0;Others=其他#Addon:3146:0;Others=他人#Addon:7691:0;Others=其他玩家#Addon:12369:0		Debug tab
+70560d2dc5	RotationSolver/UI/RotationConfigWindow.cs	3659	translate	P2	N/A			Debug tab
+221a028882	RotationSolver/UI/RotationConfigWindow.cs	3660	translate	P2	{0}: {1} From: {2} Stacks: {3}			Debug tab
+ae9b4d5af3	RotationSolver/UI/RotationConfigWindow.cs	3666	translate	P2	Can Raise: {0}			Debug tab
+1019cf6b45	RotationSolver/UI/RotationConfigWindow.cs	3667	translate	P2	Death Target: {0}			Debug tab
+864d22b821	RotationSolver/UI/RotationConfigWindow.cs	3677	translate	P2	Dead Party Members:	Party Members=小隊隊員#Addon:960:0;Party Members=小隊#Addon:3992:0;Party Members=隊員介紹#Addon:14946:0;Party Members=允許小隊成員入場#Addon:15345:0		Debug tab
+e86196bec0	RotationSolver/UI/RotationConfigWindow.cs	3680	preserve	-	- {0}			
+069611fde8	RotationSolver/UI/RotationConfigWindow.cs	3685	translate	P2	Dead Party Members: None	Party Members=小隊隊員#Addon:960:0;Party Members=小隊#Addon:3992:0;Party Members=隊員介紹#Addon:14946:0;Party Members=允許小隊成員入場#Addon:15345:0		Debug tab
+af9834d06f	RotationSolver/UI/RotationConfigWindow.cs	3696	translate	P2	Dead Alliance Members:	Alliance Members=團隊隊員#Addon:2051:0;Alliance Members=團隊#Addon:7596:0		Debug tab
+8f0b3984d2	RotationSolver/UI/RotationConfigWindow.cs	3699	preserve	-	- {0}			
+08b11569a1	RotationSolver/UI/RotationConfigWindow.cs	3704	translate	P2	Dead Alliance Members: None	Alliance Members=團隊隊員#Addon:2051:0;Alliance Members=團隊#Addon:7596:0		Debug tab
+a2783180a6	RotationSolver/UI/RotationConfigWindow.cs	3711	translate	P2	DC State: {0}			Debug tab
+172d61c682	RotationSolver/UI/RotationConfigWindow.cs	3712	translate	P2	Your combat state: {0}			Debug tab
+e66105c161	RotationSolver/UI/RotationConfigWindow.cs	3713	translate	P2	Combat Time: {0}			Debug tab
+873ec4d038	RotationSolver/UI/RotationConfigWindow.cs	3714	translate	P2	TerritoryID: {0}			Debug tab
+6502346fe8	RotationSolver/UI/RotationConfigWindow.cs	3715	translate	P2	TerritoryType: {0}			Debug tab
+b964224105	RotationSolver/UI/RotationConfigWindow.cs	3716	translate	P2	Is in Alliance Raid: {0}	Alliance=團隊#Addon:648:0		Debug tab
+3423223f58	RotationSolver/UI/RotationConfigWindow.cs	3718	translate	P2	IsPvP: {0}			Debug tab
+85c4b7dad7	RotationSolver/UI/RotationConfigWindow.cs	3719	translate	P2	IsInFate: {0}			Debug tab
+d8abf1d12f	RotationSolver/UI/RotationConfigWindow.cs	3722	translate	P2	Fate ID: {0}	ID=編號#Addon:1897:0		Debug tab
+c40126119e	RotationSolver/UI/RotationConfigWindow.cs	3725	translate	P2	IsInBozjanFieldOp: {0}			Debug tab
+70c7cf728b	RotationSolver/UI/RotationConfigWindow.cs	3726	translate	P2	IsInBozjanFieldOpCE: {0}			Debug tab
+1e71b63235	RotationSolver/UI/RotationConfigWindow.cs	3727	translate	P2	IsInDelubrumNormal: {0}			Debug tab
+e56df3acfc	RotationSolver/UI/RotationConfigWindow.cs	3728	translate	P2	IsInDelubrumSavage: {0}			Debug tab
+6f24b00985	RotationSolver/UI/RotationConfigWindow.cs	3729	translate	P2	IsInBozja: {0}			Debug tab
+c064791fba	RotationSolver/UI/RotationConfigWindow.cs	3731	translate	P2	In Occult Crescent: {0}	Occult Crescent=蜃景幻界新月島#ContentType:38:0		Debug tab
+12712ee8dd	RotationSolver/UI/RotationConfigWindow.cs	3732	translate	P2	Is In ForkedTower: {0}			Debug tab
+90895a7ebc	RotationSolver/UI/RotationConfigWindow.cs	3733	translate	P2	FreelancerLevel: {0}			Debug tab
+ed9fc0f648	RotationSolver/UI/RotationConfigWindow.cs	3734	translate	P2	KnightLevel: {0}			Debug tab
+9116556098	RotationSolver/UI/RotationConfigWindow.cs	3735	translate	P2	MonkLevel: {0}			Debug tab
+d85b83c6fe	RotationSolver/UI/RotationConfigWindow.cs	3736	translate	P2	BardLevel: {0}			Debug tab
+d7dee27b0c	RotationSolver/UI/RotationConfigWindow.cs	3737	translate	P2	ChemistLevel: {0}			Debug tab
+989d0223bb	RotationSolver/UI/RotationConfigWindow.cs	3738	translate	P2	TimeMageLevel: {0}			Debug tab
+b7d569abac	RotationSolver/UI/RotationConfigWindow.cs	3739	translate	P2	CannoneerLevel: {0}			Debug tab
+9f84f8e6c1	RotationSolver/UI/RotationConfigWindow.cs	3740	translate	P2	OracleLevel: {0}			Debug tab
+a2191c9137	RotationSolver/UI/RotationConfigWindow.cs	3741	translate	P2	BerserkerLevel: {0}			Debug tab
+dcf9d46904	RotationSolver/UI/RotationConfigWindow.cs	3742	translate	P2	RangerLevel: {0}			Debug tab
+78d9e9403f	RotationSolver/UI/RotationConfigWindow.cs	3743	translate	P2	ThiefLevel: {0}			Debug tab
+32d4e7e873	RotationSolver/UI/RotationConfigWindow.cs	3744	translate	P2	SamuraiLevel: {0}			Debug tab
+3eb10f9a3a	RotationSolver/UI/RotationConfigWindow.cs	3745	translate	P2	GeomancerLevel: {0}			Debug tab
+1f48aa8e47	RotationSolver/UI/RotationConfigWindow.cs	3747	translate	P2	InVariantDungeon: {0}			Debug tab
+8afb6ef968	RotationSolver/UI/RotationConfigWindow.cs	3748	translate	P2	AloaloIsland: {0}			Debug tab
+a6daabf24e	RotationSolver/UI/RotationConfigWindow.cs	3749	translate	P2	MountRokkon: {0}			Debug tab
+7c39cd1c03	RotationSolver/UI/RotationConfigWindow.cs	3750	translate	P2	SildihnSubterrane: {0}			Debug tab
+54c505f99c	RotationSolver/UI/RotationConfigWindow.cs	3752	translate	P2	IsCastingMultiHit: {0}			Debug tab
+72c9fd8ff1	RotationSolver/UI/RotationConfigWindow.cs	3753	translate	P2	IsCastingTankVfx: {0}			Debug tab
+c11fd19ac5	RotationSolver/UI/RotationConfigWindow.cs	3754	translate	P2	IsCastingAreaVfx: {0}			Debug tab
+61db0ad026	RotationSolver/UI/RotationConfigWindow.cs	3755	translate	P2	AreHostilesCastingKnockback: {0}			Debug tab
+0150132c7c	RotationSolver/UI/RotationConfigWindow.cs	3756	translate	P2	IsHostileCastingAOE: {0}			Debug tab
+003ee846a7	RotationSolver/UI/RotationConfigWindow.cs	3757	translate	P2	IsHostileCastingToTank: {0}			Debug tab
+0f1d56159c	RotationSolver/UI/RotationConfigWindow.cs	3758	translate	P2	IsHostileCastingStop: {0}			Debug tab
+d6164ad9a0	RotationSolver/UI/RotationConfigWindow.cs	3763	translate	P2	Number of Party Members: {0}	Party Members=小隊隊員#Addon:960:0;Party Members=小隊#Addon:3992:0;Party Members=隊員介紹#Addon:14946:0;Party Members=允許小隊成員入場#Addon:15345:0		Debug tab
+16474f50e1	RotationSolver/UI/RotationConfigWindow.cs	3764	translate	P2	Number of Alliance Members: {0}	Alliance Members=團隊隊員#Addon:2051:0;Alliance Members=團隊#Addon:7596:0		Debug tab
+27ebdd5fde	RotationSolver/UI/RotationConfigWindow.cs	3765	translate	P2	Average Party HP Percent: {0}	Party=組隊#Addon:176:0;Party=小隊#Addon:310:0		Debug tab
+1f2c03f018	RotationSolver/UI/RotationConfigWindow.cs	3766	translate	P2	Average Lowest Party HP Percent: {0}	Party=組隊#Addon:176:0;Party=小隊#Addon:310:0		Debug tab
+204d46e51f	RotationSolver/UI/RotationConfigWindow.cs	3772	translate	P2	Number of Party Members with Doomed To Heal status: {0}	Party Members=小隊隊員#Addon:960:0;Party Members=小隊#Addon:3992:0;Party Members=隊員介紹#Addon:14946:0;Party Members=允許小隊成員入場#Addon:15345:0		Debug tab
+1faa07b0b9	RotationSolver/UI/RotationConfigWindow.cs	3781	translate	P2	AST Card Targets (Preview):	Card=幻卡名稱#Addon:9512:0;Targets=目標#Addon:7658:0		Debug tab
+cb3a6b7574	RotationSolver/UI/RotationConfigWindow.cs	3782	translate	P2	- The Spear: {0}	the Spear=戰爭神之槍#Action:4403:0;the Spear=冰天座的奧秘#EObjName:2005964:0		Debug tab
+45389e5987	RotationSolver/UI/RotationConfigWindow.cs	3782	translate	P2	None			Debug tab
+4de3188a67	RotationSolver/UI/RotationConfigWindow.cs	3783	translate	P2	- The Balance: {0}	the Balance=太陽神之衡#Action:4401:0;the Balance=炎天座的奧秘#EObjName:2005959:0		Debug tab
+8cf1624e09	RotationSolver/UI/RotationConfigWindow.cs	3783	translate	P2	None			Debug tab
+1ebee3a8d0	RotationSolver/UI/RotationConfigWindow.cs	3794	translate	P2	Name: {0}, In Combat: {1}			Debug tab
+5054c89755	RotationSolver/UI/RotationConfigWindow.cs	3797	translate	P2	, Time Alive: {0}			Debug tab
+5d4b1b3c26	RotationSolver/UI/RotationConfigWindow.cs	3802	translate	P2	, Time Dead: {0}			Debug tab
+935511a57e	RotationSolver/UI/RotationConfigWindow.cs	3808	translate	P2	Limit Break: {0}	Limit Break=極限爆發#Addon:1190:0		Debug tab
+c59d48bd2a	RotationSolver/UI/RotationConfigWindow.cs	3810	translate	P2	Object Data			Debug tab
+11ee82532f	RotationSolver/UI/RotationConfigWindow.cs	3811	translate	P2	NumberOfPartyMembersInRangeOf 5m: {0}	5m=5分鐘#Addon:8291:0		Debug tab
+ee07a5fe60	RotationSolver/UI/RotationConfigWindow.cs	3812	translate	P2	AllTargets Count: {0}			Debug tab
+e76834d0c8	RotationSolver/UI/RotationConfigWindow.cs	3813	translate	P2	AllHostileTargets Count: {0}			Debug tab
+ea4073a340	RotationSolver/UI/RotationConfigWindow.cs	3819	translate	P2	Party Composition:	Party=組隊#Addon:176:0;Party=小隊#Addon:310:0		Debug tab
+96d1148905	RotationSolver/UI/RotationConfigWindow.cs	3823	translate	P2	No party members.	Party Members=小隊隊員#Addon:960:0;Party Members=小隊#Addon:3992:0;Party Members=隊員介紹#Addon:14946:0;Party Members=允許小隊成員入場#Addon:15345:0		Debug tab
+38e5ddb6e6	RotationSolver/UI/RotationConfigWindow.cs	3831	translate	P2	Job #{0}	Job=特職技能#Addon:684:0;Job=特職#Addon:804:0		Debug tab
+5346cef700	RotationSolver/UI/RotationConfigWindow.cs	3832	preserve	-	{0}: {1}			
+be2cd088fc	RotationSolver/UI/RotationConfigWindow.cs	3837	translate	P2	Current Mitigation Percent: {0:F1}%			Debug tab
+1a8dafffd8	RotationSolver/UI/RotationConfigWindow.cs	3838	translate	P2	Current Mitigation Percent RAW: {0}			Debug tab
+c7a8e3a0bb	RotationSolver/UI/RotationConfigWindow.cs	3840	translate	P2	Is Magical Damage Incoming: {0}	Magical=魔法#Addon:13101:0;Damage=傷害#Addon:267:0;Damage=傷害值#Addon:510:0		Debug tab
+ce64c411e8	RotationSolver/UI/RotationConfigWindow.cs	3850	translate	P2	Height: {0}			Debug tab
+55a0307723	RotationSolver/UI/RotationConfigWindow.cs	3851	translate	P2	Kind: {0}			Debug tab
+967842249a	RotationSolver/UI/RotationConfigWindow.cs	3852	translate	P2	SubKind: {0}			Debug tab
+5f11719511	RotationSolver/UI/RotationConfigWindow.cs	3857	translate	P2	Owner: {0}			Debug tab
+fba9f58cf6	RotationSolver/UI/RotationConfigWindow.cs	3862	translate	P2	Is Status Capped: {0}			Debug tab
+b3faaf3bae	RotationSolver/UI/RotationConfigWindow.cs	3863	translate	P2	CanSee: {0}			Debug tab
+ae73f8d651	RotationSolver/UI/RotationConfigWindow.cs	3864	translate	P2	CanBeRaised: {0}			Debug tab
+d8335d08a1	RotationSolver/UI/RotationConfigWindow.cs	3865	translate	P2	HP: {0} / {1}			Debug tab
+4ee5c58a16	RotationSolver/UI/RotationConfigWindow.cs	3866	translate	P2	HealthRatio: {0}			Debug tab
+3f93b104b6	RotationSolver/UI/RotationConfigWindow.cs	3868	translate	P2	NamePlate Icon ID: {0}	nameplate=名牌#glossary;ID=編號#Addon:1897:0		Debug tab
+5d22316ff6	RotationSolver/UI/RotationConfigWindow.cs	3869	translate	P2	Event Type: {0}	Event=劇情#Addon:665:0		Debug tab
+6e95b55fc1	RotationSolver/UI/RotationConfigWindow.cs	3870	translate	P2	TargetCharaCondition: {0}			Debug tab
+14be0bad72	RotationSolver/UI/RotationConfigWindow.cs	3872	translate	P2	Name Id: {0}			Debug tab
+a2569ecc18	RotationSolver/UI/RotationConfigWindow.cs	3873	translate	P2	Data Id: {0}			Debug tab
+d58008b98f	RotationSolver/UI/RotationConfigWindow.cs	3875	translate	P2	Is Attackable: {0}			Debug tab
+2e4f0f7172	RotationSolver/UI/RotationConfigWindow.cs	3876	translate	P2	Is Others Players Mob: {0}	Others=NPC#Addon:2945:0;Others=其他#Addon:3146:0;Others=他人#Addon:7691:0;Others=其他玩家#Addon:12369:0;mob=魔物#glossary		Debug tab
+1f0b910a90	RotationSolver/UI/RotationConfigWindow.cs	3877	translate	P2	Is Alliance: {0}	Alliance=團隊#Addon:648:0		Debug tab
+bd9c6998b3	RotationSolver/UI/RotationConfigWindow.cs	3878	translate	P2	Is Enemy Action Check: {0}	Enemy=敵人#Addon:972:0;Enemy=敵方#Addon:13120:0		Debug tab
+d7faf91923	RotationSolver/UI/RotationConfigWindow.cs	3879	translate	P2	IsSpecialExecptionImmune: {0}			Debug tab
+f4389a0638	RotationSolver/UI/RotationConfigWindow.cs	3880	translate	P2	IsSpecialImmune: {0}			Debug tab
+8ddd7c8b27	RotationSolver/UI/RotationConfigWindow.cs	3881	translate	P2	IsTopPriorityNamedHostile: {0}			Debug tab
+714cd2641f	RotationSolver/UI/RotationConfigWindow.cs	3882	translate	P2	IsTopPriorityHostile: {0}			Debug tab
+795b4bcbe0	RotationSolver/UI/RotationConfigWindow.cs	3884	translate	P2	FateID: {0}			Debug tab
+ba2b548da7	RotationSolver/UI/RotationConfigWindow.cs	3885	translate	P2	EventType: {0}			Debug tab
+5248f841e0	RotationSolver/UI/RotationConfigWindow.cs	3886	translate	P2	IsBozjanCEFateMob: {0}			Debug tab
+994efc6df9	RotationSolver/UI/RotationConfigWindow.cs	3888	translate	P2	IsOccultCEMob: {0}			Debug tab
+4a4819e8d6	RotationSolver/UI/RotationConfigWindow.cs	3889	translate	P2	IsOccultFateMob: {0}			Debug tab
+eb0e825220	RotationSolver/UI/RotationConfigWindow.cs	3890	translate	P2	IsOCUndeadTarget: {0}			Debug tab
+13dcb709c2	RotationSolver/UI/RotationConfigWindow.cs	3891	translate	P2	IsOCSlowgaImmuneTarget: {0}			Debug tab
+a99d7b6631	RotationSolver/UI/RotationConfigWindow.cs	3892	translate	P2	IsOCDoomImmuneTarget: {0}			Debug tab
+d5e46f50f8	RotationSolver/UI/RotationConfigWindow.cs	3893	translate	P2	IsOCStunImmuneTarget: {0}			Debug tab
+6d135c970d	RotationSolver/UI/RotationConfigWindow.cs	3894	translate	P2	IsOCFreezeImmuneTarget: {0}			Debug tab
+e521527e74	RotationSolver/UI/RotationConfigWindow.cs	3895	translate	P2	IsOCBlindImmuneTarget: {0}			Debug tab
+2e6602a8ab	RotationSolver/UI/RotationConfigWindow.cs	3896	translate	P2	IsOCParalysisImmuneTarget: {0}			Debug tab
+83b63313b1	RotationSolver/UI/RotationConfigWindow.cs	3898	translate	P2	Is Current Focus Target: {0}	Focus Target=焦點目標#Addon:633:0		Debug tab
+2c62ee40de	RotationSolver/UI/RotationConfigWindow.cs	3899	translate	P2	TTK: {0}			Debug tab
+8a67316180	RotationSolver/UI/RotationConfigWindow.cs	3900	translate	P2	Is Boss TTK: {0}	boss=頭目#glossary		Debug tab
+1a6e262742	RotationSolver/UI/RotationConfigWindow.cs	3901	translate	P2	Is Boss Icon: {0}	boss=頭目#glossary		Debug tab
+fa0fc12e11	RotationSolver/UI/RotationConfigWindow.cs	3902	translate	P2	Rank: {0}			Debug tab
+b888fcf118	RotationSolver/UI/RotationConfigWindow.cs	3903	translate	P2	Has Positional: {0}	positional=身位#glossary		Debug tab
+48397a8e2f	RotationSolver/UI/RotationConfigWindow.cs	3904	translate	P2	IsNpcPartyMember: {0}			Debug tab
+f10c0aa761	RotationSolver/UI/RotationConfigWindow.cs	3905	translate	P2	IsPlayerCharacterChocobo: {0}			Debug tab
+11c9c5fa9c	RotationSolver/UI/RotationConfigWindow.cs	3906	translate	P2	IsFriendlyBattleNPC: {0}			Debug tab
+a0e45d0729	RotationSolver/UI/RotationConfigWindow.cs	3907	translate	P2	Is Dying: {0}			Debug tab
+beb613a7b4	RotationSolver/UI/RotationConfigWindow.cs	3908	translate	P2	Is Alive: {0}			Debug tab
+25bfce88e9	RotationSolver/UI/RotationConfigWindow.cs	3909	translate	P2	Is Party: {0}	Party=組隊#Addon:176:0;Party=小隊#Addon:310:0		Debug tab
+b6c2b9e84a	RotationSolver/UI/RotationConfigWindow.cs	3910	translate	P2	Is Healer: {0}	Healer=治療職業#Addon:1083:0;Healer=治療#Addon:4913:0		Debug tab
+edb73f6774	RotationSolver/UI/RotationConfigWindow.cs	3911	translate	P2	Is DPS: {0}	DPS=單位傷害#Addon:511:0;DPS=進攻職業#Addon:2786:0;DPS=物攻系#Addon:10670:0		Debug tab
+7ee9c45916	RotationSolver/UI/RotationConfigWindow.cs	3912	translate	P2	Is Tank: {0}	Tank=防護職業#Addon:1082:0;Tank=防護系#Addon:10669:0		Debug tab
+b501ebbc13	RotationSolver/UI/RotationConfigWindow.cs	3913	translate	P2	Is Alliance: {0}	Alliance=團隊#Addon:648:0		Debug tab
+e7d417569a	RotationSolver/UI/RotationConfigWindow.cs	3914	translate	P2	Distance To Player: {0}	Distance=距離#Addon:6691:0;Player=玩家#Addon:973:0		Debug tab
+f0cceb3877	RotationSolver/UI/RotationConfigWindow.cs	3915	translate	P2	CanProvoke: {0}			Debug tab
+dd15c84edd	RotationSolver/UI/RotationConfigWindow.cs	3916	translate	P2	StatusFlags: {0}			Debug tab
+16477fd839	RotationSolver/UI/RotationConfigWindow.cs	3917	translate	P2	InView: {0}			Debug tab
+19079946c6	RotationSolver/UI/RotationConfigWindow.cs	3918	translate	P2	Enemy Positional: {0}	Enemy=敵人#Addon:972:0;Enemy=敵方#Addon:13120:0;positional=身位#glossary		Debug tab
+f159e4b0ff	RotationSolver/UI/RotationConfigWindow.cs	3919	translate	P2	NameplateKind: {0}			Debug tab
+3bc39e3bb9	RotationSolver/UI/RotationConfigWindow.cs	3920	translate	P2	BattleNPCSubKind: {0}			Debug tab
+618098def6	RotationSolver/UI/RotationConfigWindow.cs	3921	translate	P2	Is Top Priority Hostile: {0}			Debug tab
+884b531e25	RotationSolver/UI/RotationConfigWindow.cs	3922	translate	P2	Targetable: {0}			Debug tab
+11eac3c353	RotationSolver/UI/RotationConfigWindow.cs	3924	translate	P2	Statuses:			Debug tab
+3a0ded6987	RotationSolver/UI/RotationConfigWindow.cs	3927	translate	P2	You			Debug tab
+5891bf440f	RotationSolver/UI/RotationConfigWindow.cs	3927	translate	P2	None			Debug tab
+5a1bf23154	RotationSolver/UI/RotationConfigWindow.cs	3927	translate	P2	Others	Others=NPC#Addon:2945:0;Others=其他#Addon:3146:0;Others=他人#Addon:7691:0;Others=其他玩家#Addon:12369:0		Debug tab
+6c46688f49	RotationSolver/UI/RotationConfigWindow.cs	3928	translate	P2	{0}: {1} From: {2}			Debug tab
+e94e131593	RotationSolver/UI/RotationConfigWindow.cs	3938	translate	P2	null			Debug tab
+ae30183daa	RotationSolver/UI/RotationConfigWindow.cs	3939	translate	P2	GCD Total: {0}	GCD=GCD#glossary		Debug tab
+f2cd6d277d	RotationSolver/UI/RotationConfigWindow.cs	3940	translate	P2	GCD Remain: {0}	GCD=GCD#glossary		Debug tab
+850222cea4	RotationSolver/UI/RotationConfigWindow.cs	3941	translate	P2	GCD Elapsed: {0}	GCD=GCD#glossary		Debug tab
+537dc8bd8a	RotationSolver/UI/RotationConfigWindow.cs	3942	translate	P2	Calculated Action Ahead: {0}			Debug tab
+af931010b4	RotationSolver/UI/RotationConfigWindow.cs	3943	translate	P2	Animation Lock Delay: {0}	animation lock=動作僵直#glossary		Debug tab
+7ae24efa99	RotationSolver/UI/RotationConfigWindow.cs	3952	translate	P2	IsLastActionAbility: {0}			Debug tab
+d924906264	RotationSolver/UI/RotationConfigWindow.cs	3953	translate	P2	IsLastActionGCD: {0}			Debug tab
+b355ba6bc1	RotationSolver/UI/RotationConfigWindow.cs	3956	translate	P2	Sent data			Debug tab
+6d0fcaa551	RotationSolver/UI/RotationConfigWindow.cs	3961	internal-id	-				
+9282a92d93	RotationSolver/UI/RotationConfigWindow.cs	3963	translate	P2	Test Function			Debug tab
+841c69fd22	RotationSolver/UI/RotationConfigWindow.cs	3969	translate	P2	Test ChangeOperatingMode to Manual IPC			Debug tab
+c7b3e77371	RotationSolver/UI/RotationConfigWindow.cs	3975	translate	P2	Test ChangeOperatingMode to Off IPC			Debug tab
+4cdfff5027	RotationSolver/UI/RotationConfigWindow.cs	3981	translate	P2	Test TriggerSpecialState DefenseArea IPC			Debug tab
+c19eae7fcc	RotationSolver/UI/RotationConfigWindow.cs	3987	translate	P2	Test TriggerSpecialState AntiKnockback IPC			Debug tab
+292a5e5990	RotationSolver/UI/RotationConfigWindow.cs	3993	translate	P2	Test Setting IPC (Changing engage setting to All Target)			Debug tab
+202983e07d	RotationSolver/UI/RotationConfigWindow.cs	3996	preserve	-	HostileType AllTargetsCanAttack			
+4e920431c0	RotationSolver/UI/RotationConfigWindow.cs	3999	translate	P2	Test OtherCommand DoAction IPC (Magick Barrier on RDM)	Magick Barrier=抗死#Action:25857:0		Debug tab
+2375258aed	RotationSolver/UI/RotationConfigWindow.cs	4002	preserve	-	Magick Barrier-5			
+4d7b2488b1	RotationSolver/UI/RotationConfigWindow.cs	4005	translate	P2	Test ToggleAction IPC (Magick Barrier on RDM)	Magick Barrier=抗死#Action:25857:0		Debug tab
+68bdcb05a4	RotationSolver/UI/RotationConfigWindow.cs	4008	preserve	-	Magick Barrier			
+744332869c	RotationSolver/UI/RotationConfigWindow.cs	4011	translate	P2	Test ActionCommand IPC (Magick Barrier on RDM)	Magick Barrier=抗死#Action:25857:0		Debug tab
+9d57c4084d	RotationSolver/UI/RotationConfigWindow.cs	4014	preserve	-	Magick Barrier			
+9f939a0f39	RotationSolver/UI/RotationConfigWindow.cs	4016	translate	P2	Test AutodutyChangeOperatingMode IPC (AutoDuty, HighHPPercent)			Debug tab
+c3ea2de966	RotationSolver/UI/RotationConfigWindow.cs	4021	translate	P2	Test Henchman IPC support			Debug tab
+4bf25fb2fb	RotationSolver/UI/RotationConfigWindow.cs	4030	preserve	-	{0}: {1}			
 49db66410f	RotationSolver/UI/RotationConfigWindowTab.cs	31	translate	P1	Useful information and macro list.	macro=巨集#glossary	實用資訊與巨集清單。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:521,539 (GetDescription)
 7ccaf12b1a	RotationSolver/UI/RotationConfigWindowTab.cs	34	translate	P1	Rotation specific configs.	!Rotation=切換顯示的幣種#Addon:5769:0;!Rotation=旋轉#Addon:14712:0	技能循環專用設定。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:521,539 (GetDescription)
 bf346a76fd	RotationSolver/UI/RotationConfigWindowTab.cs	37	translate	P1	Configure Duty Rotation.	Duty=任務#Addon:2225:0;Duty=副本任務專用#Addon:3770:0;Duty=項目#Addon:15903:0;Duty=任務輔助#MainCommand:43:5;Duty=任務情報#MainCommandCategory:2:1;!Rotation=切換顯示的幣種#Addon:5769:0;!Rotation=旋轉#Addon:14712:0	設定任務技能循環。	wrapped at use: RotationSolver/UI/RotationConfigWindow.cs:521,539 (GetDescription)
@@ -3592,19 +3602,18 @@ d3c31e4ef9	RotationSolver/UI/WelcomeWindow.cs	109	preserve	-	7.2.1.46
 8631bed8c5	RotationSolver/UI/WelcomeWindow.cs	159	preserve	-	https://github.com/{0}/{1}			
 34e98bcc3c	RotationSolver/UI/WelcomeWindow.cs	174	translate	P1	No changelog available.		沒有可用的更新日誌。	
 35bc040b07	RotationSolver/UI/WelcomeWindow.cs	181	parser	-	Merge pull request			
-5839d487a7	RotationSolver/UI/WelcomeWindow.cs	203	translate	P1	You've missed {0} changes from {1} contributer{2}!			
-b56e5c806a	RotationSolver/UI/WelcomeWindow.cs	203	preserve	-	s			
-4379a1346b	RotationSolver/UI/WelcomeWindow.cs	203	preserve	-				
-955b7b0598	RotationSolver/UI/WelcomeWindow.cs	208	preserve	-	[{0:yyyy-MM-dd}]			
-3e1a9bfb88	RotationSolver/UI/WelcomeWindow.cs	211	preserve	-	- {0}			
-067ba17512	RotationSolver/UI/WelcomeWindow.cs	213	translate	P1	By: @{0}		作者：@{0}	
-b5729a9a93	RotationSolver/UI/WelcomeWindow.cs	218	translate	P1	Contributors:		貢獻者：	
-5716061b01	RotationSolver/UI/WelcomeWindow.cs	223	preserve	-	https://github.com/{0}			
-d610e36c4b	RotationSolver/UI/WelcomeWindow.cs	240	translate	P1	Fun stats for nerds		給技術宅的趣味統計	
-cc70a376d7	RotationSolver/UI/WelcomeWindow.cs	242	translate	P1	Total commits: {0}		提交總數：{0}	
-b60caf70c9	RotationSolver/UI/WelcomeWindow.cs	243	translate	P1	Total files changed: {0}		變更檔案總數：{0}	
-51ed9cde00	RotationSolver/UI/WelcomeWindow.cs	244	translate	P1	Total additions: {0}		新增行數總計：{0}	
-8e521041a1	RotationSolver/UI/WelcomeWindow.cs	245	translate	P1	Total deletions: {0}		刪除行數總計：{0}	
+b9b52e48ab	RotationSolver/UI/WelcomeWindow.cs	204	translate	P1	You've missed {0} changes from {1} contributers!		你錯過了 {1} 位貢獻者的 {0} 項變更！	
+eeb6d6d599	RotationSolver/UI/WelcomeWindow.cs	205	translate	P1	You've missed {0} changes from {1} contributer!		你錯過了 {1} 位貢獻者的 {0} 項變更！	
+955b7b0598	RotationSolver/UI/WelcomeWindow.cs	210	preserve	-	[{0:yyyy-MM-dd}]			
+3e1a9bfb88	RotationSolver/UI/WelcomeWindow.cs	213	preserve	-	- {0}			
+067ba17512	RotationSolver/UI/WelcomeWindow.cs	215	translate	P1	By: @{0}		作者：@{0}	
+b5729a9a93	RotationSolver/UI/WelcomeWindow.cs	220	translate	P1	Contributors:		貢獻者：	
+5716061b01	RotationSolver/UI/WelcomeWindow.cs	225	preserve	-	https://github.com/{0}			
+d610e36c4b	RotationSolver/UI/WelcomeWindow.cs	242	translate	P1	Fun stats for nerds		給技術宅的趣味統計	
+cc70a376d7	RotationSolver/UI/WelcomeWindow.cs	244	translate	P1	Total commits: {0}		提交總數：{0}	
+b60caf70c9	RotationSolver/UI/WelcomeWindow.cs	245	translate	P1	Total files changed: {0}		變更檔案總數：{0}	
+51ed9cde00	RotationSolver/UI/WelcomeWindow.cs	246	translate	P1	Total additions: {0}		新增行數總計：{0}	
+8e521041a1	RotationSolver/UI/WelcomeWindow.cs	247	translate	P1	Total deletions: {0}		刪除行數總計：{0}	
 312e5287c6	RotationSolver/Updaters/ActionQueueManager.cs	80	log	-	[ActionQueueManager] Action interception hooks initialized			
 bd3c5f6ef7	RotationSolver/Updaters/ActionQueueManager.cs	84	log	-	[ActionQueueManager] Failed to initialize action hooks: {0}			
 664fdd06b1	RotationSolver/Updaters/ActionQueueManager.cs	96	log	-	[ActionQueueManager] Action interception hooks disposed			

@@ -200,7 +200,9 @@ namespace RotationSolver.UI
             int authorCount = authors.Count;
 
             ImGui.PushFont(FontManager.GetFont(ImGui.GetFontSize() + 1));
-            ImGui.Text($"You've missed {commitCount} changes from {authorCount} contributer{(authorCount > 1 ? "s" : "")}!");
+            ImGui.Text(authorCount > 1
+                ? Loc.F("You've missed {0} changes from {1} contributers!", commitCount, authorCount)
+                : Loc.F("You've missed {0} changes from {1} contributer!", commitCount, authorCount));
             ImGui.PopFont();
 
             foreach (Commit commit in commits)

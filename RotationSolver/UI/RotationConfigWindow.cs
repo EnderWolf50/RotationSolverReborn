@@ -481,7 +481,21 @@ public partial class RotationConfigWindow : Window
                     continue;
                 }
 
-                string displayName = item.ToString();
+                string tabId = item.ToString();
+                string displayName = item switch
+                {
+                    RotationConfigWindowTab.Main => Loc.T("Main"),
+                    RotationConfigWindowTab.Job => Loc.T("Job"),
+                    RotationConfigWindowTab.Duty => Loc.T("Duty"),
+                    RotationConfigWindowTab.Actions => Loc.T("Actions"),
+                    RotationConfigWindowTab.List => Loc.T("List"),
+                    RotationConfigWindowTab.Basic => Loc.T("Basic"),
+                    RotationConfigWindowTab.UI => Loc.T("UI"),
+                    RotationConfigWindowTab.Auto => Loc.T("Auto"),
+                    RotationConfigWindowTab.Target => Loc.T("Target"),
+                    RotationConfigWindowTab.Extra => Loc.T("Extra"),
+                    _ => tabId,
+                };
                 if (item == RotationConfigWindowTab.Job && Player.Object != null)
                 {
                     displayName = Player.Job.ToString(); // Use the current player's job name
@@ -499,7 +513,7 @@ public partial class RotationConfigWindow : Window
                         var _ when DataCenter.InVariantDungeon => Loc.T("Duty - Variant"),
                         var _ when DataCenter.IsInBozja => Loc.T("Duty - Bozja"),
                         var _ when DataCenter.IsInMonsterHunterDuty => Loc.T("Duty - Monster Hunter"),
-                        _ => Loc.T("Duty"),
+                        _ => displayName,
                     };
                 }
 
@@ -509,7 +523,7 @@ public partial class RotationConfigWindow : Window
                     ImGuiHelper.DrawItemMiddle(() =>
                     {
                         Vector2 cursor = ImGui.GetCursorPos();
-                        if (ImGuiHelper.NoPaddingNoColorImageButton(icon, Vector2.One * iconSize, displayName))
+                        if (ImGuiHelper.NoPaddingNoColorImageButton(icon, Vector2.One * iconSize, tabId))
                         {
                             _activeTab = item;
                             _searchResults = [];
@@ -528,7 +542,7 @@ public partial class RotationConfigWindow : Window
                 }
                 else
                 {
-                    if (ImGui.Selectable(displayName, _activeTab == item, ImGuiSelectableFlags.None, new Vector2(0, 20)))
+                    if (ImGui.Selectable($"{displayName}###{tabId}", _activeTab == item, ImGuiSelectableFlags.None, new Vector2(0, 20)))
                     {
                         _activeTab = item;
                         _searchResults = [];

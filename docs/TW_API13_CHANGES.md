@@ -11,6 +11,7 @@
 ## Changes
 
 - Localize the configuration sidebar labels and their help references in `RotationSolver/UI/RotationConfigWindow.cs`, the contributor count in `WelcomeWindow.cs` and the experimental setting tooltip through `Searchable.Description` and the existing `tw` catalog. The sidebar uses the tab enum for its ImGui IDs and still shows the current job abbreviation, AutoDuty and Debug.
+- Traditional Chinese kept-English decisions (2026-12-01): replaced kept English mode names `Auto` (`自動`), `Manual` (`手動`), `Off` (`關閉`), `Target-Only` (`僅選取目標`) in non-command prose (`CycleType.cs`, `DTRType.cs`, `RSCommandType.cs`, `RSCommands_StateSpecialCommand.cs`) and `Arkveld MegaPotion` (`回復藥G`, `MonsterHunterDefault.cs`) in `RotationSolver/Localization/zh-TW.json`.
 
 - Keep the English sidebar IDs exactly as upstream: in English the sidebar `Selectable` and the collapsed icon button use the displayed name again (the player's job, `Duty - Variant`, ...); only with Dalamud language `tw` do they use `translation###Tab` and the tab name, so IDs stay stable while translated. `Loc.IsTraditionalChinese` exposes the language check. The welcome tips now quote tab names (「技能」分頁) instead of separating them with spaces.
 
@@ -42,6 +43,8 @@ Earlier deployed copy (manifest file dated 2026-08-06; not redeployed on 2026-11
 ## Runtime verification
 
 Pending (sidebar): open `/rotation` with Dalamud set to `tw` and check Main, Job (when logged out), Duty (when available), Actions, List, Basic, UI, Auto, Target and Extra. Check the current job abbreviation, AutoDuty, the Debug tab, the collapsed sidebar and experimental setting tooltips, and the welcome window contributor count. Switch Dalamud to English and check the same labels and messages.
+
+Pending (kept-English decisions): with Dalamud set to `tw`, check the Cycle Type / DTR Type dropdowns, command help descriptions, `/rotation` state chat messages (`目標選取：關閉` / `手動`), and Monster Hunter duty rotation config (`回復藥G`); switch to English and verify the original English returns.
 
 Confirmed in game: Not recorded.
 
